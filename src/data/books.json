@@ -1,0 +1,107 @@
+[
+  {
+    "id": "ungdomskriminalitet",
+    "featured": true,
+    "year": 2026,
+    "releaseDate": "2026-09-22",
+    "pages": 215,
+    "isbn": "978-82-450-6430-8",
+    "publisher": "Fagbokforlaget",
+    "artwork": "/images/book-youth-paths.jpg",
+    "nb": {
+      "badge": "Ny utgivelse · 2026",
+      "title": "Ungdomskriminalitet",
+      "subtitle": "Veier inn og veier ut",
+      "format": "Heftet (pocket) & e-bok · Bokmål",
+      "summary": "Med utgangspunkt i aktuell forskning og praksisnære eksempler samler Zemir Popovac kunnskap fra utviklingspsykologi, samfunnspsykologi og kriminologi for å forklare hvorfor noen unge havner i kriminalitet – og hva som faktisk hjelper dem ut.",
+      "details": "Boken undersøker betydningen av familie, skole, venner, lokalsamfunn og samfunnsforhold, og drøfter krevende spørsmål om forebygging, straff, behandling, rehabilitering og integrering. Som et forskningsbasert bidrag til samfunnsdebatten utfordrer den enkle forklaringer og viser hvordan kunnskap gir klokere valg og bedre hjelp.",
+      "audience": "Skrevet for studenter, fagpersoner innen politiutdanning, sosialt arbeid, kriminologi, barnevern og psykologi, samt alle med interesse for oppvekst og forebygging.",
+      "themes": ["Utviklingspsykologi", "Forebygging", "Kriminologi", "Rehabilitering", "Samfunnsdebatt"],
+      "artworkAlt": "Kunstnerisk bokillustrasjon for Ungdomskriminalitet – veier inn og veier ut"
+    },
+    "en": {
+      "badge": "New Release · 2026",
+      "title": "Ungdomskriminalitet",
+      "translatedTitle": "Youth Crime — Paths In and Paths Out",
+      "subtitle": "Veier inn og veier ut",
+      "format": "Paperback & E-book · Norwegian (Bokmål)",
+      "summary": "Bringing together developmental psychology, sociology, and criminology with real-world clinical cases, Zemir Popovac provides a nuanced understanding of why some young people become drawn into crime — and what genuinely helps them find a way out.",
+      "details": "The book examines the interconnected roles of family, school, peers, local communities, and broader societal structures, addressing prevention, boundaries, punishment, treatment, rehabilitation, and integration. Challenging simplistic narratives, it offers an evidence-based contribution to public debate and professional practice.",
+      "audience": "Written for students and professionals in psychology, child welfare, social work, criminology, and policing, as well as anyone invested in children's upbringing and prevention.",
+      "themes": ["Developmental Psychology", "Prevention", "Criminology", "Rehabilitation", "Public Debate"],
+      "artworkAlt": "Editorial book cover artwork for Youth Crime: Paths In and Paths Out"
+    },
+    "retailers": [
+      {
+        "name": "Fagbokforlaget",
+        "primary": true,
+        "url": "https://fagbokforlaget.no/produkt/9788245064308-ungdomskriminalitet"
+      },
+      {
+        "name": "Norli",
+        "primary": false,
+        "url": "https://www.norli.no/boker/fagboker/medisin-og-sykepleie/sosialt-arbeid/ungdomskriminalitet-9788245064308"
+      },
+      {
+        "name": "ARK Bokhandel",
+        "primary": false,
+        "url": "https://www.ark.no/produkt/ungdomskriminalitet-9788245064308"
+      },
+      {
+        "name": "Allvit (E-bok)",
+        "primary": false,
+        "url": "https://allvit.no/bok/9788245064421-ungdomskriminalitet-veier-inn-og-veier-ut-zemir-popovac-9788245064308"
+      }
+    ]
+  },
+  {
+    "id": "barn-som-utover-vold",
+    "featured": false,
+    "year": 2024,
+    "releaseDate": "2024-10-16",
+    "pages": 247,
+    "isbn": "978-82-450-5148-3",
+    "publisher": "Fagbokforlaget",
+    "artwork": "/images/book-relational-care.jpg",
+    "nb": {
+      "badge": "Kritikerrost · 2024",
+      "title": "Barn som utøver vold",
+      "subtitle": "Fra normalpsykologi til patologi",
+      "format": "Heftet (pocket) & e-bok · Bokmål (også på dansk)",
+      "summary": "En dyptgående og praksisnær innføring i hvordan voldelig atferd hos barn kan forstås psykologisk – og hvordan omsorgspersoner og fagfolk kan møte barn med både trygghet, grenser og helhetlig forebygging.",
+      "details": "Popovac løfter frem et viktig samfunnsperspektiv: i et individorientert samfunn risikerer vi å plassere ansvaret i barnet alene. Boken viser hvordan problemer oppstår i relasjoner og repareres i relasjoner, og hvordan tidlig intervensjon og miljøterapeutisk forståelse skaper retning og håp.",
+      "audience": "Skrevet for omsorgspersoner, miljøterapeuter, psykologer, lærere og fagfolk som arbeider med barn og unge, samt som pensumlitteratur i helse- og sosialfaglige utdanninger.",
+      "themes": ["Barnepsykologi", "Miljøterapi", "Relasjoner", "Tidlig intervensjon", "Tilknytning"],
+      "artworkAlt": "Kunstnerisk bokillustrasjon for Barn som utøver vold – fra normalpsykologi til patologi"
+    },
+    "en": {
+      "badge": "Acclaimed Debut · 2024",
+      "title": "Barn som utøver vold",
+      "translatedTitle": "Children Who Use Violence — From Normal Psychology to Pathology",
+      "subtitle": "Fra normalpsykologi til patologi",
+      "format": "Paperback & E-book · Norwegian (also in Danish)",
+      "summary": "A landmark clinical and developmental exploration of why some children turn to violence — offering caregivers and practitioners both psychological clarity and practical, relational pathways for prevention and care.",
+      "details": "Popovac challenges the tendency to individualize responsibility onto the child alone. Grounded in attachment and developmental psychology — where difficulties arise in relationships and must be repaired in relationships — the book highlights early intervention, milieu therapy, and societal responsibility.",
+      "audience": "Written for caregivers, milieu therapists, clinicians, educators, and students across health, psychology, and social care programs.",
+      "themes": ["Child Psychology", "Milieu Therapy", "Relationships", "Early Intervention", "Attachment"],
+      "artworkAlt": "Editorial book cover artwork for Children Who Use Violence"
+    },
+    "retailers": [
+      {
+        "name": "Fagbokforlaget",
+        "primary": true,
+        "url": "https://fagbokforlaget.no/produkt/9788245051483-barn-som-utover-vold"
+      },
+      {
+        "name": "Norli",
+        "primary": false,
+        "url": "https://www.norli.no/boker/fagboker/pedagogikk-og-psykologi/psykologi/barn-som-utover-vold"
+      },
+      {
+        "name": "ARK Bokhandel",
+        "primary": false,
+        "url": "https://www.ark.no/produkt/barn-som-utover-vold-9788245051483"
+      }
+    ]
+  }
+]

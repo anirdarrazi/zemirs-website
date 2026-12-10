@@ -1,0 +1,23 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/
+  Content-Language: nb
+
+/design-system/*
+  Content-Language: nb
+
+/en/*
+  Content-Language: en
+
+/images/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/styles/*
+  Cache-Control: public, max-age=3600
+
+/scripts/*
+  Cache-Control: public, max-age=3600

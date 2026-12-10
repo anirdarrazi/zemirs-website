@@ -1,0 +1,84 @@
+/* ==========================================================================
+   Nordlys & Papir — Zemir Popovac Design System Tokens
+   Source of truth: design-system/tokens.json
+   ========================================================================== */
+
+:root {
+  /* Surface Palette */
+  --color-paper: #F8F6F1;
+  --color-surface: #FFFFFF;
+  --color-surface-warm: #EFECE4;
+  --color-surface-stone: #E4DFD3;
+  --color-fjord-deep: #13232A;
+
+  /* Ink Palette */
+  --color-ink: #182024;
+  --color-ink-secondary: #434E54;
+  --color-ink-muted: #636E74;
+  --color-ink-on-dark: #F5F2EB;
+  --color-ink-on-dark-muted: #B7C4C9;
+
+  /* Brand & Semantic Accents */
+  --color-fjord: #1F4351;
+  --color-fjord-hover: #16323D;
+  --color-fjord-soft: #E5EEF1;
+  --color-terracotta: #A64A2B;
+  --color-terracotta-hover: #883A20;
+  --color-terracotta-soft: #F5E7E1;
+  --color-sage: #3F5E52;
+  --color-sage-soft: #E5EEEA;
+
+  /* Borders */
+  --color-border: rgba(24, 32, 36, 0.11);
+  --color-border-strong: rgba(24, 32, 36, 0.22);
+  --color-border-on-dark: rgba(245, 242, 235, 0.16);
+
+  /* Typography */
+  --font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --text-display: clamp(2.5rem, 4.8vw, 4.15rem);
+  --text-h1: clamp(2.125rem, 3.8vw, 3.25rem);
+  --text-h2: clamp(1.625rem, 2.5vw, 2.25rem);
+  --text-h3: clamp(1.25rem, 1.6vw, 1.5rem);
+  --text-lead: clamp(1.0625rem, 1.3vw, 1.25rem);
+  --text-body: 1rem;
+  --text-small: 0.875rem;
+  --text-eyebrow: 0.75rem;
+
+  /* Spacing Scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  /* Layout */
+  --container-max: 74rem;
+  --container-narrow: 52rem;
+  --header-height: 4.5rem;
+
+  /* Radii */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  /* Elevation & Depth */
+  --shadow-card: 0 1px 2px rgba(19, 35, 42, 0.05), 0 8px 24px rgba(19, 35, 42, 0.04);
+  --shadow-card-hover: 0 4px 12px rgba(19, 35, 42, 0.08), 0 18px 36px rgba(19, 35, 42, 0.08);
+  --shadow-book: -6px 14px 28px rgba(19, 35, 42, 0.16), -2px 4px 8px rgba(19, 35, 42, 0.10);
+
+  /* Motion */
+  --ease-fast: 160ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-base: 260ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-slow: 520ms cubic-bezier(0.16, 1, 0.3, 1);
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "id": "stavanger-bokbad-2026",
+    "status": "upcoming",
+    "isoDate": "2026-12-17",
+    "url": "https://fagbokforlaget.hoopla.no/event/ungdomskriminalitet-bokbad",
+    "nb": {
+      "dateDisplay": "17. desember 2026",
+      "city": "Stavanger",
+      "type": "Bokbad",
+      "title": "Bokbad: Ungdomskriminalitet – veier inn og veier ut",
+      "venue": "Universitetet i Stavanger (UiS), i samarbeid med Institutt for psykologi",
+      "description": "Psykologspesialist og forfatter Zemir Popovac møter psykologspesialist Henning Mohaupt til en samtale om hvorfor unge havner i kriminalitet og hva som kan hjelpe dem ut. Gratis adgang med forhåndspåmelding.",
+      "cta": "Meld deg på (Hoopla)"
+    },
+    "en": {
+      "dateDisplay": "17 December 2026",
+      "city": "Stavanger",
+      "type": "Author Talk",
+      "title": "Author Talk: Youth Crime — Paths In and Paths Out",
+      "venue": "University of Stavanger (UiS), with the Department of Psychology",
+      "description": "Zemir Popovac is interviewed by fellow specialist clinical psychologist Henning Mohaupt on why young people enter crime and how society can build viable ways out. Free admission; advance registration required.",
+      "cta": "Register (Hoopla)"
+    }
+  },
+  {
+    "id": "trondheim-ungdomskriminalitet-2026",
+    "status": "past",
+    "isoDate": "2026-11-26",
+    "url": "https://litteraturhusetitrondheim.no/program/prisvinner-zemir-popovac-ungdomskriminalitet-veier-inn-og-veier-ut/",
+    "nb": {
+      "dateDisplay": "26. november 2026",
+      "city": "Trondheim",
+      "type": "Foredrag & samtale",
+      "title": "Prisvinner Zemir Popovac: Ungdomskriminalitet – veier inn og veier ut",
+      "venue": "Trondheim folkebibliotek, Bryggescenen · Litteraturhuset i Trondheim",
+      "description": "Kveldsarrangement om den nye boken, forebygging, grenser, behandling og samfunnets møte med unge i risikosonen.",
+      "cta": "Se programside"
+    },
+    "en": {
+      "dateDisplay": "26 November 2026",
+      "city": "Trondheim",
+      "type": "Lecture & Talk",
+      "title": "Prize-winner Zemir Popovac: Youth Criminality — Ways In and Ways Out",
+      "venue": "Trondheim Public Library, Bryggescenen · Litteraturhuset i Trondheim",
+      "description": "Evening event exploring his latest book, balancing clear boundaries with prevention, rehabilitation, and opportunities for change.",
+      "cta": "View program"
+    }
+  },
+  {
+    "id": "oslo-litteraturhuset-2026",
+    "status": "past",
+    "isoDate": "2026-11-24",
+    "url": "https://www.litteraturhuset.no/nb/arrangement/ungdomskriminalitet-veier-inn-og-veier-ut",
+    "nb": {
+      "dateDisplay": "24. november 2026",
+      "city": "Oslo",
+      "type": "Boklansering",
+      "title": "Boklansering: Ungdomskriminalitet – veier inn og veier ut",
+      "venue": "Litteraturhuset i Oslo, sal Wergeland",
+      "description": "Leo Ajkić i samtale med psykologspesialist og forfatter Zemir Popovac om krevende samfunnstemaer gjort forståelige, menneskelige og forskningsbaserte.",
+      "cta": "Se hos Litteraturhuset"
+    },
+    "en": {
+      "dateDisplay": "24 November 2026",
+      "city": "Oslo",
+      "type": "Book Launch",
+      "title": "Book Launch: Youth Crime — Paths In and Paths Out",
+      "venue": "Litteraturhuset Oslo, Wergeland Hall",
+      "description": "Journalist and host Leo Ajkić in conversation with Zemir Popovac on making complex societal challenges humane, intelligible, and grounded in research.",
+      "cta": "View at Litteraturhuset"
+    }
+  },
+  {
+    "id": "ase-gruda-skard-2026",
+    "status": "past",
+    "isoDate": "2026-09-10",
+    "url": "https://www.psykologforeningen.no/aktuelt/--det-handler-om-kontakt",
+    "nb": {
+      "dateDisplay": "10. september 2026",
+      "city": "Oslo",
+      "type": "Prisutdeling",
+      "title": "Tildeling av Åse Gruda Skard-prisen 2026",
+      "venue": "Norsk psykologforening",
+      "description": "Hedret med Åse Gruda Skard-prisen for sin fremragende og nyanserte formidling av psykologisk kunnskap til fagfeltet og offentligheten.",
+      "cta": "Les omtalen"
+    },
+    "en": {
+      "dateDisplay": "10 September 2026",
+      "city": "Oslo",
+      "type": "Award Ceremony",
+      "title": "Åse Gruda Skard Prize 2026 Award",
+      "venue": "Norwegian Psychological Association",
+      "description": "Awarded the Åse Gruda Skard Prize in recognition of his outstanding public communication of psychological knowledge.",
+      "cta": "Read feature"
+    }
+  },
+  {
+    "id": "trondheim-barn-som-utover-vold-2026",
+    "status": "past",
+    "isoDate": "2026-05-14",
+    "url": "https://litteraturhusetitrondheim.no/program/zemir-popovac-barn-som-utover-vold/",
+    "nb": {
+      "dateDisplay": "Mai 2026",
+      "city": "Trondheim",
+      "type": "Foredrag",
+      "title": "Barn som utøver vold – med Zemir Popovac",
+      "venue": "Litteraturhuset i Trondheim, Sellanraa",
+      "description": "Foredrag om hvordan vi forstår og hjelper barn som utøver vold gjennom kunnskap om utvikling, tilknytning og tidlig innsats.",
+      "cta": "Se programside"
+    },
+    "en": {
+      "dateDisplay": "May 2026",
+      "city": "Trondheim",
+      "type": "Lecture",
+      "title": "Children Who Use Violence — Public Lecture",
+      "venue": "Litteraturhuset i Trondheim, Sellanraa",
+      "description": "Public lecture exploring developmental perspectives, attachment, and early intervention for children who exhibit violent behavior.",
+      "cta": "View program"
+    }
+  },
+  {
+    "id": "uio-gjesteforelesning-2026",
+    "status": "past",
+    "isoDate": "2026-03-23",
+    "url": "https://www.sv.uio.no/psi/forskning/aktuelt/arrangementer/gjesteforelesninger-og-seminarer/psykologi-og-verden/ungdomskriminalitet.html",
+    "nb": {
+      "dateDisplay": "23. mars 2026",
+      "city": "Oslo",
+      "type": "Gjesteforelesning",
+      "title": "Ungdom, vold og kriminalitet – hva vi vet og hva vi kan gjøre",
+      "venue": "Psykologisk institutt, Universitetet i Oslo (UiO)",
+      "description": "Åpen gjesteforelesning i serien Psykologi og verden om psykologiske perspektiver på forebygging, hjelpetiltak, behandling og politiarbeid.",
+      "cta": "Se hos UiO"
+    },
+    "en": {
+      "dateDisplay": "23 March 2026",
+      "city": "Oslo",
+      "type": "Guest Lecture",
+      "title": "Youth, Violence and Crime — What We Know and What We Can Do",
+      "venue": "Department of Psychology, University of Oslo (UiO)",
+      "description": "Open guest lecture in the Psychology and the World series covering psychological perspectives on prevention, care services, treatment, and policing.",
+      "cta": "View at UiO"
+    }
+  }
+]

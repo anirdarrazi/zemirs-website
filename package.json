@@ -1,0 +1,24 @@
+{
+  "name": "zemirs-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bilingual (Norwegian/English) static author website and design system for psychologist and author Zemir Popovac, deployed on Cloudflare Workers.",
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "dev": "npm run build && wrangler dev",
+    "preview": "npm run build && wrangler dev",
+    "typecheck": "tsc --noEmit",
+    "cf-typegen": "wrangler types",
+    "deploy": "npm run build && wrangler deploy",
+    "deploy:dry-run": "npm run build && wrangler deploy --dry-run"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "wrangler": "^4.0.0"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "workerd@1.20261208.1": true
+  }
+}

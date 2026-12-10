@@ -1,0 +1,309 @@
+{
+  "author": {
+    "name": "Zemir Popovac",
+    "fagbokforlagetUrl": "https://fagbokforlaget.no/forfattere/roy32062-zemir-popovac",
+    "norliAuthorUrl": "https://www.norli.no/forfatter/zemir-popovac",
+    "arkAuthorUrl": "https://www.ark.no/forfattere/zemir-popovac",
+    "awardArticleUrl": "https://www.psykologforeningen.no/aktuelt/--det-handler-om-kontakt"
+  },
+  "nb": {
+    "lang": "nb",
+    "localeName": "Norsk",
+    "skipToContent": "Hopp til hovedinnhold",
+    "siteTitle": "Zemir Popovac — Psykologspesialist, forfatter og foredragsholder",
+    "siteDescription": "Offisiell nettside for psykologspesialist og forfatter Zemir Popovac. Utforsk bøkene Ungdomskriminalitet og Barn som utøver vold, kjøpslenker, kommende arrangementer og foredrag.",
+    "brandRole": "Psykologspesialist & forfatter",
+    "nav": {
+      "books": "Bøker",
+      "events": "Arrangementer",
+      "about": "Om Zemir",
+      "speaking": "Foredrag",
+      "designSystem": "Designsystem",
+      "menuLabel": "Åpne navigasjonsmeny"
+    },
+    "hero": {
+      "award": "Vinner av Åse Gruda Skard-prisen 2026 — Norsk psykologforening",
+      "subtitle": "Psykologspesialist, forfatter og foredragsholder",
+      "lead": "Med utgangspunkt i utviklingspsykologi, samfunnspsykologi og lang klinisk erfaring formidler Zemir Popovac forskningsbasert kunnskap om barn, ungdom, vold og relasjonenes betydning i samfunnet.",
+      "primaryCta": "Utforsk bøkene",
+      "secondaryCta": "Se arrangementer",
+      "imageAlt": "Nordisk skrivebord i lyst eiketre med innbundne fagbøker og morgenlys",
+      "facts": [
+        { "label": "Utmerkelse", "value": "Åse Gruda Skard-prisen 2026" },
+        { "label": "Utgivelser", "value": "2 fagbøker på Fagbokforlaget" },
+        { "label": "Fagfelt", "value": "Utviklings- og samfunnspsykologi" }
+      ],
+      "quote": "«Alt koker ned til relasjoner. Den minste bestanddelen i et samfunn er ikke et individ, det er en relasjon.»",
+      "quoteAttribution": "Zemir Popovac, intervju ved tildelingen av Åse Gruda Skard-prisen",
+      "quoteLinkLabel": "Les intervjuet hos Psykologforeningen"
+    },
+    "booksSection": {
+      "eyebrow": "Utgivelser",
+      "title": "Bøker",
+      "intro": "Forskningsbaserte og praksisnære bøker skrevet for fagpersoner, studenter, omsorgspersoner og alle som ønsker en dypere forståelse av barn og unges utvikling.",
+      "buyLabel": "Kjøp boken hos",
+      "publisherLabel": "Forlag",
+      "yearLabel": "Utgitt",
+      "pagesLabel": "Sider",
+      "formatLabel": "Format",
+      "isbnLabel": "ISBN",
+      "detailsToggle": "Om boken og målgruppe",
+      "audienceHeading": "Hvem er boken skrevet for?",
+      "allAuthorBooksLabel": "Se forfattersiden hos Fagbokforlaget"
+    },
+    "eventsSection": {
+      "eyebrow": "Scener & samtaler",
+      "title": "Arrangementer og bokbad",
+      "intro": "Kommende bokbad, gjesteforelesninger og utvalgte tidligere samtaler i Norge.",
+      "filters": {
+        "all": "Alle",
+        "upcoming": "Kommende",
+        "past": "Tidligere"
+      },
+      "upcomingBadge": "Kommende",
+      "pastBadge": "Tidligere",
+      "emptyUpcoming": "Ingen flere offentlige arrangementer er annonsert akkurat nå. Ta gjerne kontakt for foredragsforespørsler.",
+      "viewEvent": "Mer informasjon"
+    },
+    "aboutSection": {
+      "eyebrow": "Biografi",
+      "title": "Når samfunnet ser råskap, leter han etter sårbarheten bak",
+      "paragraphs": [
+        "Zemir Popovac er psykologspesialist utdannet ved Universitetet i Oslo, med spisskompetanse innen utviklingspsykologi, samfunnspsykologi, miljøterapi og migrasjonshelse. Han har gjennom en årrekke arbeidet tett på utsatte barn, ungdom, familier og hjelpeapparatet.",
+        "I tillegg til sin kliniske og veiledende praksis — blant annet som medgründer av Favne Psykologbistand og veileder for miljøterapeuter i Stendis barnevernsinstitusjoner i Oslo — underviser han ved NTNU, Politihøgskolen og på spesialistutdanningen for norske psykologer. Han bistår også politiet og Kripos med fagkompetanse i saker knyttet til ungdomskriminalitet.",
+        "Gjennom bøker, kronikker, fagessays, podkaster og foredrag bidrar Popovac til å nyansere samfunnsdebatten om vold og ungdomskriminalitet. I september 2026 ble han tildelt Norsk psykologforenings Åse Gruda Skard-pris for fremragende formidling av psykologisk kunnskap."
+      ],
+      "credentialsTitle": "Bakgrunn og roller",
+      "credentials": [
+        {
+          "label": "Utmerkelse",
+          "value": "Åse Gruda Skard-prisen (2026)",
+          "detail": "Tildelt av Norsk psykologforening for fremragende formidling av psykologisk kunnskap."
+        },
+        {
+          "label": "Utdanning",
+          "value": "Psykologspesialist, Universitetet i Oslo",
+          "detail": "Spisskompetanse i utviklingspsykologi, samfunnspsykologi og migrasjonshelse."
+        },
+        {
+          "label": "Undervisning",
+          "value": "NTNU, Politihøgskolen & spesialistutdanningen",
+          "detail": "Gjesteforeleser og kursholder ved universiteter og høyskoler i hele Norge."
+        },
+        {
+          "label": "Veiledning & rådgivning",
+          "value": "Barnevern, politi og Kripos",
+          "detail": "Veileder miljøterapeuter ved Stendis barnevernsinstitusjoner og bistår politi og Kripos."
+        },
+        {
+          "label": "Klinisk gründer",
+          "value": "Favne Psykologbistand",
+          "detail": "Medgründer med særskilt fagansvar for barn og unges psykiske helse."
+        }
+      ]
+    },
+    "speakingSection": {
+      "eyebrow": "Formidling",
+      "title": "Foredrag, undervisning og presse",
+      "intro": "Zemir Popovac er en ettertraktet foredragsholder for konferanser, kommuner, skoler, barnevern, politi og utdanningsinstitusjoner.",
+      "topics": [
+        {
+          "num": "01",
+          "title": "Ungdomskriminalitet – veier inn og veier ut",
+          "desc": "Hvordan familie, skole, venner, lokalsamfunn og samfunnsstrukturer påvirker unges vei inn i – og ut av – kriminalitet."
+        },
+        {
+          "num": "02",
+          "title": "Barn som utøver vold",
+          "desc": "Fra normalpsykologi til patologi: hvordan forstå, møte og forebygge vold hos barn gjennom trygge relasjoner og tidlig innsats."
+        },
+        {
+          "num": "03",
+          "title": "Miljøterapi og relasjonsarbeid",
+          "desc": "Hva som virker i møtet med ungdom i krevende livssituasjoner, og betydningen av rammer, kontakt og optimal frustrasjon."
+        },
+        {
+          "num": "04",
+          "title": "Migrasjonshelse og utenforskap",
+          "desc": "Psykologiske perspektiver på tilhørighet, integrering, familiedynamikk og møtet mellom kultur og hjelpeapparat."
+        }
+      ],
+      "contactHeading": "Henvendelser om bøker, foredrag og presse",
+      "contactBody": "For presseeksemplarer, forlagskontakt, boklanseringer eller bestilling av bøker til institusjoner og studier, benytt de offisielle forlags- og bokhandlerkanalene.",
+      "contactLinks": [
+        {
+          "title": "Fagbokforlaget — Forfatterside & forlagskontakt",
+          "meta": "fagbokforlaget.no · Utgivelser, anmeldereksemplarer og pensum",
+          "url": "https://fagbokforlaget.no/forfattere/roy32062-zemir-popovac"
+        },
+        {
+          "title": "Norli — Alle bøker av Zemir Popovac",
+          "meta": "norli.no · Pocket og fagbøker i hele Norge",
+          "url": "https://www.norli.no/forfatter/zemir-popovac"
+        },
+        {
+          "title": "ARK Bokhandel — Forfatteroversikt",
+          "meta": "ark.no · Hjemlevering og Klikk & Hent",
+          "url": "https://www.ark.no/forfattere/zemir-popovac"
+        }
+      ]
+    },
+    "footer": {
+      "tagline": "Psykologspesialist, forfatter og foredragsholder. Forskningsbasert formidling om barn, ungdom, vold og relasjoner.",
+      "navHeading": "Innhold",
+      "resourcesHeading": "Lenker",
+      "designSystemLink": "Designsystem (Nordlys & Papir)",
+      "copyright": "Zemir Popovac · Nettside bygget med statisk arkitektur på Cloudflare Workers."
+    }
+  },
+  "en": {
+    "lang": "en",
+    "localeName": "English",
+    "skipToContent": "Skip to main content",
+    "siteTitle": "Zemir Popovac — Clinical Psychologist, Author & Lecturer",
+    "siteDescription": "Official author website for Norwegian specialist clinical psychologist Zemir Popovac. Explore his books, bookstore links, upcoming events, and lectures.",
+    "brandRole": "Clinical Psychologist & Author",
+    "nav": {
+      "books": "Books",
+      "events": "Events",
+      "about": "About",
+      "speaking": "Speaking",
+      "designSystem": "Design System",
+      "menuLabel": "Toggle navigation menu"
+    },
+    "hero": {
+      "award": "Recipient of the Åse Gruda Skard Prize 2026 — Norwegian Psychological Association",
+      "subtitle": "Specialist Clinical Psychologist, Author & Lecturer",
+      "lead": "Drawing on developmental psychology, social psychology, and extensive clinical experience, Zemir Popovac bridges research and practice to illuminate childhood, youth crime, violence, and the power of human relationships.",
+      "primaryCta": "Explore the Books",
+      "secondaryCta": "Events & Talks",
+      "imageAlt": "Sunlit Nordic oak study desk with linen-bound psychology books in warm Oslo morning light",
+      "facts": [
+        { "label": "Honour", "value": "Åse Gruda Skard Prize 2026" },
+        { "label": "Books", "value": "2 titles with Fagbokforlaget" },
+        { "label": "Specialties", "value": "Developmental & Social Psychology" }
+      ],
+      "quote": "“Everything comes down to relationships. The smallest unit of a society is not an individual — it is a relationship.”",
+      "quoteAttribution": "Zemir Popovac, interview upon receiving the Åse Gruda Skard Prize",
+      "quoteLinkLabel": "Read the interview (Norwegian)"
+    },
+    "booksSection": {
+      "eyebrow": "Publications",
+      "title": "Books",
+      "intro": "Research-grounded, practice-oriented books written for clinicians, students, caregivers, educators, and readers seeking a deeper understanding of children and adolescents.",
+      "buyLabel": "Buy the book at",
+      "publisherLabel": "Publisher",
+      "yearLabel": "Published",
+      "pagesLabel": "Pages",
+      "formatLabel": "Format",
+      "isbnLabel": "ISBN",
+      "detailsToggle": "About the book & readership",
+      "audienceHeading": "Who is this book for?",
+      "allAuthorBooksLabel": "Visit author page at Fagbokforlaget"
+    },
+    "eventsSection": {
+      "eyebrow": "Appearances & Talks",
+      "title": "Events & Book Talks",
+      "intro": "Upcoming author conversations, university lectures, and selected recent public events across Norway.",
+      "filters": {
+        "all": "All",
+        "upcoming": "Upcoming",
+        "past": "Past"
+      },
+      "upcomingBadge": "Upcoming",
+      "pastBadge": "Past",
+      "emptyUpcoming": "No additional public events are listed at the moment. Please reach out for lecture and conference inquiries.",
+      "viewEvent": "Event details"
+    },
+    "aboutSection": {
+      "eyebrow": "Biography",
+      "title": "Where society sees brutality, he looks for the vulnerability underneath",
+      "paragraphs": [
+        "Zemir Popovac is a licensed Specialist Clinical Psychologist trained at the University of Oslo, with deep expertise in developmental psychology, social psychology, milieu therapy, and migration health. For many years he has worked closely with vulnerable children, adolescents, families, and public care institutions.",
+        "Alongside his clinical and supervisory work — including co-founding Favne Psykologbistand and supervising milieu therapists across Stendi's child welfare institutions in Oslo — he lectures at the Norwegian University of Science and Technology (NTNU), the Norwegian Police University College (Politihøgskolen), and Norway's national specialist training program for psychologists. He also provides expert consultation to the police and Kripos in cases involving youth crime.",
+        "Through his books, essays, op-eds, podcasts, and public talks, Popovac has become one of Norway's most respected psychological voices in public debate. In September 2026, he was awarded the Norwegian Psychological Association's Åse Gruda Skard Prize for outstanding public communication of psychological knowledge."
+      ],
+      "credentialsTitle": "Credentials & Affiliations",
+      "credentials": [
+        {
+          "label": "Award",
+          "value": "Åse Gruda Skard Prize (2026)",
+          "detail": "Awarded by the Norwegian Psychological Association for excellence in public psychology communication."
+        },
+        {
+          "label": "Education",
+          "value": "Specialist Clinical Psychologist, University of Oslo",
+          "detail": "Specialist focus on developmental psychology, social psychology, and migration health."
+        },
+        {
+          "label": "Teaching",
+          "value": "NTNU, Police University College & Specialist Training",
+          "detail": "Regular lecturer across Norwegian universities and professional clinical programs."
+        },
+        {
+          "label": "Consultation",
+          "value": "Child Welfare, Police & Kripos",
+          "detail": "Supervises milieu therapists in Oslo child welfare institutions and advises police and Kripos."
+        },
+        {
+          "label": "Clinical Leadership",
+          "value": "Co-founder, Favne Psykologbistand",
+          "detail": "Clinical leadership focused on child and adolescent mental health."
+        }
+      ]
+    },
+    "speakingSection": {
+      "eyebrow": "Lectures & Media",
+      "title": "Speaking, Teaching & Press",
+      "intro": "Zemir Popovac regularly delivers keynotes, seminars, and panel conversations for conferences, municipalities, schools, child welfare services, law enforcement, and universities.",
+      "topics": [
+        {
+          "num": "01",
+          "title": "Youth Crime — Paths In and Paths Out",
+          "desc": "How family, school, peers, local communities, and social structures shape a young person's path into — and out of — crime."
+        },
+        {
+          "num": "02",
+          "title": "Children Who Use Violence",
+          "desc": "From normal psychology to pathology: understanding, meeting, and preventing violence in children through early, relational intervention."
+        },
+        {
+          "num": "03",
+          "title": "Milieu Therapy & Relational Repair",
+          "desc": "What actually works when supporting youth in crisis, combining clear boundaries with human contact and optimal frustration."
+        },
+        {
+          "num": "04",
+          "title": "Migration Health & Belonging",
+          "desc": "Psychological perspectives on integration, belonging, family dynamics, and building trust between communities and public services."
+        }
+      ],
+      "contactHeading": "Books, Speaking & Press Inquiries",
+      "contactBody": "For publisher inquiries, review copies, academic syllabus requests, or bookstore orders across Norway, use the official publisher and bookseller channels below.",
+      "contactLinks": [
+        {
+          "title": "Fagbokforlaget — Publisher & Author Profile",
+          "meta": "fagbokforlaget.no · Publications, review copies, and course adoption",
+          "url": "https://fagbokforlaget.no/forfattere/roy32062-zemir-popovac"
+        },
+        {
+          "title": "Norli — Author Catalog",
+          "meta": "norli.no · Paperback and academic editions nationwide",
+          "url": "https://www.norli.no/forfatter/zemir-popovac"
+        },
+        {
+          "title": "ARK Bokhandel — Bookseller Page",
+          "meta": "ark.no · Home delivery and Click & Collect in Norway",
+          "url": "https://www.ark.no/forfattere/zemir-popovac"
+        }
+      ]
+    },
+    "footer": {
+      "tagline": "Specialist clinical psychologist, author, and lecturer. Evidence-based perspectives on children, youth, violence, and human relationships.",
+      "navHeading": "Explore",
+      "resourcesHeading": "Resources",
+      "designSystemLink": "Design System (Nordlys & Papir)",
+      "copyright": "Zemir Popovac · Static site powered by Cloudflare Workers."
+    }
+  }
+}
