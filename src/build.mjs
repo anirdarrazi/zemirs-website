@@ -225,15 +225,16 @@ function renderHomePage(lang) {
 
       return `
       <article class="book-card" id="book-${book.id}" data-reveal>
-        <div class="book-jacket" role="img" aria-label="${escapeHtml(b.artworkAlt)}">
-          <img class="book-jacket__art" src="${book.artwork}" alt="" loading="lazy" />
-          <div class="book-jacket__plate">
-            <span class="book-jacket__author">Zemir Popovac</span>
-            <span class="book-jacket__title">${escapeHtml(b.title)}</span>
-            <span class="book-jacket__subtitle">${escapeHtml(b.subtitle)}</span>
-          </div>
-          <span class="book-jacket__publisher">${escapeHtml(book.publisher)}</span>
-        </div>
+        <figure class="book-jacket">
+          <img
+            class="book-jacket__art"
+            src="${book.artwork}"
+            alt="${escapeHtml(b.artworkAlt)}"
+            width="${book.artworkWidth || 491}"
+            height="${book.artworkHeight || 700}"
+            loading="lazy"
+          />
+        </figure>
 
         <div class="book-content">
           <div class="book-meta-row">

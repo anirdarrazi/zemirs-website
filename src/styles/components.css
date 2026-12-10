@@ -296,100 +296,43 @@
   border-color: var(--color-border-strong);
 }
 
-/* Tactile Physical Book Jacket */
+/* Tactile Physical Book Cover */
 .book-jacket {
   position: relative;
-  border-radius: 3px 10px 10px 3px;
+  margin: 0;
+  border-radius: 3px 9px 9px 3px;
   overflow: hidden;
-  aspect-ratio: 3 / 4.25;
+  border: 1px solid rgba(24, 32, 36, 0.14);
   box-shadow: var(--shadow-book);
-  background-color: var(--color-fjord-deep);
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  transition: transform var(--ease-base);
+  background-color: var(--color-surface);
+  transition: transform var(--ease-base), box-shadow var(--ease-base);
 }
 
 .book-card:hover .book-jacket {
-  transform: translateY(-4px) rotate(-0.6deg);
+  transform: translateY(-4px) rotate(-0.5deg);
 }
 
-/* Book spine crease */
+/* Subtle physical book spine crease & paper sheen */
 .book-jacket::before {
   content: "";
   position: absolute;
   inset: 0 auto 0 0;
-  width: 16px;
-  z-index: 3;
+  width: 14px;
+  z-index: 2;
   background: linear-gradient(
     90deg,
-    rgba(0, 0, 0, 0.28) 0%,
-    rgba(255, 255, 255, 0.14) 38%,
-    rgba(0, 0, 0, 0.1) 68%,
+    rgba(19, 35, 42, 0.18) 0%,
+    rgba(255, 255, 255, 0.22) 32%,
+    rgba(19, 35, 42, 0.08) 64%,
     transparent 100%
   );
   pointer-events: none;
 }
 
 .book-jacket__art {
-  position: absolute;
-  inset: 0;
+  display: block;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
-  z-index: 1;
-}
-
-.book-jacket__plate {
-  position: relative;
-  z-index: 2;
-  margin: var(--space-5) var(--space-5) var(--space-5) calc(var(--space-5) + 6px);
-  padding: var(--space-4) var(--space-4);
-  background: rgba(248, 246, 241, 0.94);
-  backdrop-filter: blur(4px);
-  border: 1px solid rgba(24, 32, 36, 0.12);
-  border-radius: var(--radius-sm);
-  display: grid;
-  gap: var(--space-2);
-}
-
-.book-jacket__author {
-  font-size: 0.7rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.13em;
-  color: var(--color-fjord);
-}
-
-.book-jacket__title {
-  font-family: var(--font-serif);
-  font-size: 1.25rem;
-  font-weight: 600;
-  line-height: 1.15;
-  color: var(--color-ink);
-}
-
-.book-jacket__subtitle {
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-size: 0.875rem;
-  line-height: 1.3;
-  color: var(--color-ink-secondary);
-}
-
-.book-jacket__publisher {
-  position: relative;
-  z-index: 2;
-  margin: 0 var(--space-5) var(--space-4) calc(var(--space-5) + 6px);
-  align-self: flex-start;
-  padding: 0.2rem 0.55rem;
-  border-radius: var(--radius-sm);
-  background: rgba(19, 35, 42, 0.82);
-  color: var(--color-ink-on-dark);
-  font-size: 0.68rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  height: auto;
 }
 
 .book-content {
