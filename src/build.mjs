@@ -1,3 +1,4 @@
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -9,6 +10,19 @@ const distDir = path.join(rootDir, 'dist');
 const site = JSON.parse(fs.readFileSync(path.join(__dirname, 'data/site.json'), 'utf8'));
 const books = JSON.parse(fs.readFileSync(path.join(__dirname, 'data/books.json'), 'utf8'));
 const events = JSON.parse(fs.readFileSync(path.join(__dirname, 'data/events.json'), 'utf8'));
+
+function assetHash(relativeSrcPath) {
+  const buf = fs.readFileSync(path.join(__dirname, relativeSrcPath));
+  return crypto.createHash('sha256').update(buf).digest('hex').slice(0, 8);
+}
+
+const cssVer = {
+  tokens: assetHash('styles/tokens.css'),
+  base: assetHash('styles/base.css'),
+  layout: assetHash('styles/layout.css'),
+  components: assetHash('styles/components.css'),
+};
+const jsVer = assetHash('scripts/site.js');
 
 function escapeHtml(value) {
   return String(value ?? '')
@@ -163,10 +177,10 @@ function renderDocument({ lang, title, description, canonicalPath, nbPath, enPat
     href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="/styles/tokens.css" />
-  <link rel="stylesheet" href="/styles/base.css" />
-  <link rel="stylesheet" href="/styles/layout.css" />
-  <link rel="stylesheet" href="/styles/components.css" />
+  <link rel="stylesheet" href="/styles/tokens.css?v=${cssVer.tokens}" />
+  <link rel="stylesheet" href="/styles/base.css?v=${cssVer.base}" />
+  <link rel="stylesheet" href="/styles/layout.css?v=${cssVer.layout}" />
+  <link rel="stylesheet" href="/styles/components.css?v=${cssVer.components}" />
   ${jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd)}</script>` : ''}
 </head>
 <body>
@@ -176,7 +190,7 @@ function renderDocument({ lang, title, description, canonicalPath, nbPath, enPat
     ${bodyHtml}
   </main>
   ${renderFooter(lang)}
-  <script src="/scripts/site.js" defer></script>
+  <script src="/scripts/site.js?v=${jsVer}" defer></script>
 </body>
 </html>
 `;
