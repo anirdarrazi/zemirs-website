@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Base Reset, Typography & Accessibility
+   Base Reset, Editorial Typography & Accessibility
    ========================================================================== */
 
 *,
@@ -10,6 +10,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-height) + 1.5rem);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
@@ -21,10 +22,19 @@ body {
   color: var(--color-ink);
   font-family: var(--font-sans);
   font-size: var(--text-body);
-  line-height: 1.68;
-  /* Subtle warm paper grain depth without busy grid patterns */
-  background-image: radial-gradient(rgba(19, 35, 42, 0.025) 1px, transparent 0);
-  background-size: 28px 28px;
+  line-height: 1.7;
+  /* Warm natural daylight wash across top of rag paper */
+  background-image: radial-gradient(
+    ellipse 80% 42% at 76% 0%,
+    rgba(227, 219, 201, 0.48) 0%,
+    rgba(248, 245, 239, 0) 70%
+  );
+  background-repeat: no-repeat;
+}
+
+::selection {
+  background-color: var(--color-fjord-soft);
+  color: var(--color-fjord-hover);
 }
 
 img {
@@ -36,7 +46,7 @@ img {
 a {
   color: var(--color-fjord);
   text-decoration-thickness: 1px;
-  text-underline-offset: 0.2em;
+  text-underline-offset: 0.22em;
   transition: color var(--ease-fast), border-color var(--ease-fast), background-color var(--ease-fast);
 }
 
@@ -89,25 +99,26 @@ h1, h2, h3, h4 {
   margin: 0;
   font-family: var(--font-serif);
   font-weight: 500;
+  font-optical-sizing: auto;
   color: var(--color-ink);
 }
 
 h1 {
   font-size: var(--text-display);
-  line-height: 1.06;
-  letter-spacing: -0.025em;
+  line-height: 1.03;
+  letter-spacing: -0.028em;
 }
 
 h2 {
   font-size: var(--text-h2);
-  line-height: 1.18;
-  letter-spacing: -0.018em;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
 }
 
 h3 {
   font-size: var(--text-h3);
-  line-height: 1.28;
-  letter-spacing: -0.012em;
+  line-height: 1.26;
+  letter-spacing: -0.014em;
 }
 
 p {
@@ -121,25 +132,47 @@ p:last-child {
 
 .lead {
   font-size: var(--text-lead);
-  line-height: 1.62;
-  letter-spacing: -0.005em;
+  line-height: 1.65;
+  letter-spacing: -0.006em;
   color: var(--color-ink-secondary);
 }
 
 .eyebrow {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
   font-family: var(--font-sans);
   font-size: var(--text-eyebrow);
-  font-weight: 600;
+  font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.14em;
   color: var(--color-terracotta);
+}
+
+.eyebrow::before {
+  content: "";
+  width: 1.35rem;
+  height: 1px;
+  background-color: var(--color-terracotta);
+  opacity: 0.7;
+  flex-shrink: 0;
 }
 
 .mono {
   font-family: var(--font-mono);
-  font-size: 0.8125rem;
-  letter-spacing: 0.01em;
+  font-size: 0.8rem;
+  letter-spacing: 0.015em;
+}
+
+/* Literary drop-cap for opening biography paragraph */
+.about-prose p:first-of-type::first-letter {
+  float: left;
+  font-family: var(--font-serif);
+  font-size: 3.45rem;
+  font-weight: 500;
+  line-height: 0.84;
+  padding: 0.25rem 0.65rem 0.1rem 0;
+  color: var(--color-fjord);
 }
 
 /* Reveal animation (progressive enhancement) */

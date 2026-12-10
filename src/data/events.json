@@ -5,6 +5,8 @@
     "isoDate": "2026-12-17",
     "url": "https://fagbokforlaget.hoopla.no/event/ungdomskriminalitet-bokbad",
     "nb": {
+      "dayNum": "17",
+      "monthYear": "DES 2026",
       "dateDisplay": "17. desember 2026",
       "city": "Stavanger",
       "type": "Bokbad",
@@ -14,6 +16,8 @@
       "cta": "Meld deg på (Hoopla)"
     },
     "en": {
+      "dayNum": "17",
+      "monthYear": "DEC 2026",
       "dateDisplay": "17 December 2026",
       "city": "Stavanger",
       "type": "Author Talk",
@@ -29,6 +33,8 @@
     "isoDate": "2026-11-26",
     "url": "https://litteraturhusetitrondheim.no/program/prisvinner-zemir-popovac-ungdomskriminalitet-veier-inn-og-veier-ut/",
     "nb": {
+      "dayNum": "26",
+      "monthYear": "NOV 2026",
       "dateDisplay": "26. november 2026",
       "city": "Trondheim",
       "type": "Foredrag & samtale",
@@ -38,6 +44,8 @@
       "cta": "Se programside"
     },
     "en": {
+      "dayNum": "26",
+      "monthYear": "NOV 2026",
       "dateDisplay": "26 November 2026",
       "city": "Trondheim",
       "type": "Lecture & Talk",
@@ -53,6 +61,8 @@
     "isoDate": "2026-11-24",
     "url": "https://www.litteraturhuset.no/nb/arrangement/ungdomskriminalitet-veier-inn-og-veier-ut",
     "nb": {
+      "dayNum": "24",
+      "monthYear": "NOV 2026",
       "dateDisplay": "24. november 2026",
       "city": "Oslo",
       "type": "Boklansering",
@@ -62,6 +72,8 @@
       "cta": "Se hos Litteraturhuset"
     },
     "en": {
+      "dayNum": "24",
+      "monthYear": "NOV 2026",
       "dateDisplay": "24 November 2026",
       "city": "Oslo",
       "type": "Book Launch",
@@ -77,6 +89,8 @@
     "isoDate": "2026-09-10",
     "url": "https://www.psykologforeningen.no/aktuelt/--det-handler-om-kontakt",
     "nb": {
+      "dayNum": "10",
+      "monthYear": "SEP 2026",
       "dateDisplay": "10. september 2026",
       "city": "Oslo",
       "type": "Prisutdeling",
@@ -86,6 +100,8 @@
       "cta": "Les omtalen"
     },
     "en": {
+      "dayNum": "10",
+      "monthYear": "SEP 2026",
       "dateDisplay": "10 September 2026",
       "city": "Oslo",
       "type": "Award Ceremony",
@@ -101,6 +117,8 @@
     "isoDate": "2026-05-14",
     "url": "https://litteraturhusetitrondheim.no/program/zemir-popovac-barn-som-utover-vold/",
     "nb": {
+      "dayNum": "MAI",
+      "monthYear": "2026",
       "dateDisplay": "Mai 2026",
       "city": "Trondheim",
       "type": "Foredrag",
@@ -110,6 +128,8 @@
       "cta": "Se programside"
     },
     "en": {
+      "dayNum": "MAY",
+      "monthYear": "2026",
       "dateDisplay": "May 2026",
       "city": "Trondheim",
       "type": "Lecture",
@@ -125,6 +145,8 @@
     "isoDate": "2026-03-23",
     "url": "https://www.sv.uio.no/psi/forskning/aktuelt/arrangementer/gjesteforelesninger-og-seminarer/psykologi-og-verden/ungdomskriminalitet.html",
     "nb": {
+      "dayNum": "23",
+      "monthYear": "MAR 2026",
       "dateDisplay": "23. mars 2026",
       "city": "Oslo",
       "type": "Gjesteforelesning",
@@ -134,6 +156,8 @@
       "cta": "Se hos UiO"
     },
     "en": {
+      "dayNum": "23",
+      "monthYear": "MAR 2026",
       "dateDisplay": "23 March 2026",
       "city": "Oslo",
       "type": "Guest Lecture",

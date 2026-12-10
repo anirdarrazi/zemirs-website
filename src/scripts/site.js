@@ -5,6 +5,16 @@
 (function () {
   document.documentElement.classList.add('js-ready');
 
+  // Scroll-aware header elevation
+  const siteHeader = document.querySelector('.site-header');
+  if (siteHeader) {
+    const syncHeader = () => {
+      siteHeader.classList.toggle('is-scrolled', window.scrollY > 12);
+    };
+    syncHeader();
+    window.addEventListener('scroll', syncHeader, { passive: true });
+  }
+
   // Mobile navigation drawer
   const navToggle = document.getElementById('nav-toggle');
   const siteNav = document.getElementById('site-nav');
@@ -31,6 +41,33 @@
         navToggle.focus();
       }
     });
+  }
+
+  // Active section highlight in primary navigation
+  const navLinks = Array.from(document.querySelectorAll('.site-nav__link[href*="#"]'));
+  if (navLinks.length > 0 && 'IntersectionObserver' in window) {
+    const sectionMap = new Map();
+    navLinks.forEach((link) => {
+      const hash = link.getAttribute('href')?.split('#')[1];
+      const section = hash ? document.getElementById(hash) : null;
+      if (section) sectionMap.set(section, link);
+    });
+
+    if (sectionMap.size > 0) {
+      const spy = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              navLinks.forEach((l) => l.classList.remove('is-active'));
+              const activeLink = sectionMap.get(entry.target);
+              if (activeLink) activeLink.classList.add('is-active');
+            }
+          });
+        },
+        { rootMargin: '-22% 0px -62% 0px', threshold: 0.01 }
+      );
+      sectionMap.forEach((_, section) => spy.observe(section));
+    }
   }
 
   // Event status filtering (All / Upcoming / Past)

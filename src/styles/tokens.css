@@ -4,50 +4,53 @@
    ========================================================================== */
 
 :root {
-  /* Surface Palette */
-  --color-paper: #F8F6F1;
+  /* Surface Palette — Munken rag paper & deep Norwegian fjord */
+  --color-paper: #F8F5EF;
   --color-surface: #FFFFFF;
-  --color-surface-warm: #EFECE4;
-  --color-surface-stone: #E4DFD3;
-  --color-fjord-deep: #13232A;
+  --color-surface-warm: #EFECE3;
+  --color-surface-mat: #F2EFE7;
+  --color-surface-stone: #E4DFD2;
+  --color-fjord-deep: #102028;
+  --color-fjord-deep-soft: #172D37;
 
-  /* Ink Palette */
-  --color-ink: #182024;
-  --color-ink-secondary: #434E54;
-  --color-ink-muted: #636E74;
-  --color-ink-on-dark: #F5F2EB;
-  --color-ink-on-dark-muted: #B7C4C9;
+  /* Ink Palette — WCAG AAA primary & secondary */
+  --color-ink: #161E22;
+  --color-ink-secondary: #3E4A50;
+  --color-ink-muted: #5F6B72;
+  --color-ink-on-dark: #F6F3EC;
+  --color-ink-on-dark-muted: #B6C5CB;
 
   /* Brand & Semantic Accents */
-  --color-fjord: #1F4351;
-  --color-fjord-hover: #16323D;
-  --color-fjord-soft: #E5EEF1;
-  --color-terracotta: #A64A2B;
-  --color-terracotta-hover: #883A20;
-  --color-terracotta-soft: #F5E7E1;
-  --color-sage: #3F5E52;
-  --color-sage-soft: #E5EEEA;
+  --color-fjord: #1A3E4C;
+  --color-fjord-hover: #122E39;
+  --color-fjord-soft: #E4EEF1;
+  --color-terracotta: #A24729;
+  --color-terracotta-hover: #83361D;
+  --color-terracotta-soft: #F5E6DF;
+  --color-brass: #B69259;
+  --color-sage: #38584B;
+  --color-sage-soft: #E3EEE9;
 
-  /* Borders */
-  --color-border: rgba(24, 32, 36, 0.11);
-  --color-border-strong: rgba(24, 32, 36, 0.22);
-  --color-border-on-dark: rgba(245, 242, 235, 0.16);
+  /* Hairline Borders */
+  --color-border: rgba(22, 30, 34, 0.1);
+  --color-border-strong: rgba(22, 30, 34, 0.2);
+  --color-border-on-dark: rgba(246, 243, 236, 0.15);
 
   /* Typography */
   --font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
   --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
 
-  --text-display: clamp(2.5rem, 4.8vw, 4.15rem);
-  --text-h1: clamp(2.125rem, 3.8vw, 3.25rem);
-  --text-h2: clamp(1.625rem, 2.5vw, 2.25rem);
-  --text-h3: clamp(1.25rem, 1.6vw, 1.5rem);
-  --text-lead: clamp(1.0625rem, 1.3vw, 1.25rem);
+  --text-display: clamp(2.8rem, 5.2vw, 4.4rem);
+  --text-h1: clamp(2.2rem, 3.8vw, 3.35rem);
+  --text-h2: clamp(1.75rem, 2.7vw, 2.45rem);
+  --text-h3: clamp(1.28rem, 1.7vw, 1.58rem);
+  --text-lead: clamp(1.0625rem, 1.3vw, 1.225rem);
   --text-body: 1rem;
   --text-small: 0.875rem;
-  --text-eyebrow: 0.75rem;
+  --text-eyebrow: 0.725rem;
 
-  /* Spacing Scale */
+  /* Spacing Scale (4px rhythm) */
   --space-1: 0.25rem;
   --space-2: 0.5rem;
   --space-3: 0.75rem;
@@ -72,13 +75,18 @@
   --radius-lg: 14px;
   --radius-pill: 999px;
 
-  /* Elevation & Depth */
-  --shadow-card: 0 1px 2px rgba(19, 35, 42, 0.05), 0 8px 24px rgba(19, 35, 42, 0.04);
-  --shadow-card-hover: 0 4px 12px rgba(19, 35, 42, 0.08), 0 18px 36px rgba(19, 35, 42, 0.08);
-  --shadow-book: -6px 14px 28px rgba(19, 35, 42, 0.16), -2px 4px 8px rgba(19, 35, 42, 0.10);
+  /* Elevation & Physical Book Depth */
+  --shadow-header: 0 4px 20px rgba(16, 32, 40, 0.06);
+  --shadow-card: 0 1px 2px rgba(16, 32, 40, 0.04), 0 10px 28px rgba(16, 32, 40, 0.045);
+  --shadow-card-hover: 0 4px 14px rgba(16, 32, 40, 0.07), 0 22px 44px rgba(16, 32, 40, 0.08);
+  --shadow-book:
+    -10px 18px 34px rgba(16, 32, 40, 0.18),
+    -3px 6px 12px rgba(16, 32, 40, 0.1),
+    3px 2px 0 rgba(255, 255, 255, 0.85),
+    4px 3px 0 rgba(22, 30, 34, 0.12);
 
   /* Motion */
-  --ease-fast: 160ms cubic-bezier(0.2, 0.8, 0.2, 1);
-  --ease-base: 260ms cubic-bezier(0.2, 0.8, 0.2, 1);
-  --ease-slow: 520ms cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-fast: 170ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-base: 280ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-slow: 540ms cubic-bezier(0.16, 1, 0.3, 1);
 }
