@@ -52,7 +52,10 @@
           const status = row.getAttribute('data-event-status');
           const matches = filter === 'all' || status === filter;
           row.hidden = !matches;
-          if (matches) visibleCount += 1;
+          if (matches) {
+            row.classList.add('is-visible');
+            visibleCount += 1;
+          }
         });
 
         if (emptyState) {
@@ -74,7 +77,7 @@
           }
         });
       },
-      { rootMargin: '0px 0px -6% 0px', threshold: 0.05 }
+      { rootMargin: '200px 0px 200px 0px', threshold: 0.01 }
     );
 
     revealNodes.forEach((node) => observer.observe(node));
