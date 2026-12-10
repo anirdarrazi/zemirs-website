@@ -69,9 +69,7 @@ function renderHeader(lang) {
   <header class="site-header" id="top">
     <div class="container site-header__inner">
       <a class="brand-mark" href="${homeHref}" id="brand-home-link">
-        <span class="brand-mark__crest" aria-hidden="true">ZP</span>
         <span class="brand-mark__name">Zemir Popovac</span>
-        <span class="brand-mark__role">${escapeHtml(t.brandRole)}</span>
       </a>
 
       <button
@@ -111,46 +109,27 @@ function renderFooter(lang) {
   const eventsHref = `${homeHref}#${lang === 'nb' ? 'arrangementer' : 'events'}`;
   const aboutHref = `${homeHref}#${lang === 'nb' ? 'om' : 'about'}`;
   const speakingHref = `${homeHref}#${lang === 'nb' ? 'foredrag' : 'speaking'}`;
-  const backToTopLabel = lang === 'nb' ? 'Til toppen ↑' : 'Back to top ↑';
 
   return `
   <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <p class="brand-mark__name" style="color: var(--color-ink-on-dark); margin-bottom: var(--space-3);">Zemir Popovac</p>
-          <p style="color: var(--color-ink-on-dark-muted); max-width: 34ch; font-size: 0.9375rem;">${escapeHtml(t.footer.tagline)}</p>
-        </div>
-
-        <div>
-          <h2 class="footer-heading">${escapeHtml(t.footer.navHeading)}</h2>
-          <ul class="footer-links">
-            <li><a href="${booksHref}">${escapeHtml(t.nav.books)}</a></li>
-            <li><a href="${eventsHref}">${escapeHtml(t.nav.events)}</a></li>
-            <li><a href="${aboutHref}">${escapeHtml(t.nav.about)}</a></li>
-            <li><a href="${speakingHref}">${escapeHtml(t.nav.speaking)}</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <h2 class="footer-heading">${escapeHtml(t.footer.resourcesHeading)}</h2>
-          <ul class="footer-links">
-            <li><a href="${site.author.fagbokforlagetUrl}" target="_blank" rel="noopener noreferrer">Fagbokforlaget</a></li>
-            <li><a href="${site.author.norliAuthorUrl}" target="_blank" rel="noopener noreferrer">Norli</a></li>
-            <li><a href="${site.author.arkAuthorUrl}" target="_blank" rel="noopener noreferrer">ARK Bokhandel</a></li>
-            <li><a href="${site.author.awardArticleUrl}" target="_blank" rel="noopener noreferrer">Norsk psykologforening</a></li>
-          </ul>
-        </div>
+    <div class="container footer-minimal">
+      <div class="footer-minimal__left">
+        <span class="brand-mark__name" style="color: var(--color-ink-on-dark); font-size: 1.15rem;">Zemir Popovac</span>
+        <span class="footer-minimal__copy">${escapeHtml(t.footer.copyright)}</span>
       </div>
 
-      <div class="footer-bottom">
-        <span>${escapeHtml(t.footer.copyright)}</span>
-        <div class="footer-bottom__right">
-          <a class="back-to-top" href="#top">${backToTopLabel}</a>
-          <div class="lang-switch" style="background: rgba(255,255,255,0.06); border-color: var(--color-border-on-dark);">
-            <a class="lang-switch__option" href="/" style="${lang === 'nb' ? '' : 'color: var(--color-ink-on-dark-muted);'}" ${lang === 'nb' ? 'aria-current="true"' : ''}>Norsk</a>
-            <a class="lang-switch__option" href="/en/" style="${lang === 'en' ? '' : 'color: var(--color-ink-on-dark-muted);'}" ${lang === 'en' ? 'aria-current="true"' : ''}>English</a>
-          </div>
+      <ul class="footer-minimal__links">
+        <li><a href="${booksHref}">${escapeHtml(t.nav.books)}</a></li>
+        <li><a href="${eventsHref}">${escapeHtml(t.nav.events)}</a></li>
+        <li><a href="${aboutHref}">${escapeHtml(t.nav.about)}</a></li>
+        <li><a href="${speakingHref}">${escapeHtml(t.nav.speaking)}</a></li>
+      </ul>
+
+      <div class="footer-bottom__right">
+        <a class="back-to-top" href="#top">${escapeHtml(t.footer.backToTop)}</a>
+        <div class="lang-switch" style="background: rgba(255,255,255,0.06); border-color: var(--color-border-on-dark);">
+          <a class="lang-switch__option" href="/" style="${lang === 'nb' ? '' : 'color: var(--color-ink-on-dark-muted);'}" ${lang === 'nb' ? 'aria-current="true"' : ''}>NO</a>
+          <a class="lang-switch__option" href="/en/" style="${lang === 'en' ? '' : 'color: var(--color-ink-on-dark-muted);'}" ${lang === 'en' ? 'aria-current="true"' : ''}>EN</a>
         </div>
       </div>
     </div>
@@ -211,17 +190,10 @@ function renderHomePage(lang) {
   const upcomingCount = events.filter((e) => e.status === 'upcoming').length;
   const pastCount = events.filter((e) => e.status === 'past').length;
 
-  const affiliationsLabel = lang === 'nb' ? 'Tilknytninger' : 'Affiliations';
-  const affiliationsItems =
-    lang === 'nb'
-      ? ['Universitetet i Oslo', 'NTNU', 'Politihøgskolen', 'Fagbokforlaget', 'Favne Psykologbistand']
-      : ['University of Oslo', 'NTNU', 'Norwegian Police University College', 'Fagbokforlaget', 'Favne Psykologbistand'];
-
   const booksHtml = books
-    .map((book, bookIdx) => {
+    .map((book) => {
       const b = book[lang];
       const badgeClass = book.featured ? 'badge--terracotta' : 'badge--fjord';
-      const indexLabel = `0${bookIdx + 1} / 0${books.length}`;
       const titleLine = b.translatedTitle
         ? `<h3>${escapeHtml(b.translatedTitle)}</h3><p class="mono" style="margin: 0; color: var(--color-ink-muted);">${escapeHtml(b.title)} — ${escapeHtml(b.subtitle)}</p>`
         : `<h3>${escapeHtml(b.title)}: ${escapeHtml(b.subtitle)}</h3>`;
@@ -242,12 +214,9 @@ function renderHomePage(lang) {
         )
         .join('');
 
-      const themesHtml = b.themes.map((theme) => `<li>${escapeHtml(theme)}</li>`).join('');
-
       return `
       <article class="book-card" id="book-${book.id}" data-reveal>
         <div class="book-stage">
-          <span class="book-stage__index" aria-hidden="true">${indexLabel}</span>
           <figure class="book-jacket">
             <img
               class="book-jacket__art"
@@ -263,7 +232,7 @@ function renderHomePage(lang) {
         <div class="book-content">
           <div class="book-meta-row">
             <span class="badge ${badgeClass}">${escapeHtml(b.badge)}</span>
-            <span class="mono" style="color: var(--color-ink-muted);">${escapeHtml(t.booksSection.isbnLabel)} ${escapeHtml(book.isbn)}</span>
+            <span class="mono" style="color: var(--color-ink-muted);">${escapeHtml(book.publisher)} · ${book.pages} ${escapeHtml(t.booksSection.pagesSuffix)} · ${escapeHtml(book.isbn)}</span>
           </div>
 
           <div style="display: grid; gap: var(--space-2);">
@@ -272,43 +241,12 @@ function renderHomePage(lang) {
 
           <p class="lead" style="margin: 0; font-size: 1.03125rem;">${escapeHtml(b.summary)}</p>
 
-          <div class="book-specs">
-            <div class="book-spec">
-              <span class="book-spec__label">${escapeHtml(t.booksSection.publisherLabel)}</span>
-              <span class="book-spec__value">${escapeHtml(book.publisher)}</span>
-            </div>
-            <div class="book-spec">
-              <span class="book-spec__label">${escapeHtml(t.booksSection.yearLabel)}</span>
-              <span class="book-spec__value">${book.year}</span>
-            </div>
-            <div class="book-spec">
-              <span class="book-spec__label">${escapeHtml(t.booksSection.pagesLabel)}</span>
-              <span class="book-spec__value">${book.pages}</span>
-            </div>
-            <div class="book-spec">
-              <span class="book-spec__label">${escapeHtml(t.booksSection.formatLabel)}</span>
-              <span class="book-spec__value">${escapeHtml(b.format)}</span>
-            </div>
-          </div>
-
-          <ul class="book-themes" aria-label="${lang === 'nb' ? 'Temaer' : 'Key themes'}">
-            ${themesHtml}
-          </ul>
-
           <div class="book-retailers">
             <span class="book-retailers__label">${escapeHtml(t.booksSection.buyLabel)}</span>
             <div class="book-retailers__links">
               ${retailersHtml}
             </div>
           </div>
-
-          <details class="book-disclosure">
-            <summary>${escapeHtml(t.booksSection.detailsToggle)}</summary>
-            <div class="book-disclosure__body">
-              <p>${escapeHtml(b.details)}</p>
-              <p><strong>${escapeHtml(t.booksSection.audienceHeading)}</strong> ${escapeHtml(b.audience)}</p>
-            </div>
-          </details>
         </div>
       </article>`;
     })
@@ -318,9 +256,6 @@ function renderHomePage(lang) {
     .map((ev) => {
       const e = ev[lang];
       const isUpcoming = ev.status === 'upcoming';
-      const statusBadge = isUpcoming
-        ? `<span class="badge badge--sage">${escapeHtml(t.eventsSection.upcomingBadge)}</span>`
-        : `<span class="badge badge--neutral">${escapeHtml(t.eventsSection.pastBadge)}</span>`;
 
       return `
       <article class="event-row ${isUpcoming ? 'event-row--upcoming' : ''}" data-event-status="${ev.status}" data-reveal>
@@ -333,13 +268,9 @@ function renderHomePage(lang) {
         </div>
 
         <div class="event-body">
-          <div class="event-body__meta">
-            ${statusBadge}
-            <span class="badge badge--fjord">${escapeHtml(e.type)}</span>
-          </div>
+          ${isUpcoming ? `<div class="event-body__meta"><span class="badge badge--sage">${escapeHtml(t.eventsSection.upcomingBadge)}</span></div>` : ''}
           <h3>${escapeHtml(e.title)}</h3>
           <div class="event-body__venue">${escapeHtml(e.venue)}</div>
-          <p class="event-body__desc">${escapeHtml(e.description)}</p>
         </div>
 
         <div>
@@ -350,7 +281,7 @@ function renderHomePage(lang) {
             target="_blank"
             rel="noopener noreferrer"
           >
-            <span>${escapeHtml(e.cta || t.eventsSection.viewEvent)}</span>
+            <span>${escapeHtml(e.cta)}</span>
             ${externalArrowSvg()}
           </a>
         </div>
@@ -358,26 +289,14 @@ function renderHomePage(lang) {
     })
     .join('');
 
-  const factsHtml = t.hero.facts
-    .map(
-      (f) => `
-      <div>
-        <span class="hero__fact-label">${escapeHtml(f.label)}</span>
-        <span class="hero__fact-value">${escapeHtml(f.value)}</span>
-      </div>`
-    )
-    .join('');
-
   const aboutParagraphsHtml = t.aboutSection.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join('');
 
-  const [awardCred, ...otherCredentials] = t.aboutSection.credentials;
-  const credentialsHtml = otherCredentials
+  const credentialsHtml = t.aboutSection.credentials
     .map(
       (c) => `
       <li class="credentials-list__item">
         <span class="credentials-list__label">${escapeHtml(c.label)}</span>
         <span class="credentials-list__value">${escapeHtml(c.value)}</span>
-        <span class="credentials-list__detail">${escapeHtml(c.detail)}</span>
       </li>`
     )
     .join('');
@@ -397,10 +316,7 @@ function renderHomePage(lang) {
     .map(
       (link, idx) => `
       <a class="contact-link" id="contact-channel-${idx}" href="${link.url}" target="_blank" rel="noopener noreferrer">
-        <span>
-          <strong>${escapeHtml(link.title)}</strong>
-          <span class="contact-link__meta">${escapeHtml(link.meta)}</span>
-        </span>
+        <strong>${escapeHtml(link.title)}</strong>
         ${externalArrowSvg()}
       </a>`
     )
@@ -420,9 +336,6 @@ function renderHomePage(lang) {
             <a class="btn btn--primary" id="hero-cta-books" href="#${booksAnchor}">${escapeHtml(t.hero.primaryCta)}</a>
             <a class="btn btn--secondary" id="hero-cta-events" href="#${eventsAnchor}">${escapeHtml(t.hero.secondaryCta)}</a>
           </div>
-          <div class="hero__facts">
-            ${factsHtml}
-          </div>
         </div>
 
         <div class="hero__visual">
@@ -432,7 +345,6 @@ function renderHomePage(lang) {
           <blockquote class="quote-card" style="margin: 0;">
             <p class="quote-card__text">${escapeHtml(t.hero.quote)}</p>
             <footer class="quote-card__source">
-              <span>${escapeHtml(t.hero.quoteAttribution)}</span>
               <a href="${site.author.awardArticleUrl}" target="_blank" rel="noopener noreferrer">${escapeHtml(t.hero.quoteLinkLabel)}</a>
             </footer>
           </blockquote>
@@ -440,22 +352,12 @@ function renderHomePage(lang) {
       </div>
     </section>
 
-    <div class="affiliations-bar" aria-label="${escapeHtml(affiliationsLabel)}">
-      <div class="container affiliations-bar__inner">
-        <span class="affiliations-bar__label">${escapeHtml(affiliationsLabel)}</span>
-        <ul class="affiliations-bar__list">
-          ${affiliationsItems.map((item) => `<li>${escapeHtml(item)}</li>`).join('')}
-        </ul>
-      </div>
-    </div>
-
     <section class="section" id="${booksAnchor}" aria-labelledby="heading-books">
       <div class="container">
         <div class="section-header section-header--split">
-          <div style="display: grid; gap: var(--space-3); max-width: 44rem;">
+          <div style="display: grid; gap: var(--space-2);">
             <span class="eyebrow">${escapeHtml(t.booksSection.eyebrow)}</span>
             <h2 id="heading-books">${escapeHtml(t.booksSection.title)}</h2>
-            <p class="lead">${escapeHtml(t.booksSection.intro)}</p>
           </div>
           <a class="btn btn--ghost" href="${site.author.fagbokforlagetUrl}" target="_blank" rel="noopener noreferrer">
             <span>${escapeHtml(t.booksSection.allAuthorBooksLabel)}</span>
@@ -472,10 +374,9 @@ function renderHomePage(lang) {
     <section class="section section--warm" id="${eventsAnchor}" aria-labelledby="heading-events">
       <div class="container">
         <div class="section-header section-header--split">
-          <div style="display: grid; gap: var(--space-3); max-width: 42rem;">
+          <div style="display: grid; gap: var(--space-2);">
             <span class="eyebrow">${escapeHtml(t.eventsSection.eyebrow)}</span>
             <h2 id="heading-events">${escapeHtml(t.eventsSection.title)}</h2>
-            <p class="lead">${escapeHtml(t.eventsSection.intro)}</p>
           </div>
 
           <div class="filter-bar" role="group" aria-label="${lang === 'nb' ? 'Filtrer arrangementer' : 'Filter events'}">
@@ -513,18 +414,12 @@ function renderHomePage(lang) {
           </div>
         </div>
 
-        <aside class="credentials-card" aria-labelledby="heading-credentials" data-reveal>
-          <h3 id="heading-credentials">${escapeHtml(t.aboutSection.credentialsTitle)}</h3>
-          ${
-            awardCred
-              ? `
+        <aside class="credentials-card" aria-label="${lang === 'nb' ? 'Bakgrunn' : 'Background'}" data-reveal>
           <div class="award-callout">
-            <span class="award-callout__eyebrow">${escapeHtml(awardCred.label)}</span>
-            <span class="award-callout__title">${escapeHtml(awardCred.value)}</span>
-            <p class="award-callout__desc">${escapeHtml(awardCred.detail)}</p>
-          </div>`
-              : ''
-          }
+            <span class="award-callout__eyebrow">${escapeHtml(t.aboutSection.award.label)}</span>
+            <span class="award-callout__title">${escapeHtml(t.aboutSection.award.title)}</span>
+            <p class="award-callout__desc">${escapeHtml(t.aboutSection.award.detail)}</p>
+          </div>
           <ul class="credentials-list">
             ${credentialsHtml}
           </ul>
@@ -537,7 +432,6 @@ function renderHomePage(lang) {
         <div class="section-header">
           <span class="eyebrow">${escapeHtml(t.speakingSection.eyebrow)}</span>
           <h2 id="heading-speaking">${escapeHtml(t.speakingSection.title)}</h2>
-          <p class="lead">${escapeHtml(t.speakingSection.intro)}</p>
         </div>
 
         <div class="speaking-grid">
@@ -546,7 +440,7 @@ function renderHomePage(lang) {
           </div>
 
           <aside class="contact-panel" data-reveal>
-            <div style="display: grid; gap: var(--space-3);">
+            <div style="display: grid; gap: var(--space-2);">
               <h3>${escapeHtml(t.speakingSection.contactHeading)}</h3>
               <p>${escapeHtml(t.speakingSection.contactBody)}</p>
             </div>
@@ -565,7 +459,7 @@ function renderHomePage(lang) {
       {
         '@type': 'Person',
         name: 'Zemir Popovac',
-        jobTitle: lang === 'nb' ? 'Psykologspesialist, forfatter og foredragsholder' : 'Specialist Clinical Psychologist, Author and Lecturer',
+        jobTitle: lang === 'nb' ? 'Psykologspesialist og forfatter' : 'Clinical Psychologist and Author',
         alumniOf: { '@type': 'CollegeOrUniversity', name: 'University of Oslo' },
         award: 'Åse Gruda Skard-prisen 2026',
         sameAs: [site.author.fagbokforlagetUrl, site.author.norliAuthorUrl, site.author.arkAuthorUrl]
@@ -609,10 +503,10 @@ function renderNotFoundPage() {
         <div class="container container--narrow" style="text-align: center; display: grid; gap: var(--space-5); justify-items: center;">
           <span class="eyebrow">404</span>
           <h1>Siden ble ikke funnet</h1>
-          <p class="lead">Beklager, vi fant ikke siden du spurte etter. / Sorry, we could not find the page you requested.</p>
+          <p class="lead">Siden finnes ikke. / Page not found.</p>
           <div class="hero__actions" style="justify-content: center;">
-            <a class="btn btn--primary" href="/">Til norsk forside</a>
-            <a class="btn btn--secondary" href="/en/">Go to English homepage</a>
+            <a class="btn btn--primary" href="/">Norsk</a>
+            <a class="btn btn--secondary" href="/en/">English</a>
           </div>
         </div>
       </section>
@@ -642,12 +536,10 @@ ${urls}
 fs.rmSync(distDir, { recursive: true, force: true });
 fs.mkdirSync(distDir, { recursive: true });
 
-// Copy static assets, CSS, and JS (internal design system stays in repository only)
 copyRecursive(path.join(rootDir, 'public'), distDir);
 copyRecursive(path.join(__dirname, 'styles'), path.join(distDir, 'styles'));
 copyRecursive(path.join(__dirname, 'scripts'), path.join(distDir, 'scripts'));
 
-// Render bilingual HTML pages
 writeHtml('index.html', renderHomePage('nb'));
 writeHtml('en/index.html', renderHomePage('en'));
 writeHtml('404.html', renderNotFoundPage());
