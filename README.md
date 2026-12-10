@@ -8,9 +8,8 @@ Bilingual (**Norwegian Bokmål** & **English**) static website and **Nordlys & P
 | --- | --- | --- |
 | `/` | Norwegian (`nb`) | Main author site: Hero, Books & Buy Links, Events, Biography, Speaking |
 | `/en/` | English (`en`) | Full English edition |
-| `/design-system/` | Norwegian (`nb`) | Interactive Design System documentation & live component specimens |
-| `/en/design-system/` | English (`en`) | English Design System documentation & live component specimens |
-| `/design-system/tokens.json` | JSON | Machine-readable W3C Design Tokens |
+
+Design system tokens and guidelines are kept internally in [`DESIGN_SYSTEM.md`](./DESIGN_SYSTEM.md) and [`design-system/tokens.json`](./design-system/tokens.json) and are not published as public routes.
 
 ## Project Structure
 

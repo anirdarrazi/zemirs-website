@@ -9,7 +9,6 @@ const distDir = path.join(rootDir, 'dist');
 const site = JSON.parse(fs.readFileSync(path.join(__dirname, 'data/site.json'), 'utf8'));
 const books = JSON.parse(fs.readFileSync(path.join(__dirname, 'data/books.json'), 'utf8'));
 const events = JSON.parse(fs.readFileSync(path.join(__dirname, 'data/events.json'), 'utf8'));
-const tokens = JSON.parse(fs.readFileSync(path.join(rootDir, 'design-system/tokens.json'), 'utf8'));
 
 function escapeHtml(value) {
   return String(value ?? '')
@@ -44,17 +43,13 @@ function externalArrowSvg() {
   return `<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 }
 
-function renderHeader(lang, activePage) {
+function renderHeader(lang) {
   const t = site[lang];
   const homeHref = lang === 'nb' ? '/' : '/en/';
-  const dsHref = lang === 'nb' ? '/design-system/' : '/en/design-system/';
   const booksHref = `${homeHref}#${lang === 'nb' ? 'boker' : 'books'}`;
   const eventsHref = `${homeHref}#${lang === 'nb' ? 'arrangementer' : 'events'}`;
   const aboutHref = `${homeHref}#${lang === 'nb' ? 'om' : 'about'}`;
   const speakingHref = `${homeHref}#${lang === 'nb' ? 'foredrag' : 'speaking'}`;
-
-  const switchToNb = activePage === 'design-system' ? '/design-system/' : '/';
-  const switchToEn = activePage === 'design-system' ? '/en/design-system/' : '/en/';
 
   return `
   <header class="site-header">
@@ -83,12 +78,11 @@ function renderHeader(lang, activePage) {
           <li><a class="site-nav__link" href="${eventsHref}">${escapeHtml(t.nav.events)}</a></li>
           <li><a class="site-nav__link" href="${aboutHref}">${escapeHtml(t.nav.about)}</a></li>
           <li><a class="site-nav__link" href="${speakingHref}">${escapeHtml(t.nav.speaking)}</a></li>
-          <li><a class="site-nav__link" href="${dsHref}" ${activePage === 'design-system' ? 'aria-current="page"' : ''}>${escapeHtml(t.nav.designSystem)}</a></li>
         </ul>
 
         <div class="lang-switch" role="group" aria-label="${lang === 'nb' ? 'Velg språk' : 'Choose language'}">
-          <a class="lang-switch__option" id="lang-switch-nb" href="${switchToNb}" hreflang="nb" ${lang === 'nb' ? 'aria-current="true"' : ''}>NO</a>
-          <a class="lang-switch__option" id="lang-switch-en" href="${switchToEn}" hreflang="en" ${lang === 'en' ? 'aria-current="true"' : ''}>EN</a>
+          <a class="lang-switch__option" id="lang-switch-nb" href="/" hreflang="nb" ${lang === 'nb' ? 'aria-current="true"' : ''}>NO</a>
+          <a class="lang-switch__option" id="lang-switch-en" href="/en/" hreflang="en" ${lang === 'en' ? 'aria-current="true"' : ''}>EN</a>
         </div>
       </nav>
     </div>
@@ -98,7 +92,6 @@ function renderHeader(lang, activePage) {
 function renderFooter(lang) {
   const t = site[lang];
   const homeHref = lang === 'nb' ? '/' : '/en/';
-  const dsHref = lang === 'nb' ? '/design-system/' : '/en/design-system/';
   const booksHref = `${homeHref}#${lang === 'nb' ? 'boker' : 'books'}`;
   const eventsHref = `${homeHref}#${lang === 'nb' ? 'arrangementer' : 'events'}`;
   const aboutHref = `${homeHref}#${lang === 'nb' ? 'om' : 'about'}`;
@@ -126,10 +119,10 @@ function renderFooter(lang) {
         <div>
           <h2 class="footer-heading">${escapeHtml(t.footer.resourcesHeading)}</h2>
           <ul class="footer-links">
-            <li><a href="${dsHref}">${escapeHtml(t.footer.designSystemLink)}</a></li>
             <li><a href="${site.author.fagbokforlagetUrl}" target="_blank" rel="noopener noreferrer">Fagbokforlaget</a></li>
             <li><a href="${site.author.norliAuthorUrl}" target="_blank" rel="noopener noreferrer">Norli</a></li>
             <li><a href="${site.author.arkAuthorUrl}" target="_blank" rel="noopener noreferrer">ARK Bokhandel</a></li>
+            <li><a href="${site.author.awardArticleUrl}" target="_blank" rel="noopener noreferrer">Norsk psykologforening</a></li>
           </ul>
         </div>
       </div>
@@ -145,7 +138,7 @@ function renderFooter(lang) {
   </footer>`;
 }
 
-function renderDocument({ lang, title, description, canonicalPath, nbPath, enPath, activePage, extraCss = '', jsonLd, bodyHtml }) {
+function renderDocument({ lang, title, description, canonicalPath, nbPath, enPath, jsonLd, bodyHtml }) {
   const t = site[lang];
   return `<!DOCTYPE html>
 <html lang="${lang}">
@@ -162,7 +155,7 @@ function renderDocument({ lang, title, description, canonicalPath, nbPath, enPat
   <meta property="og:type" content="website" />
   <meta property="og:title" content="${escapeHtml(title)}" />
   <meta property="og:description" content="${escapeHtml(description)}" />
-  <meta property="og:image" content="/images/hero-study.jpg" />
+  <meta property="og:image" content="/images/zemir-popovac.png" />
   <meta property="og:locale" content="${lang === 'nb' ? 'nb_NO' : 'en_US'}" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -174,12 +167,11 @@ function renderDocument({ lang, title, description, canonicalPath, nbPath, enPat
   <link rel="stylesheet" href="/styles/base.css" />
   <link rel="stylesheet" href="/styles/layout.css" />
   <link rel="stylesheet" href="/styles/components.css" />
-  ${extraCss ? `<link rel="stylesheet" href="${extraCss}" />` : ''}
   ${jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd)}</script>` : ''}
 </head>
 <body>
   <a class="skip-link" href="#main-content">${escapeHtml(t.skipToContent)}</a>
-  ${renderHeader(lang, activePage)}
+  ${renderHeader(lang)}
   <main id="main-content">
     ${bodyHtml}
   </main>
@@ -387,7 +379,7 @@ function renderHomePage(lang) {
 
         <div class="hero__visual">
           <figure class="hero__frame" style="margin: 0;">
-            <img src="/images/hero-study.jpg" alt="${escapeHtml(t.hero.imageAlt)}" width="1200" height="900" />
+            <img src="/images/zemir-popovac.png" alt="${escapeHtml(t.hero.imageAlt)}" width="960" height="637" />
           </figure>
           <blockquote class="quote-card" style="margin: 0;">
             <p class="quote-card__text">${escapeHtml(t.hero.quote)}</p>
@@ -523,244 +515,7 @@ function renderHomePage(lang) {
     canonicalPath: lang === 'nb' ? '/' : '/en/',
     nbPath: '/',
     enPath: '/en/',
-    activePage: 'home',
     jsonLd,
-    bodyHtml
-  });
-}
-
-function renderDesignSystemPage(lang) {
-  const isNb = lang === 'nb';
-  const title = isNb
-    ? 'Designsystem — Nordlys & Papir | Zemir Popovac'
-    : 'Design System — Nordlys & Papir | Zemir Popovac';
-  const description = isNb
-    ? 'Komplett designsystem med fargetokens, typografi, mellomrom, bokomslag og redaksjonelle komponenter for Zemir Popovacs nettsted.'
-    : 'Complete editorial design system with color tokens, typography, spacing, tactile book jackets, and components for Zemir Popovac’s author website.';
-
-  const swatches = [
-    { name: 'Paper Canvas', token: '--color-paper', hex: tokens.color.surface.paper.value, role: isNb ? 'Hovedbakgrunn (ubleket nordisk papir)' : tokens.color.surface.paper.role },
-    { name: 'Surface Elevated', token: '--color-surface', hex: tokens.color.surface.elevated.value, role: isNb ? 'Kortflater, header og kontroller' : tokens.color.surface.elevated.role },
-    { name: 'Surface Warm', token: '--color-surface-warm', hex: tokens.color.surface.warm.value, role: isNb ? 'Veksling mellom redaksjonelle seksjoner' : tokens.color.surface.warm.role },
-    { name: 'Fjord Deep', token: '--color-fjord-deep', hex: tokens.color.surface.fjordDeep.value, role: isNb ? 'Sitatkort, kontaktpanel og bunntekst' : tokens.color.surface.fjordDeep.role },
-    { name: 'Ink Primary', token: '--color-ink', hex: tokens.color.ink.primary.value, role: isNb ? 'Hovedoverskrifter og brødtekst (AAA 15.3:1)' : tokens.color.ink.primary.role },
-    { name: 'Ink Secondary', token: '--color-ink-secondary', hex: tokens.color.ink.secondary.value, role: isNb ? 'Ingress og løpende tekst (AAA 7.9:1)' : tokens.color.ink.secondary.role },
-    { name: 'Brand Fjord', token: '--color-fjord', hex: tokens.color.brand.fjord.value, role: isNb ? 'Primærknapper, lenker og faglig tyngde' : tokens.color.brand.fjord.role },
-    { name: 'Accent Terracotta', token: '--color-terracotta', hex: tokens.color.brand.terracotta.value, role: isNb ? 'Utmerkelser, stikkord og fokusmarkering' : tokens.color.brand.terracotta.role },
-    { name: 'Semantic Sage', token: '--color-sage', hex: tokens.color.brand.sage.value, role: isNb ? 'Kommende arrangementer og tilgjengelighet' : tokens.color.brand.sage.role }
-  ];
-
-  const copiedLabel = isNb ? 'Kopiert!' : 'Copied!';
-  const swatchesHtml = swatches
-    .map(
-      (s) => `
-      <div class="swatch-card">
-        <div class="swatch-card__color" style="background-color: var(${s.token});"></div>
-        <div class="swatch-card__body">
-          <span class="swatch-card__name">${escapeHtml(s.name)}</span>
-          <button type="button" class="swatch-card__token" data-copy-token="${s.token}" data-copied-label="${copiedLabel}" title="${isNb ? 'Kopier CSS-variabel' : 'Copy CSS variable'}">${s.token}</button>
-          <span class="swatch-card__hex">${escapeHtml(s.hex)}</span>
-          <span class="swatch-card__role">${escapeHtml(s.role)}</span>
-        </div>
-      </div>`
-    )
-    .join('');
-
-  const spacingEntries = Object.entries(tokens.spacing).map(
-    ([key, rem]) => `
-    <div class="spacing-row">
-      <span class="mono">--space-${key}</span>
-      <span class="mono" style="color: var(--color-ink-muted);">${rem}</span>
-      <div class="spacing-bar" style="width: min(100%, calc(${rem} * 3.5));"></div>
-    </div>`
-  ).join('');
-
-  const principles = isNb
-    ? [
-        { title: 'Skandinavisk redaksjonell ro', desc: 'Rikelig luft, varme papirflater og tydelig hierarki som lar faglig tyngde og relasjonelt innhold stå i sentrum.' },
-        { title: 'Klinisk klarhet & tilgjengelighet', desc: 'WCAG AAA-kontrast på hovedtekst, full støtte for tastaturnavigasjon, skjermlesere og redusert bevegelse.' },
-        { title: 'Tospråklig presisjon (NO / EN)', desc: 'Full glyfdekning for Æ Ø Å i både antikva og grotesk skrift, samt identisk struktur på norsk og engelsk.' },
-        { title: 'Null rammeverksballast', desc: 'Ren CSS med design-tokens og statisk HTML levert fra Cloudflare Workers Static Assets med minimal lastetid.' }
-      ]
-    : [
-        { title: 'Scandinavian Editorial Calm', desc: 'Generous whitespace, warm rag-paper surfaces, and disciplined hierarchy that let scholarship and human nuance lead.' },
-        { title: 'Clinical Clarity & Accessibility', desc: 'WCAG AAA contrast on primary prose, full keyboard operability, semantic landmarks, and reduced-motion support.' },
-        { title: 'Bilingual Precision (NO / EN)', desc: 'Crisp Norwegian Æ Ø Å glyph support across serif and sans faces, with symmetric bilingual architecture.' },
-        { title: 'Zero Framework Bloat', desc: 'Token-driven vanilla CSS and static HTML delivered globally via Cloudflare Workers Static Assets.' }
-      ];
-
-  const principlesHtml = principles
-    .map(
-      (p, idx) => `
-      <article class="principle-card">
-        <span class="topic-card__num">0${idx + 1}</span>
-        <h3>${escapeHtml(p.title)}</h3>
-        <p style="font-size: 0.9125rem;">${escapeHtml(p.desc)}</p>
-      </article>`
-    )
-    .join('');
-
-  const bodyHtml = `
-    <section class="ds-hero">
-      <div class="container">
-        <span class="eyebrow">${isNb ? 'Designsystem · Versjon 1.0' : 'Design System · Version 1.0'}</span>
-        <h1 style="margin-top: var(--space-3);">Nordlys &amp; Papir</h1>
-        <p class="lead" style="max-width: 48rem; margin-top: var(--space-4);">
-          ${
-            isNb
-              ? 'Et redaksjonelt designsystem utviklet for forfatter og psykologspesialist Zemir Popovac. Inspirert av nordisk bokkunst, Litteraturhuset og varm faglig troverdighet.'
-              : 'An editorial design system crafted for Norwegian psychologist and author Zemir Popovac. Inspired by Nordic bookmaking, literary houses, and warm clinical authority.'
-          }
-        </p>
-        <div class="ds-hero__meta">
-          <a class="btn btn--primary btn--sm" href="/design-system/tokens.json" target="_blank" rel="noopener noreferrer">
-            <span>${isNb ? 'Last ned tokens.json' : 'View tokens.json'}</span>
-            ${externalArrowSvg()}
-          </a>
-          <a class="btn btn--secondary btn--sm" href="${isNb ? '/' : '/en/'}">${isNb ? 'Tilbake til forsiden' : 'Back to Homepage'}</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="ds-section">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow">${isNb ? '01 · Prinsipper' : '01 · Principles'}</span>
-          <h2>${isNb ? 'Designprinsipper' : 'Design Principles'}</h2>
-        </div>
-        <div class="principles-grid">
-          ${principlesHtml}
-        </div>
-      </div>
-    </section>
-
-    <section class="ds-section section--warm">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow">${isNb ? '02 · Farger' : '02 · Color Palette'}</span>
-          <h2>${isNb ? 'Fargepalett og semantiske tokens' : 'Color Palette & Semantic Tokens'}</h2>
-          <p class="lead">${isNb ? 'Klikk på en token for å kopiere CSS-variabelen til utklippstavlen.' : 'Click any token chip below to copy its CSS custom property.'}</p>
-        </div>
-        <div class="ds-grid-swatches">
-          ${swatchesHtml}
-        </div>
-      </div>
-    </section>
-
-    <section class="ds-section">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow">${isNb ? '03 · Typografi' : '03 · Typography'}</span>
-          <h2>${isNb ? 'Skriftfamilie og skala' : 'Typefaces & Scale'}</h2>
-          <p class="lead">${isNb ? 'Newsreader for redaksjonell varme og autoritet, Plus Jakarta Sans for klar lesbarhet, og IBM Plex Mono for ISBN, datoer og tekniske data.' : 'Newsreader brings literary warmth and authority, Plus Jakarta Sans delivers clean legibility, and IBM Plex Mono anchors ISBNs, dates, and catalog metadata.'}</p>
-        </div>
-        <div class="type-stack">
-          <div class="type-row">
-            <div class="type-row__meta">
-              <strong>Display / H1</strong>
-              <span class="mono">Newsreader · --text-display</span>
-            </div>
-            <div style="font-family: var(--font-serif); font-size: var(--text-display); line-height: 1.06; letter-spacing: -0.025em;">
-              Zemir Popovac — Æ Ø Å
-            </div>
-          </div>
-          <div class="type-row">
-            <div class="type-row__meta">
-              <strong>Section Heading / H2</strong>
-              <span class="mono">Newsreader · --text-h2</span>
-            </div>
-            <div style="font-family: var(--font-serif); font-size: var(--text-h2); line-height: 1.18; letter-spacing: -0.018em;">
-              Ungdomskriminalitet – veier inn og veier ut
-            </div>
-          </div>
-          <div class="type-row">
-            <div class="type-row__meta">
-              <strong>Card Title / H3</strong>
-              <span class="mono">Newsreader · --text-h3</span>
-            </div>
-            <div style="font-family: var(--font-serif); font-size: var(--text-h3); line-height: 1.28;">
-              Barn som utøver vold: Fra normalpsykologi til patologi
-            </div>
-          </div>
-          <div class="type-row">
-            <div class="type-row__meta">
-              <strong>Body / UI</strong>
-              <span class="mono">Plus Jakarta Sans · --text-body</span>
-            </div>
-            <p style="margin: 0; max-width: 60ch;">
-              ${
-                isNb
-                  ? '«Den minste bestanddelen i et samfunn er ikke et individ, det er en relasjon.» Lesbar brødtekst med romslig linjehøyde (1.68) og høy kontrast.'
-                  : '“The smallest unit of a society is not an individual — it is a relationship.” Comfortable body copy with generous 1.68 line-height and AAA contrast.'
-              }
-            </p>
-          </div>
-          <div class="type-row">
-            <div class="type-row__meta">
-              <strong>Catalog Metadata</strong>
-              <span class="mono">IBM Plex Mono · 0.8125rem</span>
-            </div>
-            <div class="mono">ISBN 978-82-450-6430-8 · 22.09.2026 · FAGBOKFORLAGET</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="ds-section section--warm">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow">${isNb ? '04 · Komponenter' : '04 · Components'}</span>
-          <h2>${isNb ? 'Interaktive komponenter' : 'Interactive Component Specimens'}</h2>
-        </div>
-
-        <div class="specimen-box">
-          <div>
-            <p class="eyebrow" style="margin-bottom: var(--space-3);">${isNb ? 'Knapper og bokhandlerlenker' : 'Buttons & Retailer Actions'}</p>
-            <div class="specimen-row">
-              <a class="btn btn--primary" href="#components-demo">${isNb ? 'Primærhandling' : 'Primary Action'}</a>
-              <a class="btn btn--accent" href="#components-demo">${isNb ? 'Fremhevet' : 'Accent Action'}</a>
-              <a class="btn btn--secondary" href="#components-demo">${isNb ? 'Sekundær' : 'Secondary'}</a>
-              <a class="btn btn--ghost" href="#components-demo">${isNb ? 'Tekstknapp' : 'Ghost Action'}</a>
-              <a class="retailer-link retailer-link--primary" href="#components-demo"><span>Fagbokforlaget</span>${externalArrowSvg()}</a>
-              <a class="retailer-link" href="#components-demo"><span>Norli</span>${externalArrowSvg()}</a>
-            </div>
-          </div>
-
-          <div id="components-demo">
-            <p class="eyebrow" style="margin-bottom: var(--space-3);">${isNb ? 'Merker og status' : 'Badges & Status'}</p>
-            <div class="specimen-row">
-              <span class="badge badge--terracotta">${isNb ? 'Ny utgivelse · 2026' : 'New Release · 2026'}</span>
-              <span class="badge badge--sage">${isNb ? 'Kommende' : 'Upcoming'}</span>
-              <span class="badge badge--fjord">${isNb ? 'Bokbad' : 'Author Talk'}</span>
-              <span class="badge badge--neutral">${isNb ? 'Tidligere' : 'Past'}</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="ds-section">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow">${isNb ? '05 · Mellomrom' : '05 · Spacing Scale'}</span>
-          <h2>${isNb ? '4px rytmeskala' : '4px Spatial Rhythm Scale'}</h2>
-        </div>
-        <div class="spacing-list">
-          ${spacingEntries}
-        </div>
-      </div>
-    </section>
-  `;
-
-  return renderDocument({
-    lang,
-    title,
-    description,
-    canonicalPath: isNb ? '/design-system/' : '/en/design-system/',
-    nbPath: '/design-system/',
-    enPath: '/en/design-system/',
-    activePage: 'design-system',
-    extraCss: '/styles/design-system.css',
     bodyHtml
   });
 }
@@ -773,7 +528,6 @@ function renderNotFoundPage() {
     canonicalPath: '/404.html',
     nbPath: '/',
     enPath: '/en/',
-    activePage: 'not-found',
     bodyHtml: `
       <section class="section">
         <div class="container container--narrow" style="text-align: center; display: grid; gap: var(--space-5); justify-items: center;">
@@ -791,7 +545,7 @@ function renderNotFoundPage() {
 }
 
 function buildSitemap() {
-  const routes = ['/', '/en/', '/design-system/', '/en/design-system/'];
+  const routes = ['/', '/en/'];
   const urls = routes
     .map(
       (route) => `  <url>
@@ -812,21 +566,15 @@ ${urls}
 fs.rmSync(distDir, { recursive: true, force: true });
 fs.mkdirSync(distDir, { recursive: true });
 
-// Copy static assets, CSS, JS, and design tokens
+// Copy static assets, CSS, and JS (internal design system stays in repository only)
 copyRecursive(path.join(rootDir, 'public'), distDir);
 copyRecursive(path.join(__dirname, 'styles'), path.join(distDir, 'styles'));
 copyRecursive(path.join(__dirname, 'scripts'), path.join(distDir, 'scripts'));
-copyRecursive(
-  path.join(rootDir, 'design-system/tokens.json'),
-  path.join(distDir, 'design-system/tokens.json')
-);
 
 // Render bilingual HTML pages
 writeHtml('index.html', renderHomePage('nb'));
 writeHtml('en/index.html', renderHomePage('en'));
-writeHtml('design-system/index.html', renderDesignSystemPage('nb'));
-writeHtml('en/design-system/index.html', renderDesignSystemPage('en'));
 writeHtml('404.html', renderNotFoundPage());
 writeHtml('sitemap.xml', buildSitemap());
 
-console.log('Built static site to dist/: /, /en/, /design-system/, /en/design-system/, /404.html, /sitemap.xml');
+console.log('Built static site to dist/: /, /en/, /404.html, /sitemap.xml');

@@ -84,23 +84,4 @@
   } else {
     revealNodes.forEach((node) => node.classList.add('is-visible'));
   }
-
-  // Design System token copy-to-clipboard buttons
-  const copyButtons = document.querySelectorAll('[data-copy-token]');
-  copyButtons.forEach((btn) => {
-    btn.addEventListener('click', async () => {
-      const token = btn.getAttribute('data-copy-token');
-      if (!token) return;
-      const original = btn.textContent;
-      try {
-        await navigator.clipboard.writeText(`var(${token})`);
-        btn.textContent = btn.getAttribute('data-copied-label') || 'Copied';
-        window.setTimeout(() => {
-          btn.textContent = original;
-        }, 1400);
-      } catch {
-        // Clipboard unavailable in restricted contexts; keep original label
-      }
-    });
-  });
 })();

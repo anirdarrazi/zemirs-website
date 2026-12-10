@@ -1,8 +1,8 @@
 # Nordlys & Papir — Design System
 
-The visual and component design system for **Zemir Popovac** (`zemirs-website`).
+The internal visual and component design system for **Zemir Popovac** (`zemirs-website`).
 
-Live interactive specimens are published at `/design-system/` (Norwegian) and `/en/design-system/` (English), and machine-readable tokens live in [`design-system/tokens.json`](./design-system/tokens.json).
+Machine-readable tokens live in [`design-system/tokens.json`](./design-system/tokens.json) and CSS custom properties in [`src/styles/tokens.css`](./src/styles/tokens.css). The design system is maintained in the repository for design/development consistency and is not exposed publicly on the website.
 
 ## 1. Brand & Editorial Direction
 
