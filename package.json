@@ -5,13 +5,15 @@
   "description": "Bilingual (Norwegian/English) static author website and design system for psychologist and author Zemir Popovac, deployed on Cloudflare Workers.",
   "type": "module",
   "scripts": {
+    "validate": "node scripts/validate-data.mjs",
+    "rollover-events": "node scripts/rollover-events.mjs",
     "build": "node src/build.mjs",
     "dev": "npm run build && wrangler dev",
     "preview": "npm run build && wrangler dev",
     "typecheck": "tsc --noEmit",
     "cf-typegen": "wrangler types",
-    "deploy": "npm run build && wrangler deploy",
-    "deploy:dry-run": "npm run build && wrangler deploy --dry-run"
+    "deploy": "npm run validate && npm run build && wrangler deploy",
+    "deploy:dry-run": "npm run validate && npm run build && wrangler deploy --dry-run"
   },
   "devDependencies": {
     "typescript": "^5.7.2",

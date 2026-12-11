@@ -582,6 +582,9 @@ function renderArticlesPage(lang) {
   const homeHref = lang === 'nb' ? '/' : '/en/';
   const authoredCount = articles.filter((item) => item.category === 'authored').length;
   const interviewCount = articles.filter((item) => item.category === 'interview').length;
+  const years = articles.map((item) => item.year).filter((y) => Number.isInteger(y));
+  const yearRange = years.length > 0 ? `${Math.min(...years)}–${Math.max(...years)}` : '2019–2026';
+  const archiveEyebrow = `${lang === 'nb' ? 'Arkiv' : 'Archive'} · ${yearRange}`;
 
   const articlesRowsHtml = articles
     .map((item) => renderArticleRow(item, lang, { showSummary: true, filterable: true }))
@@ -591,7 +594,7 @@ function renderArticlesPage(lang) {
     <section class="archive-hero">
       <div class="container archive-hero__inner">
         <a class="archive-back" href="${homeHref}">${escapeHtml(a.backHomeLabel)}</a>
-        <span class="eyebrow">${escapeHtml(a.archiveEyebrow)}</span>
+        <span class="eyebrow">${escapeHtml(archiveEyebrow)}</span>
         <h1>${escapeHtml(a.archiveTitle)}</h1>
         <p class="lead archive-hero__lead">${escapeHtml(a.archiveLead)}</p>
       </div>
@@ -713,11 +716,12 @@ function renderNotFoundPage() {
 
 function buildSitemap() {
   const routes = ['/', '/artikler/', '/en/', '/en/articles/'];
+  const lastmod = new Date().toISOString().slice(0, 10);
   const urls = routes
     .map(
       (route) => `  <url>
     <loc>${SITE_ORIGIN}${route}</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>${lastmod}</lastmod>
   </url>`
     )
     .join('\n');

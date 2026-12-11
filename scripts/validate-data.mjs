@@ -1,0 +1,163 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const rootDir = path.resolve(__dirname, '..');
+const dataDir = path.join(rootDir, 'src/data');
+const publicDir = path.join(rootDir, 'public');
+
+const errors = [];
+
+function assert(condition, message) {
+  if (!condition) errors.push(message);
+}
+
+function isValidHttpUrl(value) {
+  try {
+    const parsed = new URL(value);
+    return parsed.protocol === 'https:' || parsed.protocol === 'http:';
+  } catch {
+    return false;
+  }
+}
+
+function isIsoDate(value) {
+  return typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value) && !Number.isNaN(Date.parse(value));
+}
+
+function readJson(filename) {
+  const fullPath = path.join(dataDir, filename);
+  return JSON.parse(fs.readFileSync(fullPath, 'utf8'));
+}
+
+// 1. Validate books.json
+const books = readJson('books.json');
+assert(Array.isArray(books) && books.length > 0, 'books.json must be a non-empty array');
+const bookIds = new Set();
+for (const [index, book] of books.entries()) {
+  const prefix = `books.json[${index}] (${book.id ?? 'missing-id'})`;
+  assert(typeof book.id === 'string' && book.id.length > 0, `${prefix}: missing id`);
+  assert(!bookIds.has(book.id), `${prefix}: duplicate book id "${book.id}"`);
+  bookIds.add(book.id);
+
+  assert(Number.isInteger(book.year), `${prefix}: year must be an integer`);
+  assert(isIsoDate(book.releaseDate), `${prefix}: releaseDate must be YYYY-MM-DD`);
+  assert(typeof book.isbn === 'string' && book.isbn.length >= 10, `${prefix}: invalid isbn`);
+  assert(typeof book.publisher === 'string' && book.publisher.length > 0, `${prefix}: missing publisher`);
+  assert(typeof book.artwork === 'string' && book.artwork.startsWith('/'), `${prefix}: artwork must be a root-relative path`);
+  if (typeof book.artwork === 'string' && book.artwork.startsWith('/')) {
+    const artworkFile = path.join(publicDir, book.artwork.slice(1));
+    assert(fs.existsSync(artworkFile), `${prefix}: artwork file does not exist at public${book.artwork}`);
+  }
+
+  for (const lang of ['nb', 'en']) {
+    const loc = book[lang];
+    assert(loc && typeof loc === 'object', `${prefix}: missing "${lang}" object`);
+    if (loc) {
+      assert(typeof loc.title === 'string' && loc.title.trim().length > 0, `${prefix}.${lang}: missing title`);
+      assert(typeof loc.summary === 'string' && loc.summary.trim().length > 0, `${prefix}.${lang}: missing summary`);
+      assert(typeof loc.artworkAlt === 'string' && loc.artworkAlt.trim().length > 0, `${prefix}.${lang}: missing artworkAlt`);
+    }
+  }
+
+  assert(Array.isArray(book.retailers) && book.retailers.length > 0, `${prefix}: must have at least one retailer`);
+  const retailerUrls = new Set();
+  for (const [rIdx, retailer] of (book.retailers ?? []).entries()) {
+    assert(typeof retailer.name === 'string' && retailer.name.trim().length > 0, `${prefix}.retailers[${rIdx}]: missing name`);
+    assert(isValidHttpUrl(retailer.url), `${prefix}.retailers[${rIdx}]: invalid url "${retailer.url}"`);
+    assert(!retailerUrls.has(retailer.url), `${prefix}.retailers[${rIdx}]: duplicate retailer url "${retailer.url}"`);
+    retailerUrls.add(retailer.url);
+  }
+}
+
+// 2. Validate articles.json
+const articles = readJson('articles.json');
+assert(Array.isArray(articles) && articles.length > 0, 'articles.json must be a non-empty array');
+const articleIds = new Set();
+const articleUrls = new Set();
+let prevArticleDate = null;
+for (const [index, article] of articles.entries()) {
+  const prefix = `articles.json[${index}] (${article.id ?? 'missing-id'})`;
+  assert(typeof article.id === 'string' && article.id.length > 0, `${prefix}: missing id`);
+  assert(!articleIds.has(article.id), `${prefix}: duplicate article id "${article.id}"`);
+  articleIds.add(article.id);
+
+  assert(isIsoDate(article.isoDate), `${prefix}: isoDate must be YYYY-MM-DD`);
+  if (prevArticleDate && isIsoDate(article.isoDate)) {
+    assert(article.isoDate <= prevArticleDate, `${prefix}: articles.json must be sorted newest-first (${article.isoDate} > ${prevArticleDate})`);
+  }
+  prevArticleDate = article.isoDate;
+
+  assert(Number.isInteger(article.year), `${prefix}: year must be an integer`);
+  assert(article.category === 'authored' || article.category === 'interview', `${prefix}: category must be "authored" or "interview"`);
+  assert(typeof article.publication === 'string' && article.publication.trim().length > 0, `${prefix}: missing publication`);
+  assert(isValidHttpUrl(article.url), `${prefix}: invalid url "${article.url}"`);
+  assert(!articleUrls.has(article.url), `${prefix}: duplicate article url "${article.url}"`);
+  articleUrls.add(article.url);
+  if (article.urlEn !== undefined) {
+    assert(isValidHttpUrl(article.urlEn), `${prefix}: invalid urlEn "${article.urlEn}"`);
+  }
+
+  for (const lang of ['nb', 'en']) {
+    const loc = article[lang];
+    assert(loc && typeof loc === 'object', `${prefix}: missing "${lang}" object`);
+    if (loc) {
+      assert(typeof loc.dateDisplay === 'string' && loc.dateDisplay.trim().length > 0, `${prefix}.${lang}: missing dateDisplay`);
+      assert(typeof loc.typeLabel === 'string' && loc.typeLabel.trim().length > 0, `${prefix}.${lang}: missing typeLabel`);
+      assert(typeof loc.title === 'string' && loc.title.trim().length > 0, `${prefix}.${lang}: missing title`);
+      assert(typeof loc.summary === 'string' && loc.summary.trim().length > 0, `${prefix}.${lang}: missing summary`);
+      assert(typeof loc.cta === 'string' && loc.cta.trim().length > 0, `${prefix}.${lang}: missing cta`);
+    }
+  }
+}
+
+// 3. Validate events.json
+const events = readJson('events.json');
+assert(Array.isArray(events) && events.length > 0, 'events.json must be a non-empty array');
+const eventIds = new Set();
+let prevEventDate = null;
+for (const [index, ev] of events.entries()) {
+  const prefix = `events.json[${index}] (${ev.id ?? 'missing-id'})`;
+  assert(typeof ev.id === 'string' && ev.id.length > 0, `${prefix}: missing id`);
+  assert(!eventIds.has(ev.id), `${prefix}: duplicate event id "${ev.id}"`);
+  eventIds.add(ev.id);
+
+  assert(ev.status === 'upcoming' || ev.status === 'past', `${prefix}: status must be "upcoming" or "past"`);
+  assert(isIsoDate(ev.isoDate), `${prefix}: isoDate must be YYYY-MM-DD`);
+  if (prevEventDate && isIsoDate(ev.isoDate)) {
+    assert(ev.isoDate <= prevEventDate, `${prefix}: events.json must be sorted newest-first (${ev.isoDate} > ${prevEventDate})`);
+  }
+  prevEventDate = ev.isoDate;
+
+  assert(isValidHttpUrl(ev.url), `${prefix}: invalid url "${ev.url}"`);
+  for (const lang of ['nb', 'en']) {
+    const loc = ev[lang];
+    assert(loc && typeof loc === 'object', `${prefix}: missing "${lang}" object`);
+    if (loc) {
+      assert(typeof loc.dayNum === 'string' && loc.dayNum.trim().length > 0, `${prefix}.${lang}: missing dayNum`);
+      assert(typeof loc.monthYear === 'string' && loc.monthYear.trim().length > 0, `${prefix}.${lang}: missing monthYear`);
+      assert(typeof loc.city === 'string' && loc.city.trim().length > 0, `${prefix}.${lang}: missing city`);
+      assert(typeof loc.title === 'string' && loc.title.trim().length > 0, `${prefix}.${lang}: missing title`);
+      assert(typeof loc.venue === 'string' && loc.venue.trim().length > 0, `${prefix}.${lang}: missing venue`);
+      assert(typeof loc.cta === 'string' && loc.cta.trim().length > 0, `${prefix}.${lang}: missing cta`);
+    }
+  }
+}
+
+// 4. Validate site.json basics
+const site = readJson('site.json');
+assert(site.author && isValidHttpUrl(site.author.fagbokforlagetUrl), 'site.json: invalid author.fagbokforlagetUrl');
+assert(site.nb && site.en, 'site.json: must include both "nb" and "en" locales');
+
+if (errors.length > 0) {
+  console.error(`Data validation failed with ${errors.length} error(s):`);
+  for (const err of errors) {
+    console.error(`  - ${err}`);
+  }
+  process.exit(1);
+}
+
+console.log(
+  `Validated site data: ${books.length} books, ${articles.length} articles, ${events.length} events (0 errors).`
+);

@@ -52,7 +52,13 @@ npm run dev
 ## Verification & Deployment
 
 ```bash
-npm run cf-typegen     # Generate worker-configuration.d.ts from wrangler.jsonc
-npm run typecheck      # Type-check src/worker.ts
-npm run deploy:dry-run # Verify production bundle & static assets
+npm run rollover-events # Automatically transition past events from upcoming -> past
+npm run validate        # Schema, duplicate, date-order, and asset validation
+npm run cf-typegen      # Generate worker-configuration.d.ts from wrangler.jsonc
+npm run typecheck       # Type-check src/worker.ts
+npm run deploy:dry-run  # Validate, build, and verify production bundle
 ```
+
+## Automated Cloud Content Sync
+
+A scheduled cloud automation runs every second day (`08:00 Europe/Stockholm`) to search for newly published public information about Zemir Popovac — new books, bookstore links, articles/essays/interviews, and public events — rolls over expired upcoming events, validates all data (`npm run validate`), and pushes verified bilingual (`nb`/`en`) updates to `main`, which GitHub Actions automatically deploys to Cloudflare Workers (`https://zemirpopovac.com/`).
