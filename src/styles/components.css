@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Cardless Editorial Components — Craig Mod × Norm Architects × Litteraturhuset
+   Cardless Editorial Components — Warm Nordic Earth & Sage
    ========================================================================== */
 
 /* Header & Borderless Navigation */
@@ -7,7 +7,7 @@
   position: sticky;
   top: 0;
   z-index: 50;
-  background-color: rgba(246, 244, 239, 0.94);
+  background-color: rgba(247, 243, 235, 0.94);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--color-rule);
@@ -31,7 +31,7 @@
 }
 
 .brand-mark:hover {
-  color: var(--color-fjord);
+  color: var(--color-pine);
 }
 
 .site-nav {
@@ -60,7 +60,7 @@
 
 .site-nav__link:hover,
 .site-nav__link.is-active {
-  color: var(--color-ink);
+  color: var(--color-pine);
 }
 
 .site-nav__link::after {
@@ -69,8 +69,8 @@
   left: 0;
   right: 0;
   bottom: 0;
-  height: 1px;
-  background-color: var(--color-ink);
+  height: 1.5px;
+  background-color: var(--color-terracotta);
   transform: scaleX(0);
   transform-origin: left;
   transition: transform var(--ease-fast);
@@ -105,15 +105,15 @@
 }
 
 .lang-toggle a:hover {
-  color: var(--color-ink);
+  color: var(--color-pine);
 }
 
 .lang-toggle a[aria-current="true"] {
-  color: var(--color-ink);
+  color: var(--color-pine);
   font-weight: 600;
   text-decoration: underline;
   text-underline-offset: 0.35em;
-  text-decoration-color: var(--color-ink);
+  text-decoration-color: var(--color-terracotta);
 }
 
 .nav-toggle {
@@ -132,21 +132,21 @@
   display: inline-flex;
   align-items: center;
   gap: 0.55rem;
-  padding: 0.85rem 1.6rem;
-  background-color: var(--color-ink);
+  padding: 0.85rem 1.65rem;
+  background-color: var(--color-pine);
   color: var(--color-paper);
   font-size: 0.875rem;
   font-weight: 500;
   letter-spacing: 0.02em;
   text-decoration: none;
-  border: 1px solid var(--color-ink);
+  border: 1px solid var(--color-pine);
   border-radius: 2px;
   transition: background-color var(--ease-fast), color var(--ease-fast), border-color var(--ease-fast);
 }
 
 .btn-editorial:hover {
-  background-color: var(--color-fjord);
-  border-color: var(--color-fjord);
+  background-color: var(--color-pine-hover);
+  border-color: var(--color-pine-hover);
   color: var(--color-paper);
 }
 
@@ -156,15 +156,15 @@
   gap: 0.4rem;
   font-size: 0.9rem;
   font-weight: 500;
-  color: var(--color-ink);
+  color: var(--color-pine);
   text-decoration: underline;
   text-underline-offset: 0.35em;
-  text-decoration-color: var(--color-rule-strong);
+  text-decoration-color: rgba(31, 68, 60, 0.35);
 }
 
 .link-editorial:hover {
-  color: var(--color-ochre);
-  text-decoration-color: var(--color-ochre);
+  color: var(--color-terracotta);
+  text-decoration-color: var(--color-terracotta);
 }
 
 .link-editorial svg,
@@ -182,7 +182,7 @@
   transform: translate(2px, -2px);
 }
 
-/* Unboxed Gallery Book Presentation (Stripe Press × Craig Mod) */
+/* Unboxed Gallery Book Presentation */
 .book-item {
   display: grid;
   gap: var(--space-6);
@@ -200,7 +200,7 @@
   width: min(100%, 268px);
   border-radius: 2px 7px 7px 2px;
   overflow: hidden;
-  border: 1px solid rgba(20, 24, 26, 0.14);
+  border: 1px solid rgba(25, 36, 32, 0.14);
   box-shadow: var(--shadow-book);
   background-color: var(--color-surface);
   transition: transform var(--ease-base), box-shadow var(--ease-base);
@@ -220,9 +220,9 @@
   z-index: 2;
   background: linear-gradient(
     90deg,
-    rgba(20, 24, 26, 0.18) 0%,
+    rgba(25, 36, 32, 0.18) 0%,
     rgba(255, 255, 255, 0.24) 34%,
-    rgba(20, 24, 26, 0.07) 66%,
+    rgba(25, 36, 32, 0.07) 66%,
     transparent 100%
   );
   pointer-events: none;
@@ -254,7 +254,7 @@
 }
 
 .book-meta__new {
-  color: var(--color-ochre);
+  color: var(--color-terracotta);
   font-weight: 600;
 }
 
@@ -318,16 +318,16 @@
 
 .retailer-inline--primary {
   font-weight: 600;
-  color: var(--color-fjord);
-  text-decoration-color: var(--color-fjord);
+  color: var(--color-pine);
+  text-decoration-color: var(--color-pine);
 }
 
 .retailer-inline:hover {
-  color: var(--color-ochre);
-  text-decoration-color: var(--color-ochre);
+  color: var(--color-terracotta);
+  text-decoration-color: var(--color-terracotta);
 }
 
-/* Litteraturhuset-Style Borderless Events Timetable */
+/* Litteraturhuset-Style Borderless Events Timetable on Soft Sage */
 .filter-tabs {
   display: inline-flex;
   align-items: center;
@@ -349,12 +349,12 @@
 }
 
 .filter-tab:hover {
-  color: var(--color-ink);
+  color: var(--color-pine);
 }
 
 .filter-tab[aria-pressed="true"] {
-  color: var(--color-ink);
-  border-bottom-color: var(--color-ink);
+  color: var(--color-pine);
+  border-bottom-color: var(--color-terracotta);
   font-weight: 600;
 }
 
@@ -400,7 +400,7 @@
 }
 
 .event-row--upcoming .event-date {
-  color: var(--color-ink);
+  color: var(--color-pine);
   font-weight: 600;
 }
 
@@ -408,7 +408,7 @@
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background-color: var(--color-ochre);
+  background-color: var(--color-terracotta);
   flex-shrink: 0;
 }
 
@@ -429,7 +429,7 @@
 
 .event-venue {
   font-size: 0.875rem;
-  color: var(--color-ink-muted);
+  color: var(--color-ink-secondary);
 }
 
 .event-action {
@@ -438,22 +438,22 @@
   gap: 0.3rem;
   font-size: 0.85rem;
   font-weight: 500;
-  color: var(--color-ink);
+  color: var(--color-pine);
   text-decoration: underline;
   text-underline-offset: 0.3em;
-  text-decoration-color: var(--color-rule-strong);
+  text-decoration-color: rgba(31, 68, 60, 0.35);
   white-space: nowrap;
 }
 
 .event-row--upcoming .event-action {
-  color: var(--color-ochre);
-  text-decoration-color: var(--color-ochre);
+  color: var(--color-terracotta);
+  text-decoration-color: var(--color-terracotta);
   font-weight: 600;
 }
 
 .event-action:hover {
-  color: var(--color-ochre);
-  text-decoration-color: var(--color-ochre);
+  color: var(--color-terracotta);
+  text-decoration-color: var(--color-terracotta);
 }
 
 /* Cardless Hairline Credentials List */
@@ -478,7 +478,7 @@
   font-size: var(--text-micro);
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  color: var(--color-ink-muted);
+  color: var(--color-pine);
 }
 
 .credentials-index__value {
@@ -489,10 +489,10 @@
 }
 
 .credentials-index__row--award .credentials-index__label {
-  color: var(--color-ochre);
+  color: var(--color-terracotta);
 }
 
-/* Cardless Hairline Speaking Topics */
+/* Cardless Hairline Speaking Topics on Soft Sage */
 .topic-item {
   padding-top: var(--space-5);
   border-top: 1px solid var(--color-rule);
@@ -504,7 +504,7 @@
 .topic-item__num {
   font-family: var(--font-mono);
   font-size: var(--text-micro);
-  color: var(--color-ink-muted);
+  color: var(--color-terracotta);
   letter-spacing: 0.08em;
 }
 
@@ -551,17 +551,18 @@
   text-decoration: none;
   font-family: var(--font-serif);
   font-size: 1.15rem;
-  color: var(--color-ink);
+  color: var(--color-pine);
   transition: padding-left var(--ease-fast), color var(--ease-fast);
 }
 
 .channel-row:hover {
   padding-left: var(--space-2);
-  color: var(--color-ochre);
+  color: var(--color-terracotta);
 }
 
-/* Whisper-Quiet Colophon Footer */
+/* Warm Clay-Linen Colophon Footer */
 .site-footer {
+  background-color: var(--color-footer-band);
   border-top: 1px solid var(--color-rule);
   padding-block: var(--space-8);
 }
@@ -573,7 +574,7 @@
   justify-content: space-between;
   gap: var(--space-5);
   font-size: 0.85rem;
-  color: var(--color-ink-muted);
+  color: var(--color-ink-secondary);
 }
 
 .footer-links {
@@ -592,7 +593,7 @@
 }
 
 .footer-links a:hover {
-  color: var(--color-ink);
+  color: var(--color-terracotta);
   text-decoration: underline;
 }
 

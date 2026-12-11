@@ -1,28 +1,31 @@
 /* ==========================================================================
-   Nordlys & Papir — Soft Minimalism Editorial Tokens
-   Inspired by Scandinavian literary monographs, Norm Architects & Litteraturhuset
+   Nordlys & Papir — Warm Nordic Earth & Sage Tokens
+   Cardless Scandinavian monograph palette: sunlit linen, warm clay, calm sage, deep pine
    ========================================================================== */
 
 :root {
-  /* Surface Palette — Warm architectural stone-paper */
-  --color-paper: #F6F4EF;
-  --color-paper-tint: #EFECE5;
+  /* Surface Palette — Sunlit linen, warm clay, muted Nordic sage */
+  --color-paper: #F7F3EB;
+  --color-clay-band: #EFE6D8;
+  --color-sage-band: #E6EDE9;
+  --color-footer-band: #EDE5D7;
   --color-surface: #FFFFFF;
 
-  /* Ink Palette — Crisp charcoal & muted slate (WCAG AAA) */
-  --color-ink: #14181A;
-  --color-ink-secondary: #434B4F;
-  --color-ink-muted: #70787C;
+  /* Ink Palette — Deep pine-charcoal & muted moss (WCAG AAA) */
+  --color-ink: #192420;
+  --color-ink-secondary: #43504B;
+  --color-ink-muted: #687570;
 
-  /* Restrained Editorial Accents */
-  --color-fjord: #1A3C4A;
-  --color-fjord-hover: #102933;
-  --color-ochre: #9A4628;
+  /* Nordic Botanical & Earth Accents */
+  --color-pine: #1F443C;
+  --color-pine-hover: #15322C;
+  --color-terracotta: #A84B2A;
+  --color-terracotta-hover: #89391D;
 
   /* Architectural Hairline Rules */
-  --color-rule: rgba(20, 24, 26, 0.13);
-  --color-rule-strong: rgba(20, 24, 26, 0.3);
-  --color-hover-wash: rgba(20, 24, 26, 0.032);
+  --color-rule: rgba(25, 36, 32, 0.13);
+  --color-rule-strong: rgba(25, 36, 32, 0.28);
+  --color-hover-wash: rgba(31, 68, 60, 0.048);
 
   /* Typography */
   --font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
@@ -59,15 +62,15 @@
 
   /* Physical Book Elevation */
   --shadow-book:
-    -12px 20px 36px rgba(20, 24, 26, 0.14),
-    -3px 6px 12px rgba(20, 24, 26, 0.08),
+    -12px 20px 36px rgba(25, 36, 32, 0.14),
+    -3px 6px 12px rgba(25, 36, 32, 0.08),
     3px 2px 0 rgba(255, 255, 255, 0.9),
-    4px 3px 0 rgba(20, 24, 26, 0.12);
+    4px 3px 0 rgba(25, 36, 32, 0.12);
   --shadow-book-hover:
-    -16px 26px 44px rgba(20, 24, 26, 0.18),
-    -4px 8px 16px rgba(20, 24, 26, 0.1),
+    -16px 26px 44px rgba(25, 36, 32, 0.18),
+    -4px 8px 16px rgba(25, 36, 32, 0.1),
     3px 2px 0 rgba(255, 255, 255, 0.92),
-    4px 3px 0 rgba(20, 24, 26, 0.14);
+    4px 3px 0 rgba(25, 36, 32, 0.14);
 
   /* Motion */
   --ease-fast: 180ms cubic-bezier(0.2, 0.8, 0.2, 1);
