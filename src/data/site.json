@@ -72,6 +72,7 @@
     },
     "aboutSection": {
       "eyebrow": "Om forfatteren",
+      "credentialsEyebrow": "Bakgrunn",
       "title": "Zemir Popovac",
       "paragraphs": [
         "Psykologspesialist utdannet ved Universitetet i Oslo med spisskompetanse i utviklingspsykologi, samfunnspsykologi, miljøterapi og migrasjonshelse.",
@@ -114,9 +115,10 @@
           "desc": "Tilhørighet, integrering og samarbeid mellom familie og hjelpeapparat."
         }
       ],
-      "contactHeading": "Forlag og bokhandel",
-      "contactBody": "Bøker, anmeldereksemplarer og forlagskontakt:",
+      "contactHeading": "Henvendelser og forlag",
+      "contactBody": "Foredrag, veiledning, presse og bøker:",
       "contactLinks": [
+        { "title": "Favne Psykologbistand", "url": "https://favne.no/" },
         { "title": "Fagbokforlaget", "url": "https://fagbokforlaget.no/forfattere/roy32062-zemir-popovac" },
         { "title": "Norli", "url": "https://www.norli.no/forfatter/zemir-popovac" },
         { "title": "ARK Bokhandel", "url": "https://www.ark.no/forfattere/zemir-popovac" }
@@ -193,6 +195,7 @@
     },
     "aboutSection": {
       "eyebrow": "About",
+      "credentialsEyebrow": "Background",
       "title": "Zemir Popovac",
       "paragraphs": [
         "Specialist Clinical Psychologist trained at the University of Oslo, focusing on developmental psychology, social psychology, milieu therapy, and migration health.",
@@ -235,9 +238,10 @@
           "desc": "Belonging, integration, and trust between families and public services."
         }
       ],
-      "contactHeading": "Publisher & Bookstores",
-      "contactBody": "Books, review copies, and publisher inquiries:",
+      "contactHeading": "Inquiries & Publisher",
+      "contactBody": "Speaking, supervision, press, and books:",
       "contactLinks": [
+        { "title": "Favne Psykologbistand", "url": "https://favne.no/" },
         { "title": "Fagbokforlaget", "url": "https://fagbokforlaget.no/forfattere/roy32062-zemir-popovac" },
         { "title": "Norli", "url": "https://www.norli.no/forfatter/zemir-popovac" },
         { "title": "ARK Bokhandel", "url": "https://www.ark.no/forfattere/zemir-popovac" }

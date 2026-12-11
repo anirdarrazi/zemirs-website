@@ -27,21 +27,33 @@
     });
   });
 
-  // Mobile navigation drawer
+  // Mobile navigation drawer with translucent backdrop
   const navToggle = document.getElementById('nav-toggle');
   const siteNav = document.getElementById('site-nav');
+  const navBackdrop = document.getElementById('nav-backdrop');
 
   if (navToggle && siteNav) {
     const closeNav = () => {
       siteNav.classList.remove('is-open');
       navToggle.setAttribute('aria-expanded', 'false');
+      if (navBackdrop) navBackdrop.hidden = true;
+    };
+
+    const openNav = () => {
+      siteNav.classList.add('is-open');
+      navToggle.setAttribute('aria-expanded', 'true');
+      if (navBackdrop) navBackdrop.hidden = false;
     };
 
     navToggle.addEventListener('click', () => {
       const expanded = navToggle.getAttribute('aria-expanded') === 'true';
-      navToggle.setAttribute('aria-expanded', String(!expanded));
-      siteNav.classList.toggle('is-open', !expanded);
+      if (expanded) closeNav();
+      else openNav();
     });
+
+    if (navBackdrop) {
+      navBackdrop.addEventListener('click', closeNav);
+    }
 
     siteNav.querySelectorAll('a').forEach((link) => {
       link.addEventListener('click', closeNav);
@@ -55,30 +67,53 @@
     });
   }
 
-  // Active section highlight in primary navigation
+  // Deterministic single-active section highlight in primary navigation
   const navLinks = Array.from(document.querySelectorAll('.site-nav__link[href*="#"]'));
-  if (navLinks.length > 0 && 'IntersectionObserver' in window) {
-    const sectionMap = new Map();
-    navLinks.forEach((link) => {
-      const hash = link.getAttribute('href')?.split('#')[1];
-      const section = hash ? document.getElementById(hash) : null;
-      if (section) sectionMap.set(section, link);
-    });
+  if (navLinks.length > 0) {
+    const sections = navLinks
+      .map((link) => {
+        const hash = link.getAttribute('href')?.split('#')[1];
+        const el = hash ? document.getElementById(hash) : null;
+        return el ? { el, link } : null;
+      })
+      .filter(Boolean);
 
-    if (sectionMap.size > 0) {
-      const spy = new IntersectionObserver(
-        (entries) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              navLinks.forEach((l) => l.classList.remove('is-active'));
-              const activeLink = sectionMap.get(entry.target);
-              if (activeLink) activeLink.classList.add('is-active');
+    if (sections.length > 0) {
+      let ticking = false;
+      const syncActiveNav = () => {
+        ticking = false;
+        const headerOffset = (siteHeader?.offsetHeight || 72) + 120;
+        const scrollBottom = window.scrollY + window.innerHeight;
+        const docHeight = document.documentElement.scrollHeight;
+
+        let activeLink = null;
+        if (window.scrollY > 120) {
+          if (scrollBottom >= docHeight - 32) {
+            activeLink = sections[sections.length - 1].link;
+          } else {
+            for (const item of sections) {
+              if (item.el.getBoundingClientRect().top <= headerOffset) {
+                activeLink = item.link;
+              }
             }
-          });
-        },
-        { rootMargin: '-22% 0px -62% 0px', threshold: 0.01 }
-      );
-      sectionMap.forEach((_, section) => spy.observe(section));
+          }
+        }
+
+        navLinks.forEach((link) => {
+          link.classList.toggle('is-active', link === activeLink);
+        });
+      };
+
+      const onScrollSpy = () => {
+        if (!ticking) {
+          ticking = true;
+          requestAnimationFrame(syncActiveNav);
+        }
+      };
+
+      syncActiveNav();
+      window.addEventListener('scroll', onScrollSpy, { passive: true });
+      window.addEventListener('resize', onScrollSpy, { passive: true });
     }
   }
 
@@ -114,9 +149,10 @@
     });
   }
 
-  // Article archive filtering (category tabs + keyword search)
+  // Article archive filtering (category tabs + keyword search + year group visibility)
   const articleFilterButtons = document.querySelectorAll('[data-article-filter]');
   const articleRows = document.querySelectorAll('[data-article-category]');
+  const yearGroups = document.querySelectorAll('.archive-year-group');
   const articleSearchInput = document.getElementById('articles-search');
   const articleClearBtn = document.getElementById('articles-clear');
   const articleCountEl = document.getElementById('articles-count');
@@ -141,6 +177,13 @@
           row.classList.add('is-visible');
           visibleCount += 1;
         }
+      });
+
+      yearGroups.forEach((group) => {
+        const hasVisible = Array.from(group.querySelectorAll('[data-article-category]')).some(
+          (row) => !row.hidden
+        );
+        group.hidden = !hasVisible;
       });
 
       if (articleCountEl) {

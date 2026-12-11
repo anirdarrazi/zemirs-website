@@ -199,9 +199,12 @@
 
 .book-cover-wrap {
   margin: 0;
-  padding-bottom: var(--space-3);
+  padding: clamp(2rem, 3.5vw, 2.75rem) var(--space-6);
+  background-color: var(--color-clay-band);
+  border-radius: 2px;
   display: flex;
-  align-items: flex-end;
+  align-items: center;
+  justify-content: center;
 }
 
 .book-jacket {
@@ -241,7 +244,7 @@
 
 .book-jacket__art {
   display: block;
-  height: 376px;
+  height: 368px;
   width: auto;
   max-width: 100%;
 }
@@ -250,8 +253,7 @@
   display: flex;
   flex-direction: column;
   gap: var(--space-4);
-  padding-top: var(--space-5);
-  border-top: 1px solid var(--color-rule);
+  padding-top: var(--space-2);
 }
 
 .book-meta {
@@ -289,7 +291,7 @@
 }
 
 .book-summary {
-  max-width: 44ch;
+  max-width: 46ch;
   font-size: 0.96rem;
   color: var(--color-ink-secondary);
   margin: 0;
@@ -301,7 +303,8 @@
   flex-direction: column;
   align-items: flex-start;
   gap: var(--space-2);
-  padding-top: var(--space-3);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-rule);
 }
 
 .book-buy__label {
@@ -315,29 +318,40 @@
 .book-buy__links {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-1) var(--space-5);
+  align-items: center;
+  gap: var(--space-2) var(--space-5);
 }
 
 .retailer-inline {
   display: inline-flex;
   align-items: center;
   gap: 0.28rem;
-  padding-block: 0.3rem;
+  padding-block: 0.35rem;
   font-size: 0.875rem;
   font-weight: 500;
-  color: var(--color-ink);
+  color: var(--color-ink-secondary);
   text-decoration: underline;
   text-underline-offset: 0.3em;
   text-decoration-color: var(--color-rule-strong);
 }
 
 .retailer-inline--primary {
-  font-weight: 600;
+  padding: 0.44rem 0.9rem;
+  border: 1px solid var(--color-pine);
+  border-radius: 2px;
+  font-weight: 500;
   color: var(--color-pine);
-  text-decoration-color: var(--color-pine);
+  text-decoration: none;
+  transition: background-color var(--ease-fast), color var(--ease-fast), border-color var(--ease-fast);
 }
 
-.retailer-inline:hover {
+.retailer-inline--primary:hover {
+  background-color: var(--color-pine);
+  border-color: var(--color-pine);
+  color: var(--color-paper);
+}
+
+.retailer-inline:not(.retailer-inline--primary):hover {
   color: var(--color-terracotta);
   text-decoration-color: var(--color-terracotta);
 }
@@ -393,13 +407,17 @@
   align-items: baseline;
   padding-block: var(--space-5);
   border-bottom: 1px solid var(--color-rule);
-  transition: background-color var(--ease-fast), padding-inline var(--ease-fast);
+  transition: background-color var(--ease-fast), border-color var(--ease-fast);
 }
 
 .event-row:hover {
   background-color: var(--color-hover-wash);
-  padding-inline: var(--space-3);
-  margin-inline: calc(var(--space-3) * -1);
+  border-bottom-color: var(--color-rule-strong);
+}
+
+.event-row:hover .event-action {
+  color: var(--color-terracotta);
+  text-decoration-color: var(--color-terracotta);
 }
 
 .event-row[hidden] {
@@ -482,12 +500,16 @@
 
 /* Cardless Article Archive & Selected Articles Hairline Table */
 .archive-hero {
-  padding-block: clamp(2.5rem, 5.5vw, 4.75rem);
+  padding-block: clamp(1.75rem, 3.5vw, 3rem);
 }
 
 .archive-hero__inner {
   display: grid;
-  gap: var(--space-4);
+  gap: var(--space-3);
+}
+
+.archive-body {
+  padding-top: clamp(2.25rem, 4.5vw, 3.5rem);
 }
 
 .archive-back {
@@ -502,7 +524,6 @@
   color: var(--color-pine);
   text-decoration: none;
   justify-self: start;
-  margin-bottom: var(--space-1);
 }
 
 .archive-back:hover {
@@ -510,30 +531,44 @@
 }
 
 .archive-hero__lead {
-  max-width: 56ch;
+  max-width: 58ch;
   margin: 0;
 }
 
 .archive-toolbar {
   display: flex;
   flex-wrap: wrap;
-  align-items: flex-end;
+  align-items: center;
   justify-content: space-between;
   gap: var(--space-4) var(--space-8);
-  margin-bottom: var(--space-6);
+  margin-bottom: var(--space-5);
 }
 
 .archive-search-wrap {
   display: flex;
   align-items: center;
-  gap: var(--space-3);
-  width: min(100%, 21rem);
-  border-bottom: 1px solid var(--color-rule-strong);
-  transition: border-color var(--ease-fast);
+  gap: var(--space-2);
+  width: min(100%, 22rem);
+  padding-inline: 0.8rem;
+  background-color: rgba(255, 255, 255, 0.58);
+  border: 1px solid var(--color-rule-strong);
+  border-radius: 2px;
+  transition: border-color var(--ease-fast), background-color var(--ease-fast), box-shadow var(--ease-fast);
 }
 
 .archive-search-wrap:focus-within {
-  border-bottom-color: var(--color-terracotta);
+  background-color: var(--color-surface);
+  border-color: var(--color-terracotta);
+  box-shadow: 0 0 0 3px rgba(168, 75, 42, 0.12);
+}
+
+.archive-search-icon {
+  color: var(--color-ink-muted);
+  flex-shrink: 0;
+}
+
+.archive-search-wrap:focus-within .archive-search-icon {
+  color: var(--color-terracotta);
 }
 
 .archive-search {
@@ -576,6 +611,24 @@
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--color-ink-muted);
+  margin: 0 0 var(--space-5) 0;
+}
+
+.archive-groups {
+  display: grid;
+  gap: var(--space-10);
+}
+
+.archive-year-group[hidden] {
+  display: none;
+}
+
+.archive-year-heading {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  color: var(--color-pine);
   margin: 0 0 var(--space-3) 0;
 }
 
@@ -590,13 +643,21 @@
   align-items: baseline;
   padding-block: var(--space-5);
   border-bottom: 1px solid var(--color-rule);
-  transition: background-color var(--ease-fast), padding-inline var(--ease-fast);
+  transition: background-color var(--ease-fast), border-color var(--ease-fast);
 }
 
 .article-row:hover {
   background-color: var(--color-hover-wash);
-  padding-inline: var(--space-3);
-  margin-inline: calc(var(--space-3) * -1);
+  border-bottom-color: var(--color-rule-strong);
+}
+
+.article-row:hover .article-title-link {
+  color: var(--color-pine);
+}
+
+.article-row:hover .article-action {
+  color: var(--color-terracotta);
+  text-decoration-color: var(--color-terracotta);
 }
 
 .article-row[hidden] {
@@ -743,7 +804,7 @@
 /* Cardless Hairline Speaking Topics */
 .topic-item {
   padding-top: var(--space-5);
-  border-top: 1px solid var(--color-rule);
+  border-top: 1px solid var(--color-rule-strong);
   display: grid;
   gap: var(--space-2);
   align-content: start;
@@ -862,6 +923,20 @@
   white-space: nowrap;
 }
 
+/* Mobile Nav Backdrop */
+.nav-backdrop {
+  position: fixed;
+  inset: var(--header-height) 0 0 0;
+  z-index: 40;
+  background-color: rgba(25, 36, 32, 0.28);
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+}
+
+.nav-backdrop[hidden] {
+  display: none;
+}
+
 /* Responsive Adjustments */
 @media (max-width: 900px) {
   .nav-toggle {
@@ -871,10 +946,11 @@
   .site-nav {
     position: fixed;
     inset: var(--header-height) 0 auto 0;
+    z-index: 50;
     background: var(--color-paper);
     border-bottom: 1px solid var(--color-rule-strong);
-    box-shadow: 0 18px 40px rgba(25, 36, 32, 0.09);
-    padding: var(--space-4) var(--space-5) var(--space-6);
+    box-shadow: 0 18px 40px rgba(25, 36, 32, 0.12);
+    padding: var(--space-4) 1.5rem var(--space-6);
     flex-direction: column;
     align-items: flex-start;
     gap: var(--space-4);
@@ -1013,9 +1089,8 @@
 
   .event-row:hover,
   .article-row:hover {
-    padding-inline: 0;
-    margin-inline: 0;
     background-color: transparent;
+    border-bottom-color: var(--color-rule);
   }
 
   .archive-search-wrap {
@@ -1071,6 +1146,10 @@
     --header-height: 4rem;
   }
 
+  .site-nav {
+    padding-inline: 1.125rem;
+  }
+
   .filter-tabs {
     gap: var(--space-1) var(--space-4);
   }
@@ -1088,19 +1167,18 @@
   }
 
   .book-cover-wrap {
-    justify-content: center;
-    padding-bottom: var(--space-2);
+    padding: var(--space-6) var(--space-5);
   }
 
   .book-jacket__art {
-    height: 304px;
+    height: 300px;
   }
 
   .book-item {
     gap: var(--space-5);
   }
 
-  .book-details {
-    padding-top: var(--space-4);
+  .archive-groups {
+    gap: var(--space-8);
   }
 }

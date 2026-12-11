@@ -180,6 +180,7 @@ function renderDocument({ lang, title, description, canonicalPath, nbPath, enPat
 <body id="top">
   <a class="skip-link" href="#main-content">${escapeHtml(t.skipToContent)}</a>
   ${renderHeader(lang, { nbPath, enPath, activeNav })}
+  <div class="nav-backdrop" id="nav-backdrop" hidden></div>
   <main id="main-content">
     ${bodyHtml}
   </main>
@@ -504,7 +505,8 @@ function renderHomePage(lang) {
           </div>
         </div>
 
-        <aside aria-label="${lang === 'nb' ? 'Bakgrunn' : 'Background'}" data-reveal>
+        <aside class="about-aside" aria-label="${escapeHtml(t.aboutSection.credentialsEyebrow)}" data-reveal>
+          <span class="eyebrow">${escapeHtml(t.aboutSection.credentialsEyebrow)}</span>
           <ul class="credentials-index">
             ${credentialsHtml}
           </ul>
@@ -585,8 +587,29 @@ function renderArticlesPage(lang) {
   const yearRange = years.length > 0 ? `${Math.min(...years)}–${Math.max(...years)}` : '2019–2026';
   const archiveEyebrow = `${lang === 'nb' ? 'Arkiv' : 'Archive'} · ${yearRange}`;
 
-  const articlesRowsHtml = articles
-    .map((item) => renderArticleRow(item, lang, { showSummary: true, filterable: true }))
+  // Group articles chronologically by year (preserving newest-first order)
+  const groupedByYear = [];
+  for (const item of articles) {
+    let bucket = groupedByYear.find((g) => g.year === item.year);
+    if (!bucket) {
+      bucket = { year: item.year, items: [] };
+      groupedByYear.push(bucket);
+    }
+    bucket.items.push(item);
+  }
+
+  const articlesGroupsHtml = groupedByYear
+    .map(
+      (group) => `
+        <div class="archive-year-group" data-year="${group.year}">
+          <h2 class="archive-year-heading">${group.year}</h2>
+          <div class="articles-table">
+            ${group.items
+              .map((item) => renderArticleRow(item, lang, { showSummary: true, filterable: true }))
+              .join('')}
+          </div>
+        </div>`
+    )
     .join('');
 
   const bodyHtml = `
@@ -599,7 +622,7 @@ function renderArticlesPage(lang) {
       </div>
     </section>
 
-    <section class="section section--tint" aria-label="${escapeHtml(a.archiveTitle)}">
+    <section class="section section--tint archive-body" aria-label="${escapeHtml(a.archiveTitle)}">
       <div class="container">
         <div class="archive-toolbar">
           <div class="filter-tabs" role="group" aria-label="${lang === 'nb' ? 'Filtrer artikler' : 'Filter articles'}">
@@ -618,6 +641,10 @@ function renderArticlesPage(lang) {
           </div>
 
           <div class="archive-search-wrap">
+            <svg class="archive-search-icon" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <circle cx="7" cy="7" r="4.75" stroke="currentColor" stroke-width="1.4"/>
+              <path d="M10.75 10.75L14 14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            </svg>
             <label class="sr-only" for="articles-search">${escapeHtml(a.searchLabel)}</label>
             <input
               type="search"
@@ -640,8 +667,8 @@ function renderArticlesPage(lang) {
           ${escapeHtml(a.showingPrefix)} ${articles.length} ${escapeHtml(a.showingOf)} ${articles.length}
         </p>
 
-        <div class="articles-table" id="articles-list">
-          ${articlesRowsHtml}
+        <div class="archive-groups" id="articles-list">
+          ${articlesGroupsHtml}
         </div>
 
         <p id="articles-empty-state" hidden style="padding-block: var(--space-6); color: var(--color-ink-muted);">
