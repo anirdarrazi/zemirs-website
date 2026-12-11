@@ -185,9 +185,32 @@
     }
   }
 
-  // Gentle scroll reveal for editorial sections
-  const revealNodes = document.querySelectorAll('[data-reveal]');
+  // Gentle scroll reveal for editorial sections (never hides anchor jump targets)
+  const revealNodes = Array.from(document.querySelectorAll('[data-reveal]'));
+  const revealInViewport = () => {
+    const thresholdY = window.innerHeight + 280;
+    revealNodes.forEach((node) => {
+      if (!node.classList.contains('is-visible')) {
+        const rect = node.getBoundingClientRect();
+        if (rect.top <= thresholdY) {
+          node.classList.add('is-visible');
+        }
+      }
+    });
+  };
+
+  const revealTargetSection = (hash) => {
+    if (!hash || hash === '#top') return;
+    const target = document.getElementById(hash.replace(/^#/, ''));
+    if (!target) return;
+    target.querySelectorAll('[data-reveal]').forEach((n) => n.classList.add('is-visible'));
+    if (target.hasAttribute('data-reveal')) target.classList.add('is-visible');
+  };
+
   if (revealNodes.length > 0 && 'IntersectionObserver' in window) {
+    revealInViewport();
+    if (window.location.hash) revealTargetSection(window.location.hash);
+
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -197,10 +220,30 @@
           }
         });
       },
-      { rootMargin: '200px 0px 200px 0px', threshold: 0.01 }
+      { rootMargin: '280px 0px 280px 0px', threshold: 0.01 }
     );
 
-    revealNodes.forEach((node) => observer.observe(node));
+    revealNodes.forEach((node) => {
+      if (!node.classList.contains('is-visible')) observer.observe(node);
+    });
+
+    window.addEventListener('hashchange', () => {
+      revealTargetSection(window.location.hash);
+      requestAnimationFrame(revealInViewport);
+    });
+
+    document.querySelectorAll('a[href*="#"]').forEach((link) => {
+      link.addEventListener('click', () => {
+        const href = link.getAttribute('href') || '';
+        const hashIdx = href.indexOf('#');
+        if (hashIdx >= 0) {
+          revealTargetSection(href.slice(hashIdx));
+          setTimeout(revealInViewport, 80);
+        }
+      });
+    });
+
+    window.addEventListener('scroll', revealInViewport, { passive: true });
   } else {
     revealNodes.forEach((node) => node.classList.add('is-visible'));
   }

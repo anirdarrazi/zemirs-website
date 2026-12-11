@@ -458,12 +458,6 @@ function renderHomePage(lang) {
             .map((item) => renderArticleRow(item, lang, { showSummary: false, filterable: false }))
             .join('')}
         </div>
-
-        <div class="articles-footer">
-          <a class="link-editorial" href="${lang === 'nb' ? '/artikler/' : '/en/articles/'}">
-            <span>${escapeHtml(t.articlesSection.viewAllLabel)} (${articles.length}) →</span>
-          </a>
-        </div>
       </div>
     </section>
 

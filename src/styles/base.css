@@ -147,27 +147,39 @@ p:last-child {
   letter-spacing: 0.02em;
 }
 
-/* Literary drop-cap for opening biography paragraph */
+/* Literary drop-cap for opening biography paragraph (desktop/tablet) */
 .about-prose p:first-of-type::first-letter {
   float: left;
   font-family: var(--font-serif);
-  font-size: 3.6rem;
+  font-size: 3.15rem;
   font-weight: 400;
-  line-height: 0.82;
-  padding: 0.25rem 0.65rem 0.1rem 0;
+  line-height: 0.84;
+  padding: 0.16rem 0.34rem 0.05rem 0;
   color: var(--color-pine);
+}
+
+@media (max-width: 680px) {
+  .about-prose p:first-of-type::first-letter {
+    float: none;
+    font-family: inherit;
+    font-size: inherit;
+    font-weight: inherit;
+    line-height: inherit;
+    padding: 0;
+    color: inherit;
+  }
 }
 
 /* Reveal animation (progressive enhancement) */
 [data-reveal] {
   opacity: 1;
   transform: none;
-  transition: opacity var(--ease-slow), transform var(--ease-slow);
+  transition: opacity var(--ease-base), transform var(--ease-base);
 }
 
 .js-ready [data-reveal]:not(.is-visible) {
   opacity: 0;
-  transform: translateY(12px);
+  transform: translateY(10px);
 }
 
 @media (prefers-reduced-motion: reduce) {
