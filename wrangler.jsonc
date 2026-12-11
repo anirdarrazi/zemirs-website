@@ -4,12 +4,22 @@
   "main": "src/worker.ts",
   "compatibility_date": "2026-12-10",
   "workers_dev": true,
+  "routes": [
+    {
+      "pattern": "zemirpopovac.com",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.zemirpopovac.com",
+      "custom_domain": true
+    }
+  ],
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page",
-    "run_worker_first": ["/no", "/no/*"]
+    "run_worker_first": ["/", "/en", "/en/", "/no", "/no/*"]
   },
   "observability": {
     "enabled": true,

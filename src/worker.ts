@@ -1,8 +1,10 @@
 /*
  * Cloudflare Worker entrypoint for Zemir Popovac's bilingual author website.
  * Static assets are served via Workers Static Assets (env.ASSETS); this Worker
- * handles canonical Norwegian /no redirects, security headers, and structured logs.
+ * handles canonical www -> apex and /no -> / redirects, security headers, and structured logs.
  */
+
+const CANONICAL_ORIGIN = 'https://zemirpopovac.com';
 
 function applySecurityHeaders(response: Response, pathname: string): Response {
   const headers = new Headers(response.headers);
@@ -27,7 +29,14 @@ function applySecurityHeaders(response: Response, pathname: string): Response {
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url);
-    const { pathname } = url;
+    const { hostname, pathname, search } = url;
+
+    // Canonicalize www.zemirpopovac.com -> zemirpopovac.com
+    if (hostname === 'www.zemirpopovac.com') {
+      const target = `${CANONICAL_ORIGIN}${pathname}${search}`;
+      console.log(JSON.stringify({ event: 'redirect_www', from: url.toString(), to: target }));
+      return Response.redirect(target, 301);
+    }
 
     // Redirect legacy or explicit /no paths cleanly to canonical Norwegian root
     if (pathname === '/no' || pathname === '/no/') {

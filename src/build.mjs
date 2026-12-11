@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..');
 const distDir = path.join(rootDir, 'dist');
+const SITE_ORIGIN = 'https://zemirpopovac.com';
 
 const site = JSON.parse(fs.readFileSync(path.join(__dirname, 'data/site.json'), 'utf8'));
 const books = JSON.parse(fs.readFileSync(path.join(__dirname, 'data/books.json'), 'utf8'));
@@ -146,14 +147,15 @@ function renderDocument({ lang, title, description, canonicalPath, nbPath, enPat
   <title>${escapeHtml(title)}</title>
   <meta name="description" content="${escapeHtml(description)}" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-  <link rel="canonical" href="${canonicalPath}" />
-  <link rel="alternate" hreflang="nb" href="${nbPath}" />
-  <link rel="alternate" hreflang="en" href="${enPath}" />
-  <link rel="alternate" hreflang="x-default" href="${nbPath}" />
+  <link rel="canonical" href="${SITE_ORIGIN}${canonicalPath}" />
+  <link rel="alternate" hreflang="nb" href="${SITE_ORIGIN}${nbPath}" />
+  <link rel="alternate" hreflang="en" href="${SITE_ORIGIN}${enPath}" />
+  <link rel="alternate" hreflang="x-default" href="${SITE_ORIGIN}${nbPath}" />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="${SITE_ORIGIN}${canonicalPath}" />
   <meta property="og:title" content="${escapeHtml(title)}" />
   <meta property="og:description" content="${escapeHtml(description)}" />
-  <meta property="og:image" content="/images/zemir-popovac.png" />
+  <meta property="og:image" content="${SITE_ORIGIN}/images/zemir-popovac.png" />
   <meta property="og:locale" content="${lang === 'nb' ? 'nb_NO' : 'en_US'}" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -519,8 +521,8 @@ function buildSitemap() {
   const urls = routes
     .map(
       (route) => `  <url>
-    <loc>${route}</loc>
-    <lastmod>2026-12-10</lastmod>
+    <loc>${SITE_ORIGIN}${route}</loc>
+    <lastmod>2026-12-11</lastmod>
   </url>`
     )
     .join('\n');
