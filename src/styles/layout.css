@@ -1,177 +1,188 @@
 /* ==========================================================================
-   Layout & Editorial Cadence
+   Architectural Grids & Section Rhythm (Cardless Monograph Layout)
    ========================================================================== */
 
 .container {
-  width: min(100% - 2.5rem, var(--container-max));
+  width: min(100% - 3rem, var(--container-max));
   margin-inline: auto;
 }
 
 .container--narrow {
-  width: min(100% - 2.5rem, var(--container-narrow));
+  width: min(100% - 3rem, var(--container-narrow));
   margin-inline: auto;
 }
 
 .section {
-  padding-block: clamp(4.25rem, 7.5vw, 6.75rem);
+  padding-block: clamp(4.5rem, 8.5vw, 7.5rem);
+  border-top: 1px solid var(--color-rule);
 }
 
-.section--warm {
-  background-color: var(--color-surface-warm);
-  border-block: 1px solid var(--color-border);
-}
-
-.section--deep {
-  background-color: var(--color-fjord-deep);
-  color: var(--color-ink-on-dark);
+.section--tint {
+  background-color: var(--color-paper-tint);
 }
 
 .section-header {
   display: grid;
-  gap: var(--space-3);
-  max-width: 45rem;
-  margin-bottom: clamp(2.5rem, 4.8vw, 3.75rem);
+  gap: var(--space-2);
+  margin-bottom: clamp(2.75rem, 5.5vw, 4.25rem);
 }
 
 .section-header--split {
-  max-width: none;
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: end;
   gap: var(--space-6);
 }
 
-/* Editorial Hero */
+/* Monograph Editorial Hero */
 .hero {
-  padding-block: clamp(3rem, 6vw, 5.25rem) clamp(3.5rem, 6.5vw, 5.75rem);
-  border-bottom: 1px solid var(--color-border);
+  padding-top: clamp(2.5rem, 5.5vw, 4.75rem);
+  padding-bottom: 0;
 }
 
 .hero__grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
-  gap: clamp(2.5rem, 5.5vw, 5rem);
-  align-items: center;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: clamp(2.5rem, 6vw, 5.5rem);
+  align-items: end;
 }
 
 .hero__copy {
   display: grid;
   gap: var(--space-5);
+  padding-bottom: clamp(3rem, 6vw, 5rem);
 }
 
 .hero__award {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-3);
-  font-size: 0.84rem;
-  font-weight: 600;
-  color: var(--color-terracotta);
-  letter-spacing: 0.015em;
-}
-
-.hero__award::before {
-  content: "";
-  width: 2.25rem;
-  height: 1px;
-  background-color: var(--color-terracotta);
-  flex-shrink: 0;
+  font-family: var(--font-mono);
+  font-size: var(--text-micro);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--color-ochre);
 }
 
 .hero__subtitle {
   font-family: var(--font-serif);
-  font-size: clamp(1.3rem, 2vw, 1.65rem);
+  font-size: clamp(1.35rem, 2.2vw, 1.75rem);
   font-style: italic;
   font-weight: 400;
-  color: var(--color-fjord);
-  line-height: 1.32;
-  margin: calc(var(--space-1) * -1) 0 0;
+  color: var(--color-ink-secondary);
+  line-height: 1.3;
+  margin: 0;
+}
+
+.hero__lead {
+  max-width: 40ch;
+  margin: 0;
 }
 
 .hero__actions {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-3);
-  padding-top: var(--space-2);
+  align-items: center;
+  gap: var(--space-6);
+  padding-top: var(--space-3);
 }
 
-.hero__visual {
-  display: grid;
-  gap: 0;
-}
-
-/* Frameless portrait resting flush atop the dark quote plinth */
-.hero__frame {
-  position: relative;
+/* Frameless portrait resting flush on the hero's full-width bottom rule */
+.hero__portrait {
   margin: 0;
-  padding: 0 var(--radius-lg);
   display: flex;
   align-items: flex-end;
   justify-content: center;
-  background: transparent;
-  border: 0;
-  border-radius: 0;
-  box-shadow: none;
-}
-
-/* Invisible soft warm daylight aura behind portrait — no box or frame */
-.hero__frame::before {
-  content: "";
-  position: absolute;
-  inset: 8% 10% 0 10%;
-  background: radial-gradient(
-    ellipse 70% 75% at 54% 58%,
-    rgba(222, 213, 194, 0.55) 0%,
-    rgba(248, 245, 239, 0) 72%
-  );
-  pointer-events: none;
-  z-index: 0;
-}
-
-.hero__frame img {
   position: relative;
-  z-index: 1;
+}
+
+.hero__portrait img {
   display: block;
-  width: 100%;
+  width: min(100%, 34rem);
   height: auto;
-  filter: drop-shadow(0 12px 24px rgba(16, 32, 40, 0.14));
+  filter: drop-shadow(0 8px 22px rgba(20, 24, 26, 0.09));
 }
 
-/* Books Stack */
-.books-stack {
+/* Pure Editorial Pull-Quote Band (No Dark Box) */
+.quote-band {
+  border-top: 1px solid var(--color-rule);
+  padding-block: clamp(3.25rem, 6.5vw, 5rem);
+}
+
+.quote-band__inner {
+  max-width: 52rem;
   display: grid;
-  gap: clamp(2.25rem, 4.5vw, 3.25rem);
+  gap: var(--space-4);
 }
 
-/* About Split */
+.quote-band__text {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: var(--text-quote);
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.38;
+  letter-spacing: -0.015em;
+  color: var(--color-ink);
+}
+
+.quote-band__source {
+  font-family: var(--font-mono);
+  font-size: var(--text-micro);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-ink-muted);
+}
+
+.quote-band__source a {
+  color: var(--color-ink-muted);
+  text-decoration: underline;
+  text-decoration-color: var(--color-rule-strong);
+}
+
+.quote-band__source a:hover {
+  color: var(--color-ochre);
+  text-decoration-color: var(--color-ochre);
+}
+
+/* Side-by-Side Unboxed 2-Column Book Gallery */
+.books-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(3rem, 6.5vw, 6rem);
+  align-items: start;
+}
+
+/* About Asymmetric Monograph Spread */
 .about-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-  gap: clamp(2.25rem, 5vw, 4.75rem);
+  gap: clamp(2.5rem, 6.5vw, 6rem);
   align-items: start;
 }
 
 .about-prose {
   display: grid;
   gap: var(--space-5);
+  max-width: 56ch;
   font-size: 1.05rem;
-  line-height: 1.76;
+  line-height: 1.78;
 }
 
-/* Speaking Grid */
+/* Speaking Asymmetric Split */
 .speaking-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-  gap: clamp(2.25rem, 5vw, 4.25rem);
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+  gap: clamp(2.5rem, 6.5vw, 6rem);
   align-items: start;
 }
 
-.topics-list {
+.topics-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--space-4);
+  gap: var(--space-8) var(--space-8);
 }
 
 @media (max-width: 960px) {
   .hero__grid,
+  .books-gallery,
   .about-grid,
   .speaking-grid,
   .section-header--split {
@@ -179,27 +190,24 @@
     align-items: start;
   }
 
-  .hero__visual {
-    max-width: 34rem;
+  .hero__copy {
+    padding-bottom: 0;
+  }
+
+  .hero__portrait {
+    justify-content: flex-start;
+    max-width: 28rem;
   }
 }
 
 @media (max-width: 680px) {
   .container,
   .container--narrow {
-    width: min(100% - 1.75rem, var(--container-max));
+    width: min(100% - 2rem, var(--container-max));
   }
 
-  .hero__facts {
+  .topics-grid {
     grid-template-columns: 1fr;
-    gap: var(--space-4);
-  }
-
-  .topics-list {
-    grid-template-columns: 1fr;
-  }
-
-  .affiliations-bar__list li + li::before {
-    display: none;
+    gap: var(--space-6);
   }
 }
