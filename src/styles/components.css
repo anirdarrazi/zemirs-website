@@ -904,6 +904,10 @@
     display: none;
   }
 
+  .site-nav__link.is-active {
+    font-weight: 600;
+  }
+
   .site-nav .lang-toggle {
     padding-left: 0;
     border-left: 0;
@@ -912,7 +916,8 @@
   }
 
   .site-nav .lang-toggle a {
-    padding: 0.45rem 0.5rem;
+    min-height: 2.75rem;
+    padding: 0.45rem 0.6rem;
     font-size: 0.82rem;
   }
 
@@ -923,7 +928,7 @@
       "date city"
       "main main"
       "action action";
-    gap: 0.4rem var(--space-4);
+    gap: 0.35rem var(--space-4);
     padding-block: var(--space-4);
   }
 
@@ -953,6 +958,7 @@
   .event-action {
     grid-area: action;
     justify-self: start;
+    min-height: 2.75rem;
     padding-block: 0.4rem;
   }
 
@@ -963,7 +969,7 @@
       "date action"
       "source source"
       "main main";
-    gap: 0.35rem var(--space-4);
+    gap: 0.3rem var(--space-4);
     align-items: center;
     padding-block: var(--space-4);
   }
@@ -980,6 +986,7 @@
   .article-action {
     grid-area: action;
     justify-self: end;
+    min-height: 2.75rem;
     padding-block: 0.4rem;
   }
 
@@ -1039,8 +1046,12 @@
   .footer-right {
     width: 100%;
     justify-content: space-between;
-    padding-top: var(--space-4);
+    padding-top: var(--space-3);
     border-top: 1px solid var(--color-rule);
+  }
+
+  .footer-right > a {
+    min-height: 2.75rem;
   }
 
   .site-footer .lang-toggle {
@@ -1048,11 +1059,32 @@
     border: 0;
     padding: 0;
   }
+
+  .site-footer .lang-toggle a {
+    min-height: 2.75rem;
+    padding: 0.45rem 0.45rem;
+  }
 }
 
 @media (max-width: 680px) {
   :root {
     --header-height: 4rem;
+  }
+
+  .filter-tabs {
+    gap: var(--space-1) var(--space-4);
+  }
+
+  .filter-tab {
+    font-size: 0.84rem;
+  }
+
+  .footer-links {
+    gap: 0.15rem 0.9rem;
+  }
+
+  .footer-links a {
+    min-height: 2.5rem;
   }
 
   .book-cover-wrap {
