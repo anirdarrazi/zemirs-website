@@ -25,6 +25,11 @@ const cssVer = {
   components: assetHash('styles/components.css'),
 };
 const jsVer = assetHash('scripts/site.js');
+const portraitVer = crypto
+  .createHash('sha256')
+  .update(fs.readFileSync(path.join(rootDir, 'public/images/zemir-popovac.png')))
+  .digest('hex')
+  .slice(0, 8);
 
 function escapeHtml(value) {
   return String(value ?? '')
@@ -158,7 +163,7 @@ function renderDocument({ lang, title, description, canonicalPath, nbPath, enPat
   <meta property="og:url" content="${SITE_ORIGIN}${canonicalPath}" />
   <meta property="og:title" content="${escapeHtml(title)}" />
   <meta property="og:description" content="${escapeHtml(description)}" />
-  <meta property="og:image" content="${SITE_ORIGIN}/images/zemir-popovac.png" />
+  <meta property="og:image" content="${SITE_ORIGIN}/images/zemir-popovac.png?v=${portraitVer}" />
   <meta property="og:locale" content="${lang === 'nb' ? 'nb_NO' : 'en_US'}" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -400,7 +405,7 @@ function renderHomePage(lang) {
         </div>
 
         <figure class="hero__portrait">
-          <img src="/images/zemir-popovac.png" alt="${escapeHtml(t.hero.imageAlt)}" width="960" height="637" />
+          <img src="/images/zemir-popovac.png?v=${portraitVer}" alt="${escapeHtml(t.hero.imageAlt)}" width="960" height="637" />
         </figure>
       </div>
     </section>
