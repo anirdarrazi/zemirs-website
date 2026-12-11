@@ -15,6 +15,18 @@
     window.addEventListener('scroll', syncHeader, { passive: true });
   }
 
+  // Back-to-top links scroll all the way to y = 0 (even when #top is already active)
+  document.querySelectorAll('a[href="#top"]').forEach((link) => {
+    link.addEventListener('click', (event) => {
+      event.preventDefault();
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' });
+      if (window.location.hash) {
+        history.replaceState(null, '', window.location.pathname + window.location.search);
+      }
+    });
+  });
+
   // Mobile navigation drawer
   const navToggle = document.getElementById('nav-toggle');
   const siteNav = document.getElementById('site-nav');

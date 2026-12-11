@@ -67,7 +67,7 @@ function renderHeader(lang) {
   const speakingHref = `${homeHref}#${lang === 'nb' ? 'foredrag' : 'speaking'}`;
 
   return `
-  <header class="site-header" id="top">
+  <header class="site-header">
     <div class="container site-header__inner">
       <a class="brand-mark" href="${homeHref}" id="brand-home-link">Zemir Popovac</a>
 
@@ -166,7 +166,7 @@ function renderDocument({ lang, title, description, canonicalPath, nbPath, enPat
   <link rel="stylesheet" href="/styles/components.css?v=${cssVer.components}" />
   ${jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd)}</script>` : ''}
 </head>
-<body>
+<body id="top">
   <a class="skip-link" href="#main-content">${escapeHtml(t.skipToContent)}</a>
   ${renderHeader(lang)}
   <main id="main-content">
