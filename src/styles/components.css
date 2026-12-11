@@ -329,9 +329,10 @@
 
 /* Litteraturhuset-Style Borderless Events Timetable on Soft Sage */
 .filter-tabs {
-  display: inline-flex;
+  display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: var(--space-6);
+  gap: var(--space-3) var(--space-6);
 }
 
 .filter-tab {
@@ -345,6 +346,7 @@
   display: inline-flex;
   align-items: baseline;
   gap: 0.35rem;
+  white-space: nowrap;
   transition: color var(--ease-fast), border-color var(--ease-fast);
 }
 
