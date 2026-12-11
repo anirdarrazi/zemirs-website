@@ -456,6 +456,235 @@
   text-decoration-color: var(--color-terracotta);
 }
 
+/* Cardless Article Archive & Selected Articles Hairline Table */
+.archive-hero {
+  padding-block: clamp(3rem, 6vw, 5rem);
+}
+
+.archive-hero__inner {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.archive-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: var(--font-mono);
+  font-size: var(--text-micro);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-pine);
+  text-decoration: none;
+  justify-self: start;
+  margin-bottom: var(--space-2);
+}
+
+.archive-back:hover {
+  color: var(--color-terracotta);
+}
+
+.archive-hero__lead {
+  max-width: 56ch;
+  margin: 0;
+}
+
+.archive-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-5) var(--space-8);
+  margin-bottom: var(--space-6);
+}
+
+.archive-search-wrap {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: min(100%, 21rem);
+  border-bottom: 1px solid var(--color-rule-strong);
+  padding-bottom: 0.42rem;
+  transition: border-color var(--ease-fast);
+}
+
+.archive-search-wrap:focus-within {
+  border-bottom-color: var(--color-terracotta);
+}
+
+.archive-search {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  color: var(--color-ink);
+  outline: none;
+}
+
+.archive-search::placeholder {
+  color: var(--color-ink-muted);
+}
+
+.archive-clear-btn {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-terracotta);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.archive-clear-btn[hidden] {
+  display: none;
+}
+
+.archive-count-line {
+  font-family: var(--font-mono);
+  font-size: var(--text-micro);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-ink-muted);
+  margin: 0 0 var(--space-3) 0;
+}
+
+.articles-table {
+  border-top: 1px solid var(--color-rule-strong);
+}
+
+.article-row {
+  display: grid;
+  grid-template-columns: 7.25rem 13rem minmax(0, 1fr) auto;
+  gap: var(--space-6);
+  align-items: baseline;
+  padding-block: var(--space-5);
+  border-bottom: 1px solid var(--color-rule);
+  transition: background-color var(--ease-fast), padding-inline var(--ease-fast);
+}
+
+.article-row:hover {
+  background-color: var(--color-hover-wash);
+  padding-inline: var(--space-3);
+  margin-inline: calc(var(--space-3) * -1);
+}
+
+.article-row[hidden] {
+  display: none;
+}
+
+.article-date {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  color: var(--color-ink-secondary);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  white-space: nowrap;
+}
+
+.article-row--authored .article-date {
+  color: var(--color-pine);
+  font-weight: 600;
+}
+
+.article-source {
+  display: grid;
+  gap: 0.18rem;
+  align-content: start;
+}
+
+.article-publication {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-pine);
+  line-height: 1.35;
+}
+
+.article-type {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-ink-muted);
+}
+
+.article-row--authored .article-type {
+  color: var(--color-terracotta);
+}
+
+.article-main {
+  display: grid;
+  gap: 0.3rem;
+}
+
+.article-main h3 {
+  font-size: 1.18rem;
+  line-height: 1.32;
+  margin: 0;
+}
+
+.article-title-link {
+  color: var(--color-ink);
+  text-decoration: none;
+}
+
+.article-title-link:hover {
+  color: var(--color-pine);
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+  text-decoration-color: rgba(31, 68, 60, 0.35);
+}
+
+.article-summary {
+  font-size: 0.9rem;
+  color: var(--color-ink-secondary);
+  line-height: 1.55;
+  max-width: 58ch;
+  margin: 0;
+}
+
+.article-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--color-pine);
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+  text-decoration-color: rgba(31, 68, 60, 0.35);
+  white-space: nowrap;
+}
+
+.article-action svg {
+  transition: transform var(--ease-fast);
+  flex-shrink: 0;
+}
+
+.article-action:hover {
+  color: var(--color-terracotta);
+  text-decoration-color: var(--color-terracotta);
+}
+
+.article-action:hover svg {
+  transform: translate(2px, -2px);
+}
+
+.articles-footer {
+  margin-top: var(--space-6);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
 /* Cardless Hairline Credentials List */
 .credentials-index {
   border-top: 1px solid var(--color-rule-strong);
@@ -640,15 +869,21 @@
     width: 100%;
   }
 
-  .event-row {
+  .event-row,
+  .article-row {
     grid-template-columns: 1fr;
     gap: var(--space-2);
   }
 
-  .event-row:hover {
+  .event-row:hover,
+  .article-row:hover {
     padding-inline: 0;
     margin-inline: 0;
     background-color: transparent;
+  }
+
+  .archive-search-wrap {
+    width: 100%;
   }
 
   .credentials-index__row {

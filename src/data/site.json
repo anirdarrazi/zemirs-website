@@ -11,9 +11,10 @@
     "localeName": "Norsk",
     "skipToContent": "Hopp til hovedinnhold",
     "siteTitle": "Zemir Popovac — Psykologspesialist og forfatter",
-    "siteDescription": "Zemir Popovac — norsk psykologspesialist, forfatter og foredragsholder. Bøker, kjøpslenker og arrangementer.",
+    "siteDescription": "Zemir Popovac — norsk psykologspesialist, forfatter og foredragsholder. Bøker, artikkelarkiv og arrangementer.",
     "nav": {
       "books": "Bøker",
+      "articles": "Artikler",
       "events": "Arrangementer",
       "about": "Om",
       "speaking": "Foredrag",
@@ -35,6 +36,28 @@
       "buyLabel": "Kjøp hos",
       "pagesSuffix": "s.",
       "allAuthorBooksLabel": "Fagbokforlaget"
+    },
+    "articlesSection": {
+      "eyebrow": "Artikkelarkiv",
+      "title": "Utvalgte artikler",
+      "archiveTitle": "Artikkelarkiv",
+      "archivePageTitle": "Artikkelarkiv — Zemir Popovac",
+      "archivePageDescription": "Samlede fagartikler, fagessays, kronikker og utvalgte intervjuer med psykologspesialist Zemir Popovac.",
+      "archiveEyebrow": "Arkiv · 2019–2026",
+      "archiveLead": "Fagessays, kronikker, fagartikler og utvalgte intervjuer publisert i norske tidsskrifter, nyhetsbrev og medier.",
+      "viewAllLabel": "Hele arkivet",
+      "backHomeLabel": "← Forsiden",
+      "searchPlaceholder": "Søk i tittel, publikasjon eller tema…",
+      "searchLabel": "Søk i artikkelarkivet",
+      "clearFilter": "Nullstill",
+      "showingPrefix": "Viser",
+      "showingOf": "av",
+      "emptyFiltered": "Ingen artikler samsvarer med søket.",
+      "filters": {
+        "all": "Alle",
+        "authored": "Artikler & essays",
+        "interview": "Intervjuer & presse"
+      }
     },
     "eventsSection": {
       "eyebrow": "Kalender",
@@ -109,9 +132,10 @@
     "localeName": "English",
     "skipToContent": "Skip to main content",
     "siteTitle": "Zemir Popovac — Clinical Psychologist & Author",
-    "siteDescription": "Zemir Popovac — Norwegian specialist clinical psychologist, author, and lecturer. Books, bookstore links, and events.",
+    "siteDescription": "Zemir Popovac — Norwegian specialist clinical psychologist, author, and lecturer. Books, article archive, and events.",
     "nav": {
       "books": "Books",
+      "articles": "Articles",
       "events": "Events",
       "about": "About",
       "speaking": "Speaking",
@@ -133,6 +157,28 @@
       "buyLabel": "Buy at",
       "pagesSuffix": "pp.",
       "allAuthorBooksLabel": "Fagbokforlaget"
+    },
+    "articlesSection": {
+      "eyebrow": "Article Archive",
+      "title": "Selected Articles",
+      "archiveTitle": "Article Archive",
+      "archivePageTitle": "Article Archive — Zemir Popovac",
+      "archivePageDescription": "Collected essays, op-eds, journal articles, and selected interviews by Norwegian clinical psychologist Zemir Popovac.",
+      "archiveEyebrow": "Archive · 2019–2026",
+      "archiveLead": "Essays, op-eds, journal articles, and selected interviews published across Norwegian journals, newsletters, and media.",
+      "viewAllLabel": "Full archive",
+      "backHomeLabel": "← Home",
+      "searchPlaceholder": "Filter by title, publication, or topic…",
+      "searchLabel": "Filter the article archive",
+      "clearFilter": "Clear",
+      "showingPrefix": "Showing",
+      "showingOf": "of",
+      "emptyFiltered": "No articles match your filter.",
+      "filters": {
+        "all": "All",
+        "authored": "Articles & Essays",
+        "interview": "Interviews & Press"
+      }
     },
     "eventsSection": {
       "eyebrow": "Calendar",

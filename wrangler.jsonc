@@ -19,7 +19,17 @@
     "binding": "ASSETS",
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page",
-    "run_worker_first": ["/", "/en", "/en/", "/no", "/no/*"]
+    "run_worker_first": [
+      "/",
+      "/artikler",
+      "/artikler/",
+      "/en",
+      "/en/",
+      "/en/articles",
+      "/en/articles/",
+      "/no",
+      "/no/*"
+    ]
   },
   "observability": {
     "enabled": true,

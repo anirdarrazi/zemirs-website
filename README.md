@@ -6,8 +6,10 @@ Bilingual (**Norwegian Bokmål** & **English**) static website and **Nordlys & P
 
 | Route | Language | Description |
 | --- | --- | --- |
-| `/` | Norwegian (`nb`) | Main author site: Hero, Books & Buy Links, Events, Biography, Speaking |
+| `/` | Norwegian (`nb`) | Main author site: Hero, Books & Buy Links, Selected Articles, Events, Biography, Speaking |
+| `/artikler/` | Norwegian (`nb`) | Full filterable Article Archive (essays, op-eds, journal articles, and press interviews) |
 | `/en/` | English (`en`) | Full English edition |
+| `/en/articles/` | English (`en`) | Full English Article Archive |
 
 Design system tokens and guidelines are kept internally in [`DESIGN_SYSTEM.md`](./DESIGN_SYSTEM.md) and [`design-system/tokens.json`](./design-system/tokens.json) and are not published as public routes.
 
@@ -23,6 +25,7 @@ Design system tokens and guidelines are kept internally in [`DESIGN_SYSTEM.md`](
 │   ├── data/
 │   │   ├── site.json           # Bilingual UI copy, bio, credentials, speaking topics
 │   │   ├── books.json          # Published books & bookstore purchase links
+│   │   ├── articles.json       # Collected essays, op-eds, journal articles & interviews
 │   │   └── events.json         # Upcoming & past events / talks
 │   ├── styles/                 # Vanilla CSS design system (tokens, base, layout, components)
 │   └── scripts/site.js         # Progressive enhancement JS
@@ -31,11 +34,12 @@ Design system tokens and guidelines are kept internally in [`DESIGN_SYSTEM.md`](
 
 ## Updating Content
 
+- **Add a new article (e.g. shared on LinkedIn)**: Prepend an entry to `src/data/articles.json` with `category: "authored"` (for Zemir's own essays/op-eds/articles) or `"interview"`, `publication`, `url`, and `nb` / `en` metadata. Set `"featured": true` to also surface it in the homepage preview.
 - **Add or update a book**: Edit `src/data/books.json` (both `nb` and `en` fields plus `retailers` URLs).
 - **Add or update an event**: Edit `src/data/events.json` (`status: "upcoming"` or `"past"`).
 - **Update bio or copy**: Edit `src/data/site.json`.
 
-Push to `main` on GitHub and Cloudflare Workers Builds will automatically build (`npm run build`) and deploy (`npx wrangler deploy`) the updated site.
+Push to `main` on GitHub and GitHub Actions will automatically build (`npm run build`), type-check, and deploy (`npx wrangler deploy`) the updated site to `https://zemirpopovac.com/`.
 
 ## Local Development
 

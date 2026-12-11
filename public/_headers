@@ -7,6 +7,9 @@
 /
   Content-Language: nb
 
+/artikler/*
+  Content-Language: nb
+
 /en/*
   Content-Language: en
 

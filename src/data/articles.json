@@ -1,0 +1,348 @@
+[
+  {
+    "id": "foreldre-uten-autoritet",
+    "isoDate": "2026-11-23",
+    "year": 2026,
+    "category": "authored",
+    "featured": true,
+    "publication": "BROR Mental Helse",
+    "url": "https://brormentalhelse.com/2026/11/23/psykologspesialist-zemir-popovac-foreldre-uten-autoritet/",
+    "nb": {
+      "dateDisplay": "NOV 2026",
+      "typeLabel": "Kronikk",
+      "title": "Foreldre uten autoritet",
+      "summary": "Om forskjellen mellom å anerkjenne barns følelser og å gi slipp på trygg voksenautoritet.",
+      "cta": "Les"
+    },
+    "en": {
+      "dateDisplay": "NOV 2026",
+      "typeLabel": "Essay",
+      "title": "Parents Without Authority",
+      "summary": "On validating children’s emotions without surrendering calm, trustworthy adult authority.",
+      "cta": "Read"
+    }
+  },
+  {
+    "id": "utrop-barn-i-fengsel",
+    "isoDate": "2026-11-04",
+    "year": 2026,
+    "category": "interview",
+    "featured": false,
+    "publication": "Utrop",
+    "url": "https://www.utrop.no/nyheter/nytt/393213/",
+    "nb": {
+      "dateDisplay": "NOV 2026",
+      "typeLabel": "Presse",
+      "title": "To av tre barn i fengsel er født i Norge: – Vi kommer for sent inn",
+      "summary": "Kommentar til NRKs kartlegging av ungdomsfengsler om tidlig innsats, grenser og omsorg.",
+      "cta": "Les"
+    },
+    "en": {
+      "dateDisplay": "NOV 2026",
+      "typeLabel": "Press",
+      "title": "Two in Three Children in Prison Were Born in Norway: “We Intervene Too Late”",
+      "summary": "Commentary on NRK’s youth-prison investigation on early intervention, boundaries, and care.",
+      "cta": "Read"
+    }
+  },
+  {
+    "id": "det-handler-om-kontakt",
+    "isoDate": "2026-09-10",
+    "year": 2026,
+    "category": "interview",
+    "featured": false,
+    "publication": "Norsk psykologforening",
+    "url": "https://www.psykologforeningen.no/aktuelt/--det-handler-om-kontakt",
+    "nb": {
+      "dateDisplay": "SEP 2026",
+      "typeLabel": "Portrett",
+      "title": "– Det handler om kontakt",
+      "summary": "Portrettintervju i forbindelse med Åse Gruda Skard-prisen 2026 om sårbarhet, relasjoner og tilhørighet.",
+      "cta": "Les"
+    },
+    "en": {
+      "dateDisplay": "SEP 2026",
+      "typeLabel": "Portrait",
+      "title": "“It’s All About Contact”",
+      "summary": "Portrait interview for the 2026 Åse Gruda Skard Prize on vulnerability, relationships, and belonging.",
+      "cta": "Read"
+    }
+  },
+  {
+    "id": "fodt-sann-eller-blitt-sann",
+    "isoDate": "2026-02-01",
+    "year": 2026,
+    "category": "authored",
+    "featured": true,
+    "publication": "Stendi",
+    "url": "https://stendi.no/barnevern/fodt-sann-eller-blitt-sann-om-barn-og-personlighetsforstyrrelser/",
+    "nb": {
+      "dateDisplay": "2026",
+      "typeLabel": "Kronikk",
+      "title": "Født sånn eller blitt sånn? Om barn, kaos og personlighetsforstyrrelser",
+      "summary": "Hvordan utrygghet og små svik former barns indre verden — og hvorfor reparasjon alltid er mulig.",
+      "cta": "Les"
+    },
+    "en": {
+      "dateDisplay": "2026",
+      "typeLabel": "Op-ed",
+      "title": "Born That Way or Made That Way? On Children, Chaos, and Personality Disorders",
+      "summary": "How instability shapes children’s inner world — and why relational repair remains possible.",
+      "cta": "Read"
+    }
+  },
+  {
+    "id": "ungdomskriminalitet-dem-eller-oss",
+    "isoDate": "2025-12-15",
+    "year": 2025,
+    "category": "authored",
+    "featured": true,
+    "publication": "Stendi",
+    "url": "https://stendi.no/barnevern/ungdoms-kriminalitet-handler-det-om-dem-eller-oss/",
+    "nb": {
+      "dateDisplay": "DES 2025",
+      "typeLabel": "Kronikk",
+      "title": "Ungdomskriminalitet: Handler det om dem, eller oss?",
+      "summary": "Om «the punitive turn», tillit og hvorfor ungdomskriminalitet må forstås i møtet mellom individ og samfunn.",
+      "cta": "Les"
+    },
+    "en": {
+      "dateDisplay": "DEC 2025",
+      "typeLabel": "Op-ed",
+      "title": "Youth Crime: Is It About Them, or About Us?",
+      "summary": "On the punitive turn, trust, and understanding youth crime between the individual and society.",
+      "cta": "Read"
+    }
+  },
+  {
+    "id": "utdanningsforskning-hvorfor-blir-barn-voldelige",
+    "isoDate": "2025-09-21",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "Utdanningsforskning.no",
+    "url": "https://utdanningsforskning.no/artikler/2025/hvorfor-blir-barn-voldelige-og-aggressive/",
+    "nb": {
+      "dateDisplay": "SEP 2025",
+      "typeLabel": "Intervju",
+      "title": "Hvorfor blir barn voldelige og aggressive?",
+      "summary": "Fem hovedgrunner bak aggressiv atferd og hvordan lærere og barnehager kan gripe inn med omsorg.",
+      "cta": "Les"
+    },
+    "en": {
+      "dateDisplay": "SEP 2025",
+      "typeLabel": "Interview",
+      "title": "Why Do Children Become Violent and Aggressive?",
+      "summary": "Five core drivers behind aggressive behavior and how teachers can intervene with care.",
+      "cta": "Read"
+    }
+  },
+  {
+    "id": "rvts-barn-som-slar",
+    "isoDate": "2025-09-17",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "RVTS Sør",
+    "url": "https://rvtssor.no/aktuelt/525/barn-som-slar-og-voksne-som-svikter-zemir-popovac-om-ungdomsvold/",
+    "nb": {
+      "dateDisplay": "SEP 2025",
+      "typeLabel": "Intervju",
+      "title": "Barn som slår og voksne som svikter",
+      "summary": "Om avmakt bak ungdomsvold, kunnskapsbasert forebygging og behovet for langsiktig innsats.",
+      "cta": "Les"
+    },
+    "en": {
+      "dateDisplay": "SEP 2025",
+      "typeLabel": "Interview",
+      "title": "Children Who Hit and Adults Who Fail Them",
+      "summary": "On powerlessness behind youth violence, evidence-based prevention, and sustained support.",
+      "cta": "Read"
+    }
+  },
+  {
+    "id": "barnehage-barn-som-utover-vold",
+    "isoDate": "2025-01-27",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "Barnehage.no",
+    "url": "https://www.barnehage.no/barn-som-utover-vold-barnehageansatte-utviklingspsykologi/barn-som-utover-vold-hvordan-forsta-dem-og-hva-gjor-man/263528",
+    "nb": {
+      "dateDisplay": "JAN 2025",
+      "typeLabel": "Intervju",
+      "title": "Barn som utøver vold: Hvordan forstå dem, og hva gjør man?",
+      "summary": "Om barns oppvekstkontekst, tilknytning, frustrasjon og den trygge voksenrollen i barnehagen.",
+      "cta": "Les"
+    },
+    "en": {
+      "dateDisplay": "JAN 2025",
+      "typeLabel": "Interview",
+      "title": "Children Who Use Violence: How to Understand Them and What to Do",
+      "summary": "On developmental context, attachment, frustration, and grounded adult leadership in early childhood.",
+      "cta": "Read"
+    }
+  },
+  {
+    "id": "frustrasjon-som-betingelse-for-vekst",
+    "isoDate": "2024-09-03",
+    "year": 2024,
+    "category": "authored",
+    "featured": true,
+    "publication": "Tidsskrift for Norsk psykologforening",
+    "url": "https://www.helsebiblioteket.no/innhold/artikler/psykisk-helse/psyknytt/fagessay-om-barneoppdragelse-frustrasjon-som-betingelse-for-vekst-tidsskrift-for-norsk-psykologforening",
+    "nb": {
+      "dateDisplay": "SEP 2024",
+      "typeLabel": "Fagessay",
+      "title": "Frustrasjon som betingelse for vekst",
+      "summary": "Hvorfor motgang og hverdagslig frustrasjon er nødvendige utviklingspsykologiske erfaringer for barn.",
+      "cta": "Les"
+    },
+    "en": {
+      "dateDisplay": "SEP 2024",
+      "typeLabel": "Essay",
+      "title": "Frustration as a Condition for Growth",
+      "summary": "Why everyday frustration and constructive limits are essential drivers of psychological growth.",
+      "cta": "Read"
+    }
+  },
+  {
+    "id": "psykisk-helse-sma-tyranner",
+    "isoDate": "2024-07-01",
+    "year": 2024,
+    "category": "interview",
+    "featured": false,
+    "publication": "Magasinet Psykisk helse",
+    "url": "https://psykiskhelse.no/magasinet/gjor-vi-ungene-vare-til-sma-tyranner/",
+    "nb": {
+      "dateDisplay": "JUL 2024",
+      "typeLabel": "Intervju",
+      "title": "Gjør vi ungene våre til små tyranner?",
+      "summary": "Utdypende samtale om autoritativ omsorg, grenser og hva som skjer når validering misforstås.",
+      "cta": "Les"
+    },
+    "en": {
+      "dateDisplay": "JUL 2024",
+      "typeLabel": "Interview",
+      "title": "Are We Turning Our Children Into Little Tyrants?",
+      "summary": "In-depth interview on authoritative care, boundaries, and the pitfalls of misapplied validation.",
+      "cta": "Read"
+    }
+  },
+  {
+    "id": "validering-pa-avveie",
+    "isoDate": "2024-03-27",
+    "year": 2024,
+    "category": "authored",
+    "featured": true,
+    "publication": "Tidsskrift for Norsk psykologforening",
+    "url": "https://search.proquest.com/openview/27b68fda5d85bec96aeadbef77fa8dd2/1.pdf?pq-origsite=gscholar&cbl=7264804",
+    "nb": {
+      "dateDisplay": "MAR 2024",
+      "typeLabel": "Kronikk",
+      "title": "Validering på avveie",
+      "summary": "Et faglig oppgjør med en valideringspraksis som forveksler barnets følelser med ytre virkelighet.",
+      "cta": "Les"
+    },
+    "en": {
+      "dateDisplay": "MAR 2024",
+      "typeLabel": "Op-ed",
+      "title": "Validation Gone Astray",
+      "summary": "A clinical critique of validation practices that conflate a child’s emotions with external reality.",
+      "cta": "Read"
+    }
+  },
+  {
+    "id": "shame-reevaluated",
+    "isoDate": "2022-10-21",
+    "year": 2022,
+    "category": "authored",
+    "featured": false,
+    "publication": "Favne Psykologbistand",
+    "url": "https://favne.no/psykolog/shame-reevaluated/",
+    "nb": {
+      "dateDisplay": "OKT 2022",
+      "typeLabel": "Fagessay · EN",
+      "title": "Shame Reevaluated",
+      "summary": "Engelskspråklig essay om hvorfor skam aldri er konstruktiv, og hvordan signalangst og empati veileder oss.",
+      "cta": "Les"
+    },
+    "en": {
+      "dateDisplay": "OCT 2022",
+      "typeLabel": "Essay",
+      "title": "Shame Reevaluated",
+      "summary": "Why there is no “healthy shame” — and how signal anxiety, empathy, and guilt guide repair instead.",
+      "cta": "Read"
+    }
+  },
+  {
+    "id": "fagligheten-i-miljoterapien",
+    "isoDate": "2021-12-02",
+    "year": 2021,
+    "category": "authored",
+    "featured": false,
+    "publication": "Fontene",
+    "url": "https://www.fontene.no/fagartikler/fagligheten-i-miljoterapien-ma-kvalitetssikres/2493059",
+    "nb": {
+      "dateDisplay": "DES 2021",
+      "typeLabel": "Fagartikkel",
+      "title": "Fagligheten i miljøterapien må kvalitetssikres",
+      "summary": "Hvordan systematisk veiledning ivaretar miljøterapeuter og styrker behandlingen av sårbare ungdommer.",
+      "cta": "Les"
+    },
+    "en": {
+      "dateDisplay": "DEC 2021",
+      "typeLabel": "Article",
+      "title": "Clinical Quality in Milieu Therapy Must Be Safeguarded",
+      "summary": "How structured supervision sustains milieu therapists and strengthens care for vulnerable youth.",
+      "cta": "Read"
+    }
+  },
+  {
+    "id": "innvandrerhelse-og-postmigrasjonsvansker",
+    "isoDate": "2020-11-25",
+    "year": 2020,
+    "category": "authored",
+    "featured": false,
+    "publication": "Tidsskrift for psykisk helsearbeid",
+    "url": "https://www.scup.com/doi/abs/10.18261/issn.1504-3010-2020-04-07",
+    "nb": {
+      "dateDisplay": "NOV 2020",
+      "typeLabel": "Fagartikkel",
+      "title": "Innvandrerhelse og postmigrasjonsvansker",
+      "summary": "Fagfellevurdert artikkel om tap av sosiale roller, identitet og psykisk helse etter bosetting i Norge.",
+      "cta": "Les"
+    },
+    "en": {
+      "dateDisplay": "NOV 2020",
+      "typeLabel": "Journal Article",
+      "title": "Migrant Health and Post-Migration Living Difficulties",
+      "summary": "Peer-reviewed article on identity loss, social roles, and mental health after resettlement in Norway.",
+      "cta": "Read"
+    }
+  },
+  {
+    "id": "postmigrasjonsvansker-nar-livet-rakner",
+    "isoDate": "2019-01-31",
+    "year": 2019,
+    "category": "interview",
+    "featured": false,
+    "publication": "Favne / Flyktninghjelpen",
+    "url": "https://favne.no/psykolog/samtaleterapi/postmigrasjonsvansker-nar-livet-er-i-ferd-med-a-rakne/",
+    "urlEn": "https://favne.no/psykolog/samtaleterapi/post-migration-difficulties-when-life-is-falling-apart/",
+    "nb": {
+      "dateDisplay": "JAN 2019",
+      "typeLabel": "Intervju",
+      "title": "Postmigrasjonsvansker: Når livet er i ferd med å rakne",
+      "summary": "Om å miste kontroll og sosiale roller på flukt — og anerkjennelse som hovedpremiss for integrering.",
+      "cta": "Les"
+    },
+    "en": {
+      "dateDisplay": "FEB 2019",
+      "typeLabel": "Interview",
+      "title": "Post-Migration Difficulties: When Life Is Falling Apart",
+      "summary": "On losing control and social identity in exile — and acknowledgement as the premise of integration.",
+      "cta": "Read"
+    }
+  }
+]

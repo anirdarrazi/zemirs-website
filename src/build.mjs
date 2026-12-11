@@ -11,6 +11,7 @@ const SITE_ORIGIN = 'https://zemirpopovac.com';
 const site = JSON.parse(fs.readFileSync(path.join(__dirname, 'data/site.json'), 'utf8'));
 const books = JSON.parse(fs.readFileSync(path.join(__dirname, 'data/books.json'), 'utf8'));
 const events = JSON.parse(fs.readFileSync(path.join(__dirname, 'data/events.json'), 'utf8'));
+const articles = JSON.parse(fs.readFileSync(path.join(__dirname, 'data/articles.json'), 'utf8'));
 
 function assetHash(relativeSrcPath) {
   const buf = fs.readFileSync(path.join(__dirname, relativeSrcPath));
@@ -58,13 +59,15 @@ function externalArrowSvg() {
   return `<svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 }
 
-function renderHeader(lang) {
+function renderHeader(lang, { nbPath = '/', enPath = '/en/', activeNav = '' } = {}) {
   const t = site[lang];
   const homeHref = lang === 'nb' ? '/' : '/en/';
   const booksHref = `${homeHref}#${lang === 'nb' ? 'boker' : 'books'}`;
+  const articlesHref = lang === 'nb' ? '/artikler/' : '/en/articles/';
   const eventsHref = `${homeHref}#${lang === 'nb' ? 'arrangementer' : 'events'}`;
   const aboutHref = `${homeHref}#${lang === 'nb' ? 'om' : 'about'}`;
   const speakingHref = `${homeHref}#${lang === 'nb' ? 'foredrag' : 'speaking'}`;
+  const articlesActive = activeNav === 'articles';
 
   return `
   <header class="site-header">
@@ -87,25 +90,27 @@ function renderHeader(lang) {
       <nav class="site-nav" id="site-nav" aria-label="${lang === 'nb' ? 'Hovednavigasjon' : 'Primary navigation'}">
         <ul class="site-nav__links">
           <li><a class="site-nav__link" href="${booksHref}">${escapeHtml(t.nav.books)}</a></li>
+          <li><a class="site-nav__link${articlesActive ? ' is-active' : ''}" id="nav-link-articles" href="${articlesHref}"${articlesActive ? ' aria-current="page"' : ''}>${escapeHtml(t.nav.articles)}</a></li>
           <li><a class="site-nav__link" href="${eventsHref}">${escapeHtml(t.nav.events)}</a></li>
           <li><a class="site-nav__link" href="${aboutHref}">${escapeHtml(t.nav.about)}</a></li>
           <li><a class="site-nav__link" href="${speakingHref}">${escapeHtml(t.nav.speaking)}</a></li>
         </ul>
 
         <div class="lang-toggle" role="group" aria-label="${lang === 'nb' ? 'Velg språk' : 'Choose language'}">
-          <a id="lang-switch-nb" href="/" hreflang="nb" ${lang === 'nb' ? 'aria-current="true"' : ''}>NO</a>
+          <a id="lang-switch-nb" href="${nbPath}" hreflang="nb" ${lang === 'nb' ? 'aria-current="true"' : ''}>NO</a>
           <span class="lang-toggle__sep" aria-hidden="true">/</span>
-          <a id="lang-switch-en" href="/en/" hreflang="en" ${lang === 'en' ? 'aria-current="true"' : ''}>EN</a>
+          <a id="lang-switch-en" href="${enPath}" hreflang="en" ${lang === 'en' ? 'aria-current="true"' : ''}>EN</a>
         </div>
       </nav>
     </div>
   </header>`;
 }
 
-function renderFooter(lang) {
+function renderFooter(lang, { nbPath = '/', enPath = '/en/' } = {}) {
   const t = site[lang];
   const homeHref = lang === 'nb' ? '/' : '/en/';
   const booksHref = `${homeHref}#${lang === 'nb' ? 'boker' : 'books'}`;
+  const articlesHref = lang === 'nb' ? '/artikler/' : '/en/articles/';
   const eventsHref = `${homeHref}#${lang === 'nb' ? 'arrangementer' : 'events'}`;
   const aboutHref = `${homeHref}#${lang === 'nb' ? 'om' : 'about'}`;
   const speakingHref = `${homeHref}#${lang === 'nb' ? 'foredrag' : 'speaking'}`;
@@ -117,6 +122,7 @@ function renderFooter(lang) {
 
       <ul class="footer-links">
         <li><a href="${booksHref}">${escapeHtml(t.nav.books)}</a></li>
+        <li><a href="${articlesHref}">${escapeHtml(t.nav.articles)}</a></li>
         <li><a href="${eventsHref}">${escapeHtml(t.nav.events)}</a></li>
         <li><a href="${aboutHref}">${escapeHtml(t.nav.about)}</a></li>
         <li><a href="${speakingHref}">${escapeHtml(t.nav.speaking)}</a></li>
@@ -125,16 +131,16 @@ function renderFooter(lang) {
       <div class="footer-right">
         <a href="#top">${escapeHtml(t.footer.backToTop)}</a>
         <div class="lang-toggle" style="border-left: 0; padding-left: 0;">
-          <a href="/" hreflang="nb" ${lang === 'nb' ? 'aria-current="true"' : ''}>NO</a>
+          <a href="${nbPath}" hreflang="nb" ${lang === 'nb' ? 'aria-current="true"' : ''}>NO</a>
           <span class="lang-toggle__sep" aria-hidden="true">/</span>
-          <a href="/en/" hreflang="en" ${lang === 'en' ? 'aria-current="true"' : ''}>EN</a>
+          <a href="${enPath}" hreflang="en" ${lang === 'en' ? 'aria-current="true"' : ''}>EN</a>
         </div>
       </div>
     </div>
   </footer>`;
 }
 
-function renderDocument({ lang, title, description, canonicalPath, nbPath, enPath, jsonLd, bodyHtml }) {
+function renderDocument({ lang, title, description, canonicalPath, nbPath, enPath, activeNav = '', jsonLd, bodyHtml }) {
   const t = site[lang];
   return `<!DOCTYPE html>
 <html lang="${lang}">
@@ -168,15 +174,67 @@ function renderDocument({ lang, title, description, canonicalPath, nbPath, enPat
 </head>
 <body id="top">
   <a class="skip-link" href="#main-content">${escapeHtml(t.skipToContent)}</a>
-  ${renderHeader(lang)}
+  ${renderHeader(lang, { nbPath, enPath, activeNav })}
   <main id="main-content">
     ${bodyHtml}
   </main>
-  ${renderFooter(lang)}
+  ${renderFooter(lang, { nbPath, enPath })}
   <script src="/scripts/site.js?v=${jsVer}" defer></script>
 </body>
 </html>
 `;
+}
+
+function renderArticleRow(article, lang, { showSummary = true, filterable = false } = {}) {
+  const a = article[lang];
+  const isAuthored = article.category === 'authored';
+  const href = lang === 'en' && article.urlEn ? article.urlEn : article.url;
+  const searchTokens = [
+    a.title,
+    a.summary,
+    a.typeLabel,
+    article.publication,
+    String(article.year),
+    article.nb.title,
+    article.en.title,
+  ]
+    .filter(Boolean)
+    .join(' ');
+  const filterAttrs = filterable
+    ? ` data-article-category="${escapeHtml(article.category)}" data-article-search="${escapeHtml(searchTokens)}"`
+    : '';
+
+  return `
+      <article class="article-row${isAuthored ? ' article-row--authored' : ''}"${filterAttrs} data-reveal>
+        <time class="article-date" datetime="${escapeHtml(article.isoDate)}">
+          ${isAuthored ? `<span class="event-dot" aria-hidden="true"></span>` : ''}
+          <span>${escapeHtml(a.dateDisplay)}</span>
+        </time>
+
+        <div class="article-source">
+          <span class="article-publication">${escapeHtml(article.publication)}</span>
+          <span class="article-type">${escapeHtml(a.typeLabel)}</span>
+        </div>
+
+        <div class="article-main">
+          <h3>
+            <a class="article-title-link" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(a.title)}</a>
+          </h3>
+          ${showSummary && a.summary ? `<p class="article-summary">${escapeHtml(a.summary)}</p>` : ''}
+        </div>
+
+        <a
+          class="article-action"
+          id="article-link-${escapeHtml(article.id)}"
+          href="${escapeHtml(href)}"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="${escapeHtml(a.cta)}: ${escapeHtml(a.title)}"
+        >
+          <span>${escapeHtml(a.cta)}</span>
+          ${externalArrowSvg()}
+        </a>
+      </article>`;
 }
 
 function renderHomePage(lang) {
@@ -377,7 +435,34 @@ function renderHomePage(lang) {
       </div>
     </section>
 
-    <section class="section section--tint" id="${eventsAnchor}" aria-labelledby="heading-events">
+    <section class="section section--tint" id="${lang === 'nb' ? 'artikler' : 'articles'}" aria-labelledby="heading-articles">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div style="display: grid; gap: var(--space-2);">
+            <span class="eyebrow">${escapeHtml(t.articlesSection.eyebrow)}</span>
+            <h2 id="heading-articles">${escapeHtml(t.articlesSection.title)}</h2>
+          </div>
+          <a class="link-editorial" id="home-articles-archive-link" href="${lang === 'nb' ? '/artikler/' : '/en/articles/'}">
+            <span>${escapeHtml(t.articlesSection.viewAllLabel)} (${articles.length}) →</span>
+          </a>
+        </div>
+
+        <div class="articles-table">
+          ${articles
+            .filter((item) => item.featured)
+            .map((item) => renderArticleRow(item, lang, { showSummary: false, filterable: false }))
+            .join('')}
+        </div>
+
+        <div class="articles-footer">
+          <a class="link-editorial" href="${lang === 'nb' ? '/artikler/' : '/en/articles/'}">
+            <span>${escapeHtml(t.articlesSection.viewAllLabel)} (${articles.length}) →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="${eventsAnchor}" aria-labelledby="heading-events">
       <div class="container">
         <div class="section-header section-header--split">
           <div style="display: grid; gap: var(--space-2);">
@@ -410,7 +495,7 @@ function renderHomePage(lang) {
       </div>
     </section>
 
-    <section class="section" id="${aboutAnchor}" aria-labelledby="heading-about">
+    <section class="section section--tint" id="${aboutAnchor}" aria-labelledby="heading-about">
       <div class="container about-grid">
         <div style="display: grid; gap: var(--space-5);" data-reveal>
           <span class="eyebrow">${escapeHtml(t.aboutSection.eyebrow)}</span>
@@ -428,7 +513,7 @@ function renderHomePage(lang) {
       </div>
     </section>
 
-    <section class="section section--tint" id="${speakingAnchor}" aria-labelledby="heading-speaking">
+    <section class="section" id="${speakingAnchor}" aria-labelledby="heading-speaking">
       <div class="container">
         <div class="section-header">
           <span class="eyebrow">${escapeHtml(t.speakingSection.eyebrow)}</span>
@@ -491,6 +576,117 @@ function renderHomePage(lang) {
   });
 }
 
+function renderArticlesPage(lang) {
+  const t = site[lang];
+  const a = t.articlesSection;
+  const homeHref = lang === 'nb' ? '/' : '/en/';
+  const authoredCount = articles.filter((item) => item.category === 'authored').length;
+  const interviewCount = articles.filter((item) => item.category === 'interview').length;
+
+  const articlesRowsHtml = articles
+    .map((item) => renderArticleRow(item, lang, { showSummary: true, filterable: true }))
+    .join('');
+
+  const bodyHtml = `
+    <section class="archive-hero">
+      <div class="container archive-hero__inner">
+        <a class="archive-back" href="${homeHref}">${escapeHtml(a.backHomeLabel)}</a>
+        <span class="eyebrow">${escapeHtml(a.archiveEyebrow)}</span>
+        <h1>${escapeHtml(a.archiveTitle)}</h1>
+        <p class="lead archive-hero__lead">${escapeHtml(a.archiveLead)}</p>
+      </div>
+    </section>
+
+    <section class="section section--tint" aria-label="${escapeHtml(a.archiveTitle)}">
+      <div class="container">
+        <div class="archive-toolbar">
+          <div class="filter-tabs" role="group" aria-label="${lang === 'nb' ? 'Filtrer artikler' : 'Filter articles'}">
+            <button type="button" class="filter-tab" id="filter-articles-all" data-article-filter="all" aria-pressed="true">
+              <span>${escapeHtml(a.filters.all)}</span>
+              <span class="filter-tab__count">${articles.length}</span>
+            </button>
+            <button type="button" class="filter-tab" id="filter-articles-authored" data-article-filter="authored" aria-pressed="false">
+              <span>${escapeHtml(a.filters.authored)}</span>
+              <span class="filter-tab__count">${authoredCount}</span>
+            </button>
+            <button type="button" class="filter-tab" id="filter-articles-interview" data-article-filter="interview" aria-pressed="false">
+              <span>${escapeHtml(a.filters.interview)}</span>
+              <span class="filter-tab__count">${interviewCount}</span>
+            </button>
+          </div>
+
+          <div class="archive-search-wrap">
+            <label class="sr-only" for="articles-search">${escapeHtml(a.searchLabel)}</label>
+            <input
+              type="search"
+              id="articles-search"
+              class="archive-search"
+              placeholder="${escapeHtml(a.searchPlaceholder)}"
+              autocomplete="off"
+            />
+            <button type="button" id="articles-clear" class="archive-clear-btn" hidden>${escapeHtml(a.clearFilter)}</button>
+          </div>
+        </div>
+
+        <p
+          class="archive-count-line"
+          id="articles-count"
+          data-prefix="${escapeHtml(a.showingPrefix)}"
+          data-of="${escapeHtml(a.showingOf)}"
+          aria-live="polite"
+        >
+          ${escapeHtml(a.showingPrefix)} ${articles.length} ${escapeHtml(a.showingOf)} ${articles.length}
+        </p>
+
+        <div class="articles-table" id="articles-list">
+          ${articlesRowsHtml}
+        </div>
+
+        <p id="articles-empty-state" hidden style="padding-block: var(--space-6); color: var(--color-ink-muted);">
+          ${escapeHtml(a.emptyFiltered)}
+        </p>
+      </div>
+    </section>
+  `;
+
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: a.archivePageTitle,
+    description: a.archivePageDescription,
+    url: `${SITE_ORIGIN}${lang === 'nb' ? '/artikler/' : '/en/articles/'}`,
+    inLanguage: lang,
+    mainEntity: {
+      '@type': 'ItemList',
+      numberOfItems: articles.length,
+      itemListElement: articles.map((item, idx) => ({
+        '@type': 'ListItem',
+        position: idx + 1,
+        item: {
+          '@type': 'Article',
+          headline: item[lang].title,
+          datePublished: item.isoDate,
+          publisher: { '@type': 'Organization', name: item.publication },
+          url: lang === 'en' && item.urlEn ? item.urlEn : item.url,
+          author: { '@type': 'Person', name: 'Zemir Popovac' }
+        }
+      }))
+    }
+  };
+
+  return renderDocument({
+    lang,
+    title: a.archivePageTitle,
+    description: a.archivePageDescription,
+    canonicalPath: lang === 'nb' ? '/artikler/' : '/en/articles/',
+    nbPath: '/artikler/',
+    enPath: '/en/articles/',
+    activeNav: 'articles',
+    jsonLd,
+    bodyHtml
+  });
+}
+
 function renderNotFoundPage() {
   return renderDocument({
     lang: 'nb',
@@ -516,7 +712,7 @@ function renderNotFoundPage() {
 }
 
 function buildSitemap() {
-  const routes = ['/', '/en/'];
+  const routes = ['/', '/artikler/', '/en/', '/en/articles/'];
   const urls = routes
     .map(
       (route) => `  <url>
@@ -542,8 +738,10 @@ copyRecursive(path.join(__dirname, 'styles'), path.join(distDir, 'styles'));
 copyRecursive(path.join(__dirname, 'scripts'), path.join(distDir, 'scripts'));
 
 writeHtml('index.html', renderHomePage('nb'));
+writeHtml('artikler/index.html', renderArticlesPage('nb'));
 writeHtml('en/index.html', renderHomePage('en'));
+writeHtml('en/articles/index.html', renderArticlesPage('en'));
 writeHtml('404.html', renderNotFoundPage());
 writeHtml('sitemap.xml', buildSitemap());
 
-console.log('Built static site to dist/: /, /en/, /404.html, /sitemap.xml');
+console.log('Built static site to dist/: /, /artikler/, /en/, /en/articles/, /404.html, /sitemap.xml');
