@@ -68,11 +68,13 @@ function renderHeader(lang, { nbPath = '/', enPath = '/en/', activeNav = '' } = 
   const t = site[lang];
   const homeHref = lang === 'nb' ? '/' : '/en/';
   const booksHref = `${homeHref}#${lang === 'nb' ? 'boker' : 'books'}`;
-  const articlesHref = lang === 'nb' ? '/artikler/' : '/en/articles/';
+  const articlesActive = activeNav === 'articles';
+  const articlesHref = articlesActive
+    ? (lang === 'nb' ? '/artikler/' : '/en/articles/')
+    : `${homeHref}#${lang === 'nb' ? 'artikler' : 'articles'}`;
   const eventsHref = `${homeHref}#${lang === 'nb' ? 'arrangementer' : 'events'}`;
   const aboutHref = `${homeHref}#${lang === 'nb' ? 'om' : 'about'}`;
   const speakingHref = `${homeHref}#${lang === 'nb' ? 'foredrag' : 'speaking'}`;
-  const articlesActive = activeNav === 'articles';
 
   return `
   <header class="site-header">
