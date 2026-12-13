@@ -1,5 +1,49 @@
 [
   {
+    "id": "rbup-barn-som-utover-vold-2027",
+    "status": "upcoming",
+    "isoDate": "2027-10-14",
+    "url": "https://www.rbup.no/kurs/478823",
+    "nb": {
+      "dayNum": "14–15",
+      "monthYear": "OKT 2027",
+      "city": "Oslo / Digitalt",
+      "title": "Barn som utøver vold – todagerskurs",
+      "venue": "RBUP Øst og Sør · Hybrid",
+      "cta": "Påmelding"
+    },
+    "en": {
+      "dayNum": "14–15",
+      "monthYear": "OCT 2027",
+      "city": "Oslo / Online",
+      "title": "Children Who Use Violence — Two-Day Course",
+      "venue": "RBUP East and South · Hybrid",
+      "cta": "Register"
+    }
+  },
+  {
+    "id": "rbup-rus-avhengighet-ungdom-2027",
+    "status": "upcoming",
+    "isoDate": "2027-04-26",
+    "url": "https://www.rbup.no/kurs/603912",
+    "nb": {
+      "dayNum": "26–27",
+      "monthYear": "APR 2027",
+      "city": "Oslo / Digitalt",
+      "title": "Rus og avhengighet hos ungdom",
+      "venue": "RBUP Øst og Sør · Med Kim Haugan Andersen og Heidi Frantzen",
+      "cta": "Påmelding"
+    },
+    "en": {
+      "dayNum": "26–27",
+      "monthYear": "APR 2027",
+      "city": "Oslo / Online",
+      "title": "Youth Substance Use and Addiction",
+      "venue": "RBUP East and South · With Kim Haugan Andersen & Heidi Frantzen",
+      "cta": "Register"
+    }
+  },
+  {
     "id": "stavanger-bokbad-2026",
     "status": "upcoming",
     "isoDate": "2026-12-17",
@@ -66,6 +110,28 @@
     }
   },
   {
+    "id": "bergen-barnevernskonferansen-2026",
+    "status": "past",
+    "isoDate": "2026-11-04",
+    "url": "https://www.bvhn.no/aarets-konferanse.620860.en.html",
+    "nb": {
+      "dayNum": "04",
+      "monthYear": "NOV 2026",
+      "city": "Bergen",
+      "title": "Barnevernskonferansen i Bergen: Barn som utøver vold",
+      "venue": "Barneverns- og helsenemnda",
+      "cta": "Program"
+    },
+    "en": {
+      "dayNum": "04",
+      "monthYear": "NOV 2026",
+      "city": "Bergen",
+      "title": "Bergen Child Welfare Conference: Children Who Use Violence",
+      "venue": "Child Welfare Tribunal",
+      "cta": "Details"
+    }
+  },
+  {
     "id": "ase-gruda-skard-2026",
     "status": "past",
     "isoDate": "2026-09-10",
@@ -90,19 +156,19 @@
   {
     "id": "trondheim-barn-som-utover-vold-2026",
     "status": "past",
-    "isoDate": "2026-05-14",
+    "isoDate": "2026-05-20",
     "url": "https://litteraturhusetitrondheim.no/program/zemir-popovac-barn-som-utover-vold/",
     "nb": {
-      "dayNum": "MAI",
-      "monthYear": "2026",
+      "dayNum": "20",
+      "monthYear": "MAI 2026",
       "city": "Trondheim",
       "title": "Barn som utøver vold – foredrag",
       "venue": "Litteraturhuset i Trondheim, Sellanraa",
       "cta": "Program"
     },
     "en": {
-      "dayNum": "MAY",
-      "monthYear": "2026",
+      "dayNum": "20",
+      "monthYear": "MAY 2026",
       "city": "Trondheim",
       "title": "Children Who Use Violence — Public Lecture",
       "venue": "Litteraturhuset i Trondheim, Sellanraa",
@@ -110,21 +176,43 @@
     }
   },
   {
+    "id": "oslo-fagforbundet-konferanse-2026",
+    "status": "past",
+    "isoDate": "2026-05-13",
+    "url": "https://www.fagforbundet.no/k/388487/om-fagforbundet/yrkesseksjon-helse-og-sosial/kalender-helse-og-sosial/fagforbundets-sosialfaglige-konferanse-2026/",
+    "nb": {
+      "dayNum": "13",
+      "monthYear": "MAI 2026",
+      "city": "Oslo",
+      "title": "Fagforbundets sosialfaglige konferanse: Ungdomskriminalitet",
+      "venue": "Nationaltheatret Konferansesenter",
+      "cta": "Program"
+    },
+    "en": {
+      "dayNum": "13",
+      "monthYear": "MAY 2026",
+      "city": "Oslo",
+      "title": "Fagforbundet Social Work Conference: Youth Crime",
+      "venue": "Nationaltheatret Conference Center",
+      "cta": "Details"
+    }
+  },
+  {
     "id": "uio-gjesteforelesning-2026",
     "status": "past",
-    "isoDate": "2026-03-23",
+    "isoDate": "2026-04-20",
     "url": "https://www.sv.uio.no/psi/forskning/aktuelt/arrangementer/gjesteforelesninger-og-seminarer/psykologi-og-verden/ungdomskriminalitet.html",
     "nb": {
-      "dayNum": "23",
-      "monthYear": "MAR 2026",
+      "dayNum": "20",
+      "monthYear": "APR 2026",
       "city": "Oslo",
       "title": "Ungdom, vold og kriminalitet",
       "venue": "Universitetet i Oslo · Psykologisk institutt",
       "cta": "Program"
     },
     "en": {
-      "dayNum": "23",
-      "monthYear": "MAR 2026",
+      "dayNum": "20",
+      "monthYear": "APR 2026",
       "city": "Oslo",
       "title": "Youth, Violence and Crime",
       "venue": "University of Oslo · Department of Psychology",

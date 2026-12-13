@@ -1,5 +1,51 @@
 [
   {
+    "id": "psyk-deg-opp-oppdragelse-2026",
+    "isoDate": "2026-12-01",
+    "year": 2026,
+    "category": "interview",
+    "featured": false,
+    "publication": "Psyk deg opp",
+    "url": "https://www.rayo.no/podcast/psykdegopp/id-2396660",
+    "nb": {
+      "dateDisplay": "DES 2026",
+      "typeLabel": "Podkast",
+      "title": "Om oppdragelse, forebygging og ungdomskriminalitet",
+      "summary": "Podkastsamtale om grensesetting, autoritativ omsorg og hvordan utviklingen kan snus når unge havner på feil spor.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "DEC 2026",
+      "typeLabel": "Podcast",
+      "title": "On Parenting, Prevention, and Youth Crime",
+      "summary": "Podcast conversation on boundaries, authoritative care, and turning trajectories around when youth fall off track.",
+      "cta": "Listen"
+    }
+  },
+  {
+    "id": "psyk-deg-opp-ungdomskriminalitet-2026",
+    "isoDate": "2026-11-24",
+    "year": 2026,
+    "category": "interview",
+    "featured": false,
+    "publication": "Psyk deg opp",
+    "url": "https://www.rayo.no/podcast/psykdegopp/id-2395625",
+    "nb": {
+      "dateDisplay": "NOV 2026",
+      "typeLabel": "Podkast",
+      "title": "Om ungdomskriminalitet, innvandring og straff",
+      "summary": "Samtale om boken Ungdomskriminalitet, strengere straffer og hvordan utenforskap påvirker kriminalitetsutviklingen.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "NOV 2026",
+      "typeLabel": "Podcast",
+      "title": "On Youth Crime, Immigration, and Punishment",
+      "summary": "Podcast conversation on Youth Crime, harsher sentencing, and how marginalization shapes offending.",
+      "cta": "Listen"
+    }
+  },
+  {
     "id": "foreldre-uten-autoritet",
     "isoDate": "2026-11-23",
     "year": 2026,
@@ -65,6 +111,29 @@
       "typeLabel": "Portrait",
       "title": "“It’s All About Contact”",
       "summary": "Portrait interview for the 2026 Åse Gruda Skard Prize on vulnerability, relationships, and belonging.",
+      "cta": "Read"
+    }
+  },
+  {
+    "id": "oslo-kommune-jenter-under-radaren-2026",
+    "isoDate": "2026-09-03",
+    "year": 2026,
+    "category": "interview",
+    "featured": false,
+    "publication": "Oslo kommune",
+    "url": "https://aktuelt.oslo.kommune.no/konflikter-og-vold-blant-jenter-gar-under-radaren",
+    "nb": {
+      "dateDisplay": "SEP 2026",
+      "typeLabel": "Presse",
+      "title": "Konflikter og vold blant jenter går under radaren",
+      "summary": "Kommentar ved fremleggelsen av Bydel Stovners rapport «Jenter kan» om relasjonelle konflikter og tidlig hjelp.",
+      "cta": "Les"
+    },
+    "en": {
+      "dateDisplay": "SEP 2026",
+      "typeLabel": "Press",
+      "title": "Conflicts and Violence Among Girls Go Under the Radar",
+      "summary": "Commentary at the launch of Bydel Stovner’s “Jenter kan” report on relational conflicts and early support.",
       "cta": "Read"
     }
   },
@@ -157,6 +226,29 @@
       "typeLabel": "Interview",
       "title": "Children Who Hit and Adults Who Fail Them",
       "summary": "On powerlessness behind youth violence, evidence-based prevention, and sustained support.",
+      "cta": "Read"
+    }
+  },
+  {
+    "id": "stendi-nar-barn-blir-kriminelle-2025",
+    "isoDate": "2025-09-05",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "Stendi · Arendalsuka",
+    "url": "https://stendi.no/om-oss/aktuelt/nar-barn-blir-kriminelle-pa-sosiale-medier/",
+    "nb": {
+      "dateDisplay": "SEP 2025",
+      "typeLabel": "Debatt",
+      "title": "Når barn blir kriminelle på sosiale medier",
+      "summary": "Panelsamtale fra Arendalsuka 2025 om rekruttering via sosiale medier og behovet for varig forebygging.",
+      "cta": "Les"
+    },
+    "en": {
+      "dateDisplay": "SEP 2025",
+      "typeLabel": "Panel",
+      "title": "When Children Become Criminals on Social Media",
+      "summary": "Arendalsuka 2025 panel discussion on recruitment via social media and sustained prevention.",
       "cta": "Read"
     }
   },
