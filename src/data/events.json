@@ -44,6 +44,28 @@
     }
   },
   {
+    "id": "stavanger-for-alle-2027",
+    "status": "upcoming",
+    "isoDate": "2027-01-27",
+    "url": "https://foralle.no/vare-satsninger/",
+    "nb": {
+      "dayNum": "27",
+      "monthYear": "JAN 2027",
+      "city": "Stavanger",
+      "title": "Konferansen For Alle: Ungdomskriminalitet",
+      "venue": "Stavanger Konserthus · Zetlitz",
+      "cta": "Påmelding"
+    },
+    "en": {
+      "dayNum": "27",
+      "monthYear": "JAN 2027",
+      "city": "Stavanger",
+      "title": "For Alle Conference: Youth Crime",
+      "venue": "Stavanger Concert Hall · Zetlitz",
+      "cta": "Register"
+    }
+  },
+  {
     "id": "stavanger-bokbad-2026",
     "status": "upcoming",
     "isoDate": "2026-12-17",
@@ -63,6 +85,28 @@
       "title": "Author Talk: Youth Crime — Paths In and Paths Out",
       "venue": "University of Stavanger · With Henning Mohaupt",
       "cta": "Register"
+    }
+  },
+  {
+    "id": "oslo-irn-konferanse-2026",
+    "status": "past",
+    "isoDate": "2026-11-28",
+    "url": "https://irn.no/hvordan-forebygger-vi/",
+    "nb": {
+      "dayNum": "28",
+      "monthYear": "NOV 2026",
+      "city": "Oslo",
+      "title": "Nasjonal konferanse: Ungdom, utenforskap og forebygging",
+      "venue": "Anker Hotel · Islamsk Råd Norge",
+      "cta": "Les mer"
+    },
+    "en": {
+      "dayNum": "28",
+      "monthYear": "NOV 2026",
+      "city": "Oslo",
+      "title": "National Conference: Youth, Exclusion, and Prevention",
+      "venue": "Anker Hotel · Islamic Council Norway",
+      "cta": "Read"
     }
   },
   {
@@ -88,6 +132,28 @@
     }
   },
   {
+    "id": "halden-stopp-volden-2026",
+    "status": "past",
+    "isoDate": "2026-11-25",
+    "url": "https://www.halden.kommune.no/Kalender/CalendarEvent.aspx?Id=2122&MId1=7",
+    "nb": {
+      "dayNum": "25",
+      "monthYear": "NOV 2026",
+      "city": "Halden",
+      "title": "Stopp volden – start med ungdommen",
+      "venue": "Byparken Halden · Panelsamtale med Leo Ajkić",
+      "cta": "Program"
+    },
+    "en": {
+      "dayNum": "25",
+      "monthYear": "NOV 2026",
+      "city": "Halden",
+      "title": "Stop Violence — Start With Youth",
+      "venue": "Byparken Halden · Panel with Leo Ajkić",
+      "cta": "Details"
+    }
+  },
+  {
     "id": "oslo-litteraturhuset-2026",
     "status": "past",
     "isoDate": "2026-11-24",
@@ -106,6 +172,28 @@
       "city": "Oslo",
       "title": "Book Launch: Youth Crime",
       "venue": "Litteraturhuset Oslo · In conversation with Leo Ajkić",
+      "cta": "Details"
+    }
+  },
+  {
+    "id": "oslo-atv-nordisk-2026",
+    "status": "past",
+    "isoDate": "2026-11-10",
+    "url": "https://www.atv-nordisk.no/program",
+    "nb": {
+      "dayNum": "10",
+      "monthYear": "NOV 2026",
+      "city": "Oslo / Digitalt",
+      "title": "Nordisk konferanse: Traumer, tilknytning og ungdomsvold",
+      "venue": "Oslo Kongressenter · Alternativ til Vold",
+      "cta": "Program"
+    },
+    "en": {
+      "dayNum": "10",
+      "monthYear": "NOV 2026",
+      "city": "Oslo / Online",
+      "title": "Nordic Conference: Trauma, Attachment, and Youth Violence",
+      "venue": "Oslo Congress Center · Alternative to Violence",
       "cta": "Details"
     }
   },
@@ -216,6 +304,50 @@
       "city": "Oslo",
       "title": "Youth, Violence and Crime",
       "venue": "University of Oslo · Department of Psychology",
+      "cta": "Details"
+    }
+  },
+  {
+    "id": "oslo-fagskolen-frokostseminar-2026",
+    "status": "past",
+    "isoDate": "2026-03-26",
+    "url": "https://fagskolen-oslo.no/nyheter/gikk-du-glipp-av-frokostseminaret-om-barn-som-utover-vold-se-hele-seminaret-her",
+    "nb": {
+      "dayNum": "26",
+      "monthYear": "MAR 2026",
+      "city": "Oslo",
+      "title": "Frokostseminar: Barn som utøver vold",
+      "venue": "Fagskolen Oslo · Construction City",
+      "cta": "Se opptak"
+    },
+    "en": {
+      "dayNum": "26",
+      "monthYear": "MAR 2026",
+      "city": "Oslo",
+      "title": "Breakfast Seminar: Children Who Use Violence",
+      "venue": "Fagskolen Oslo · Construction City",
+      "cta": "Watch"
+    }
+  },
+  {
+    "id": "oslo-gyldendal-diagnose-fattig-2026",
+    "status": "past",
+    "isoDate": "2026-02-12",
+    "url": "https://www.gyldendal.no/arrangementer/diagnose-fattig",
+    "nb": {
+      "dayNum": "12",
+      "monthYear": "FEB 2026",
+      "city": "Oslo",
+      "title": "Boklansering og panelsamtale: Diagnose: fattig?",
+      "venue": "Gyldendalhuset",
+      "cta": "Program"
+    },
+    "en": {
+      "dayNum": "12",
+      "monthYear": "FEB 2026",
+      "city": "Oslo",
+      "title": "Book Launch & Panel: Diagnose: fattig?",
+      "venue": "Gyldendal House",
       "cta": "Details"
     }
   }

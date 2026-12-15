@@ -138,6 +138,29 @@
     }
   },
   {
+    "id": "leger-om-livet-relasjoner-2026",
+    "isoDate": "2026-08-11",
+    "year": 2026,
+    "category": "interview",
+    "featured": false,
+    "publication": "Leger om livet",
+    "url": "https://podcasts.apple.com/no/podcast/269-relasjoner-utviklingspsykologi-og-tilknytning-for/id1539212619?i=1000782093679",
+    "nb": {
+      "dateDisplay": "AUG 2026",
+      "typeLabel": "Podkast",
+      "title": "#269: Relasjoner, utviklingspsykologi og tilknytning",
+      "summary": "Podkastsamtale om hvordan relasjoner former selvfølelse og regulering, «kontrakt uten kontakt» og barn som utøver vold.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "AUG 2026",
+      "typeLabel": "Podcast",
+      "title": "#269: Relationships, Developmental Psychology, and Attachment",
+      "summary": "Podcast conversation on how relationships shape self-esteem and regulation, “contract without contact,” and children who use violence.",
+      "cta": "Listen"
+    }
+  },
+  {
     "id": "fodt-sann-eller-blitt-sann",
     "isoDate": "2026-02-01",
     "year": 2026,
