@@ -276,6 +276,98 @@
     }
   },
   {
+    "id": "pia-og-psyken-barn-som-utover-vold-2025",
+    "isoDate": "2025-07-03",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "Pia og psyken",
+    "url": "https://podcasts.apple.com/no/podcast/om-barn-som-ut%C3%B8ver-vold-med-zemir-popovac/id1103952054?i=1000716169007",
+    "nb": {
+      "dateDisplay": "JUL 2025",
+      "typeLabel": "Podkast",
+      "title": "Om barn som utøver vold",
+      "summary": "Podkastsamtale om følelsene bak vold hos barn – avmakt og utenforskap – og hvordan voksne kan hjelpe.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "JUL 2025",
+      "typeLabel": "Podcast",
+      "title": "On Children Who Use Violence",
+      "summary": "Podcast conversation on the emotions beneath child violence — powerlessness and exclusion — and how adults can help.",
+      "cta": "Listen"
+    }
+  },
+  {
+    "id": "tango-med-tenaringer-selvivaretakelse-2025",
+    "isoDate": "2025-06-20",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "Tango med tenåringer",
+    "url": "https://podcasts.apple.com/no/podcast/12-barn-som-ut%C3%B8ver-vold-med-zemir-popovac-selvivaretakelse/id1623369426?i=1000713829143",
+    "nb": {
+      "dateDisplay": "JUN 2025",
+      "typeLabel": "Podkast",
+      "title": "#12: Barn som utøver vold – selvivaretakelse",
+      "summary": "Samtale om hvordan belastning blir til lidelse når hjelpere står alene, og hvordan man holder ut i krevende arbeid.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "JUN 2025",
+      "typeLabel": "Podcast",
+      "title": "#12: Children Who Use Violence — Self-Care",
+      "summary": "Conversation on how strain turns into suffering when helpers stand alone, and how to sustain demanding work.",
+      "cta": "Listen"
+    }
+  },
+  {
+    "id": "menneskemotepodden-barn-som-utover-vold-2025",
+    "isoDate": "2025-06-03",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "Menneskemøtepodden · RVTS Sør",
+    "url": "https://rvtssor.no/aktuelt/518/barn-som-utover-vold-ny-podkastepisode/",
+    "nb": {
+      "dateDisplay": "JUN 2025",
+      "typeLabel": "Podkast",
+      "title": "Barn som utøver vold: Å transformere smerte",
+      "summary": "Samtale med Heine Steinkopf om bakenforliggende årsaker til vold, grensesetting og å «transformere» smerte.",
+      "cta": "Les"
+    },
+    "en": {
+      "dateDisplay": "JUN 2025",
+      "typeLabel": "Podcast",
+      "title": "Children Who Use Violence: Transforming Pain",
+      "summary": "Conversation with Heine Steinkopf on drivers of violence, boundaries, and transforming rather than transporting pain.",
+      "cta": "Read"
+    }
+  },
+  {
+    "id": "psykt-interessant-barn-som-utover-vold-2025",
+    "isoDate": "2025-03-10",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "Psykt Interessant",
+    "url": "https://podcasts.apple.com/no/podcast/barn-som-ut%C3%B8ver-vold-med-zemir-popovac/id1517350281?i=1000698538721&l=nb",
+    "nb": {
+      "dateDisplay": "MAR 2025",
+      "typeLabel": "Podkast",
+      "title": "Barn som utøver vold",
+      "summary": "Podkastepisode om hvorfor noen barn tyr til vold og hvilken rolle foreldre og nære omsorgspersoner spiller.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "MAR 2025",
+      "typeLabel": "Podcast",
+      "title": "Children Who Use Violence",
+      "summary": "Podcast episode on why some children resort to violence and the role of parents and close caregivers.",
+      "cta": "Listen"
+    }
+  },
+  {
     "id": "barnehage-barn-som-utover-vold",
     "isoDate": "2025-01-27",
     "year": 2025,
@@ -410,6 +502,29 @@
       "typeLabel": "Article",
       "title": "Clinical Quality in Milieu Therapy Must Be Safeguarded",
       "summary": "How structured supervision sustains milieu therapists and strengthens care for vulnerable youth.",
+      "cta": "Read"
+    }
+  },
+  {
+    "id": "dagens-perspektiv-ondskap-barn-2021",
+    "isoDate": "2021-11-27",
+    "year": 2021,
+    "category": "interview",
+    "featured": false,
+    "publication": "Dagens Perspektiv",
+    "url": "https://www.dagensperspektiv.no/nyheter/ondskap-er-ikke-en-iboende-egenskap-hos-barn/378829",
+    "nb": {
+      "dateDisplay": "NOV 2021",
+      "typeLabel": "Intervju",
+      "title": "– Ondskap er ikke en iboende egenskap hos barn",
+      "summary": "Intervju om utviklingspsykologi, alvorlige atferdsvansker og skillet mellom tilsiktede handlinger og barns sårbarhet.",
+      "cta": "Les"
+    },
+    "en": {
+      "dateDisplay": "NOV 2021",
+      "typeLabel": "Interview",
+      "title": "“Evil Is Not an Inherent Trait in Children”",
+      "summary": "Interview on developmental psychology, severe behavioral difficulties, and separating harmful acts from a child’s nature.",
       "cta": "Read"
     }
   },
