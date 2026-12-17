@@ -176,6 +176,28 @@
     }
   },
   {
+    "id": "stavanger-skolemotet-2026",
+    "status": "past",
+    "isoDate": "2026-11-13",
+    "url": "https://www.skolemotet.no/kurs-2026/ettermiddag/zemir-popovac",
+    "nb": {
+      "dayNum": "13",
+      "monthYear": "NOV 2026",
+      "city": "Stavanger",
+      "title": "Barn som utøver vold – kursforedrag",
+      "venue": "Stavanger Forum · Skolemøtet for Rogaland",
+      "cta": "Program"
+    },
+    "en": {
+      "dayNum": "13",
+      "monthYear": "NOV 2026",
+      "city": "Stavanger",
+      "title": "Children Who Use Violence — Course Lecture",
+      "venue": "Stavanger Forum · Skolemøtet for Rogaland",
+      "cta": "Details"
+    }
+  },
+  {
     "id": "oslo-atv-nordisk-2026",
     "status": "past",
     "isoDate": "2026-11-10",
@@ -198,6 +220,28 @@
     }
   },
   {
+    "id": "baerum-ntg-i-care-2026",
+    "status": "past",
+    "isoDate": "2026-11-09",
+    "url": "https://ntg.no/seminar-9-november/",
+    "nb": {
+      "dayNum": "09",
+      "monthYear": "NOV 2026",
+      "city": "Bærum",
+      "title": "NTG I Care: Fellesskapets kraft i et samfunnsperspektiv",
+      "venue": "NTG Bærum · Med Deeyah Khan",
+      "cta": "Program"
+    },
+    "en": {
+      "dayNum": "09",
+      "monthYear": "NOV 2026",
+      "city": "Bærum",
+      "title": "NTG I Care: The Power of Community in Society",
+      "venue": "NTG Bærum · With Deeyah Khan",
+      "cta": "Details"
+    }
+  },
+  {
     "id": "bergen-barnevernskonferansen-2026",
     "status": "past",
     "isoDate": "2026-11-04",
@@ -216,6 +260,28 @@
       "city": "Bergen",
       "title": "Bergen Child Welfare Conference: Children Who Use Violence",
       "venue": "Child Welfare Tribunal",
+      "cta": "Details"
+    }
+  },
+  {
+    "id": "kristiansand-migrasjon-psykisk-helse-2026",
+    "status": "past",
+    "isoDate": "2026-10-08",
+    "url": "https://www.nsf.no/sites/default/files/2026-08/vi-inviterer-til-fagdag-migrasjon-og-psykisk-helse-siste-1.pdf",
+    "nb": {
+      "dayNum": "08–09",
+      "monthYear": "OKT 2026",
+      "city": "Kristiansand",
+      "title": "Fagdag: Migrasjon, vold og psykisk helse",
+      "venue": "Sørlandet sykehus HF · RVTS Sør, UiA, FIDA og NSF",
+      "cta": "Program"
+    },
+    "en": {
+      "dayNum": "08–09",
+      "monthYear": "OCT 2026",
+      "city": "Kristiansand",
+      "title": "Symposium: Migration, Violence, and Mental Health",
+      "venue": "Sørlandet Hospital · RVTS South, UiA, FIDA & NSF",
       "cta": "Details"
     }
   },
@@ -308,6 +374,28 @@
     }
   },
   {
+    "id": "bergen-bkl-konferansen-2026",
+    "status": "past",
+    "isoDate": "2026-04-10",
+    "url": "https://www.kslaring.no/course/view.php?id=49236",
+    "nb": {
+      "dayNum": "10",
+      "monthYear": "APR 2026",
+      "city": "Bergen",
+      "title": "Fagdag: Årsaksmekanismer bak vold og trygt læringsmiljø",
+      "venue": "Scandic Hotel Bergen City · Bergen kommune (BKL)",
+      "cta": "Program"
+    },
+    "en": {
+      "dayNum": "10",
+      "monthYear": "APR 2026",
+      "city": "Bergen",
+      "title": "Symposium: Drivers of Violence and Safe Learning Environments",
+      "venue": "Scandic Hotel Bergen City · City of Bergen (BKL)",
+      "cta": "Details"
+    }
+  },
+  {
     "id": "oslo-fagskolen-frokostseminar-2026",
     "status": "past",
     "isoDate": "2026-03-26",
@@ -327,6 +415,28 @@
       "title": "Breakfast Seminar: Children Who Use Violence",
       "venue": "Fagskolen Oslo · Construction City",
       "cta": "Watch"
+    }
+  },
+  {
+    "id": "bergen-forensic-conference-2026",
+    "status": "past",
+    "isoDate": "2026-03-25",
+    "url": "https://bergenconference.no/archive-2026-on-youth-and-emerging-adults/",
+    "nb": {
+      "dayNum": "25",
+      "monthYear": "MAR 2026",
+      "city": "Bergen",
+      "title": "Bergen International Conference on Forensic Mental Health",
+      "venue": "Plenumsforedrag · Forebygging av alvorlig ungdomsvold",
+      "cta": "Arkiv"
+    },
+    "en": {
+      "dayNum": "25",
+      "monthYear": "MAR 2026",
+      "city": "Bergen",
+      "title": "Bergen International Conference on Forensic Mental Health",
+      "venue": "Plenary Keynote · Preventing Serious Violence in Young People",
+      "cta": "Archive"
     }
   },
   {
