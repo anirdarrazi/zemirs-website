@@ -99,10 +99,6 @@ function renderHeader(lang, { nbPath, enPath, activeNav }) {
   return `
   <header class="site-header">
     <div class="container site-header__inner">
-      <a class="brand-mark" href="${homeHref}" id="brand-home-link" aria-label="ZP — Zemir Popovac">
-        <span aria-hidden="true">ZP</span>
-      </a>
-
       <button
         type="button"
         class="nav-toggle"

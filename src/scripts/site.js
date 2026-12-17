@@ -13,7 +13,8 @@
       event.preventDefault();
       const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' });
-      document.getElementById('brand-home-link')?.focus({ preventScroll: true });
+      const firstControl = navToggle?.offsetWidth ? navToggle : siteHeader?.querySelector('.site-nav__link');
+      firstControl?.focus({ preventScroll: true });
       if (window.location.hash) {
         history.replaceState(null, '', window.location.pathname + window.location.search);
       }
