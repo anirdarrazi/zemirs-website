@@ -1,3 +1,37 @@
+@font-face {
+  font-family: 'Newsreader';
+  src: url('/fonts/newsreader-latin-standard-normal.woff2') format('woff2');
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Newsreader';
+  src: url('/fonts/newsreader-latin-standard-italic.woff2') format('woff2');
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  src: url('/fonts/plus-jakarta-sans-latin-wght-normal.woff2') format('woff2');
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+[hidden], html:not(.js-ready) :is(.filter-tabs, .archive-toolbar, .archive-count-line) {
+  display: none !important;
+}
+
+ul, figure, blockquote {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+svg { flex-shrink: 0; }
+
 /* ==========================================================================
    Base Reset, Editorial Typography & Accessibility
    ========================================================================== */
@@ -10,7 +44,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: calc(var(--header-height) + 1.5rem);
+  scroll-padding-top: var(--header-height);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
@@ -22,11 +56,11 @@ body {
   color: var(--color-ink);
   font-family: var(--font-sans);
   font-size: var(--text-body);
-  line-height: 1.72;
+  line-height: 1.68;
 }
 
 ::selection {
-  background-color: rgba(31, 68, 60, 0.15);
+  background-color: #afcfe5;
   color: var(--color-ink);
 }
 
@@ -45,17 +79,21 @@ a {
 }
 
 a:hover {
-  color: var(--color-terracotta);
-  text-decoration-color: var(--color-terracotta);
+  color: var(--color-copper);
+  text-decoration-color: var(--color-copper);
+}
+
+button, input {
+  font: inherit;
 }
 
 button {
-  font-family: inherit;
+  color: inherit;
   cursor: pointer;
 }
 
 :focus-visible {
-  outline: 2px solid var(--color-terracotta);
+  outline: 2px solid var(--color-copper);
   outline-offset: 3px;
   border-radius: 2px;
 }
@@ -66,7 +104,7 @@ button {
   top: var(--space-3);
   z-index: 1000;
   padding: var(--space-3) var(--space-5);
-  background: var(--color-pine);
+  background: var(--color-ink);
   color: var(--color-paper);
   font-weight: 600;
   text-decoration: none;
@@ -94,6 +132,7 @@ h1, h2, h3, h4 {
   font-family: var(--font-serif);
   font-weight: 400;
   font-optical-sizing: auto;
+  overflow-wrap: anywhere;
   color: var(--color-ink);
 }
 
@@ -111,7 +150,7 @@ h2 {
 
 h3 {
   font-size: var(--text-h3);
-  line-height: 1.28;
+  line-height: 1.2;
   letter-spacing: -0.015em;
 }
 
@@ -133,38 +172,12 @@ p:last-child {
 
 .eyebrow {
   display: inline-block;
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: var(--text-micro);
-  font-weight: 500;
+  font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.14em;
-  color: var(--color-pine);
-}
-
-.mono {
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
-  letter-spacing: 0.02em;
-}
-
-/* Editorial lead voice for opening biography paragraph */
-.about-prose p:first-of-type {
-  font-family: var(--font-serif);
-  font-size: clamp(1.12rem, 1.45vw, 1.26rem);
-  line-height: 1.6;
-  color: var(--color-ink);
-}
-
-/* Reveal animation (progressive enhancement) */
-[data-reveal] {
-  opacity: 1;
-  transform: none;
-  transition: opacity var(--ease-base), transform var(--ease-base);
-}
-
-.js-ready [data-reveal]:not(.is-visible) {
-  opacity: 0;
-  transform: translateY(10px);
+  letter-spacing: 0.12em;
+  color: var(--color-copper);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -176,9 +189,5 @@ p:last-child {
   *::after {
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
-  }
-  .js-ready [data-reveal]:not(.is-visible) {
-    opacity: 1;
-    transform: none;
   }
 }

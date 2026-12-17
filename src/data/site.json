@@ -18,7 +18,7 @@
       "events": "Arrangementer",
       "about": "Om",
       "speaking": "Foredrag",
-      "menuLabel": "Åpne navigasjonsmeny"
+      "menuLabel": "Vis eller skjul navigasjonsmenyen"
     },
     "hero": {
       "award": "Åse Gruda Skard-prisen 2026",
@@ -33,9 +33,9 @@
     "booksSection": {
       "eyebrow": "Utgivelser",
       "title": "Bøker",
-      "buyLabel": "Kjøp hos",
+      "buyLabel": "Kjøp boken",
       "pagesSuffix": "s.",
-      "allAuthorBooksLabel": "Fagbokforlaget"
+      "allAuthorBooksLabel": "Alle bøker hos Fagbokforlaget"
     },
     "articlesSection": {
       "eyebrow": "Artikkelarkiv",
@@ -92,7 +92,7 @@
     },
     "speakingSection": {
       "eyebrow": "Foredrag",
-      "title": "Temaer og henvendelser",
+      "title": "Foredrag og henvendelser",
       "topics": [
         {
           "num": "01",
@@ -156,9 +156,9 @@
     "booksSection": {
       "eyebrow": "Publications",
       "title": "Books",
-      "buyLabel": "Buy at",
+      "buyLabel": "Buy book",
       "pagesSuffix": "pp.",
-      "allAuthorBooksLabel": "Fagbokforlaget"
+      "allAuthorBooksLabel": "All books at Fagbokforlaget"
     },
     "articlesSection": {
       "eyebrow": "Article Archive",
@@ -215,7 +215,7 @@
     },
     "speakingSection": {
       "eyebrow": "Speaking",
-      "title": "Topics & Inquiries",
+      "title": "Speaking & Inquiries",
       "topics": [
         {
           "num": "01",

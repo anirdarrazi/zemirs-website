@@ -5,15 +5,7 @@
 (function () {
   document.documentElement.classList.add('js-ready');
 
-  // Scroll-aware header elevation
   const siteHeader = document.querySelector('.site-header');
-  if (siteHeader) {
-    const syncHeader = () => {
-      siteHeader.classList.toggle('is-scrolled', window.scrollY > 12);
-    };
-    syncHeader();
-    window.addEventListener('scroll', syncHeader, { passive: true });
-  }
 
   // Back-to-top links scroll all the way to y = 0 (even when #top is already active)
   document.querySelectorAll('a[href="#top"]').forEach((link) => {
@@ -21,6 +13,7 @@
       event.preventDefault();
       const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' });
+      document.getElementById('brand-home-link')?.focus({ preventScroll: true });
       if (window.location.hash) {
         history.replaceState(null, '', window.location.pathname + window.location.search);
       }
@@ -55,6 +48,11 @@
       navBackdrop.addEventListener('click', closeNav);
     }
 
+    window.matchMedia('(max-width: 760px)').addEventListener('change', closeNav);
+    document.addEventListener('focusin', (event) => {
+      if (!siteNav.contains(event.target) && event.target !== navToggle) closeNav();
+    });
+
     siteNav.querySelectorAll('a').forEach((link) => {
       link.addEventListener('click', closeNav);
     });
@@ -79,6 +77,8 @@
       .filter(Boolean);
 
     if (sections.length > 0) {
+      const languageLinks = document.querySelectorAll('.lang-toggle a');
+      let previousActive;
       let ticking = false;
       const syncActiveNav = () => {
         ticking = false;
@@ -99,8 +99,16 @@
           }
         }
 
+        if (previousActive === activeLink) return;
+        previousActive = activeLink;
+        // The translated homepage uses different fragment IDs.
+        languageLinks.forEach((link) => {
+          link.hash = activeLink?.dataset[link.hreflang] || '';
+        });
         navLinks.forEach((link) => {
           link.classList.toggle('is-active', link === activeLink);
+          if (link === activeLink) link.setAttribute('aria-current', 'location');
+          else link.removeAttribute('aria-current');
         });
       };
 
@@ -123,30 +131,30 @@
   const emptyState = document.getElementById('events-empty-state');
 
   if (filterButtons.length > 0 && eventRows.length > 0) {
-    filterButtons.forEach((button) => {
-      button.addEventListener('click', () => {
-        const filter = button.getAttribute('data-event-filter');
+    const selectEvents = (button) => {
+      const filter = button.getAttribute('data-event-filter');
 
-        filterButtons.forEach((btn) => {
-          btn.setAttribute('aria-pressed', String(btn === button));
-        });
-
-        let visibleCount = 0;
-        eventRows.forEach((row) => {
-          const status = row.getAttribute('data-event-status');
-          const matches = filter === 'all' || status === filter;
-          row.hidden = !matches;
-          if (matches) {
-            row.classList.add('is-visible');
-            visibleCount += 1;
-          }
-        });
-
-        if (emptyState) {
-          emptyState.hidden = visibleCount > 0;
-        }
+      filterButtons.forEach((btn) => {
+        btn.setAttribute('aria-pressed', String(btn === button));
       });
+
+      let visibleCount = 0;
+      eventRows.forEach((row) => {
+        const status = row.getAttribute('data-event-status');
+        const matches = filter === 'all' || status === filter;
+        row.hidden = !matches;
+        if (matches) visibleCount += 1;
+      });
+
+      if (emptyState) {
+        emptyState.hidden = visibleCount > 0;
+      }
+    };
+
+    filterButtons.forEach((button) => {
+      button.addEventListener('click', () => selectEvents(button));
     });
+    selectEvents(document.querySelector('[data-event-filter][aria-pressed="true"]'));
   }
 
   // Article archive filtering (category tabs + keyword search + year group visibility)
@@ -173,10 +181,7 @@
         const matches = matchesCategory && matchesQuery;
 
         row.hidden = !matches;
-        if (matches) {
-          row.classList.add('is-visible');
-          visibleCount += 1;
-        }
+        if (matches) visibleCount += 1;
       });
 
       yearGroups.forEach((group) => {
@@ -201,6 +206,7 @@
       }
     };
 
+    syncArticles();
     articleFilterButtons.forEach((button) => {
       button.addEventListener('click', () => {
         activeCategory = button.getAttribute('data-article-filter') || 'all';
@@ -226,68 +232,5 @@
         articleSearchInput?.focus();
       });
     }
-  }
-
-  // Gentle scroll reveal for editorial sections (never hides anchor jump targets)
-  const revealNodes = Array.from(document.querySelectorAll('[data-reveal]'));
-  const revealInViewport = () => {
-    const thresholdY = window.innerHeight + 280;
-    revealNodes.forEach((node) => {
-      if (!node.classList.contains('is-visible')) {
-        const rect = node.getBoundingClientRect();
-        if (rect.top <= thresholdY) {
-          node.classList.add('is-visible');
-        }
-      }
-    });
-  };
-
-  const revealTargetSection = (hash) => {
-    if (!hash || hash === '#top') return;
-    const target = document.getElementById(hash.replace(/^#/, ''));
-    if (!target) return;
-    target.querySelectorAll('[data-reveal]').forEach((n) => n.classList.add('is-visible'));
-    if (target.hasAttribute('data-reveal')) target.classList.add('is-visible');
-  };
-
-  if (revealNodes.length > 0 && 'IntersectionObserver' in window) {
-    revealInViewport();
-    if (window.location.hash) revealTargetSection(window.location.hash);
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-visible');
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      { rootMargin: '280px 0px 280px 0px', threshold: 0.01 }
-    );
-
-    revealNodes.forEach((node) => {
-      if (!node.classList.contains('is-visible')) observer.observe(node);
-    });
-
-    window.addEventListener('hashchange', () => {
-      revealTargetSection(window.location.hash);
-      requestAnimationFrame(revealInViewport);
-    });
-
-    document.querySelectorAll('a[href*="#"]').forEach((link) => {
-      link.addEventListener('click', () => {
-        const href = link.getAttribute('href') || '';
-        const hashIdx = href.indexOf('#');
-        if (hashIdx >= 0) {
-          revealTargetSection(href.slice(hashIdx));
-          setTimeout(revealInViewport, 80);
-        }
-      });
-    });
-
-    window.addEventListener('scroll', revealInViewport, { passive: true });
-  } else {
-    revealNodes.forEach((node) => node.classList.add('is-visible'));
   }
 })();

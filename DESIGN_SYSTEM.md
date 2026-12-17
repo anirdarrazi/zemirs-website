@@ -1,59 +1,34 @@
-# Nordlys & Papir — Design System
+# Nordlys & Papir
 
-The internal visual and component design system for **Zemir Popovac** (`zemirs-website`).
+The website pairs Zemir Popovac’s existing portrait and book covers with an original AI-generated watercolor fjord landscape. The landscape is decorative. Keep the text, portrait and landscape separate so each can adapt to narrow screens and assistive technology.
 
-Machine-readable tokens live in [`design-system/tokens.json`](./design-system/tokens.json) and CSS custom properties in [`src/styles/tokens.css`](./src/styles/tokens.css). The design system is maintained in the repository for design/development consistency and is not exposed publicly on the website.
+## Foundations
 
-## 1. Brand & Editorial Direction
+The values in [tokens.json](design-system/tokens.json) correspond to the [CSS custom properties](src/styles/tokens.css). Update both when changing a shared value.
 
-Zemir Popovac is a Norwegian specialist clinical psychologist, author, and lecturer recognized with the 2026 Åse Gruda Skard Prize for public communication of psychological knowledge. The design system balances two qualities:
+| Role | CSS token | Use |
+| --- | --- | --- |
+| Paper | `--color-paper` | Masthead, opening spread, alternating sections |
+| White | `--color-surface` | Books, calendar, speaking and archive |
+| Mist and sand | `--color-mist`, `--color-sand` | Alternating book backgrounds |
+| Ink | `--color-ink` | Headings, primary controls, quote and inquiry backgrounds |
+| Secondary and muted ink | `--color-ink-secondary`, `--color-ink-muted` | Body text and metadata |
+| Blue | `--color-blue` | Subtitles, links and button hover |
+| Copper | `--color-copper` | Award, section indicators, event status and keyboard focus on light backgrounds |
 
-- **Nordic literary warmth** — inspired by Norwegian literary houses (*Litteraturhuset*) and academic/editorial publishing (*Fagbokforlaget*).
-- **Clinical clarity & restraint** — calm visual hierarchy, WCAG AAA text contrast, generous whitespace, and zero visual gimmicks.
+[Local fonts](public/fonts) include Latin characters for both Norwegian Bokmål and English. Newsreader provides display and italic faces. Plus Jakarta Sans handles prose, navigation and controls. The WOFF2 files come from Fontsource variable packages version 5.3.1 and include both SIL Open Font Licenses.
 
-## 2. Color Tokens
+## Layout
 
-Defined in [`design-system/tokens.json`](./design-system/tokens.json) and exposed via CSS custom properties in [`src/styles/tokens.css`](./src/styles/tokens.css).
+- The main container is at most 76rem wide. The spacing scale uses 4px increments at the default font size.
+- Above 1100px, books sit side by side. Each uses a native disclosure for all retailers, page count and ISBN. Below 601px, the cover moves above the description.
+- At 760px and below, the portrait sits below the introduction, navigation collapses and article and event metadata move above the title. Keep language controls visible.
+- Article titles are the single link for their entire row. Keep interactive elements outside that link’s expanded hit area.
+- On the homepage, language links follow the active section. Archive links switch between the two archives.
 
-| Role | CSS Variable | Hex | Usage |
-| --- | --- | --- | --- |
-| Paper Canvas | `--color-paper` | `#F8F6F1` | Primary page canvas (warm unbleached Nordic rag paper) |
-| Surface Elevated | `--color-surface` | `#FFFFFF` | Cards, sticky navigation bar, interactive controls |
-| Surface Warm | `--color-surface-warm` | `#EFECE4` | Alternating editorial section bands |
-| Fjord Deep | `--color-fjord-deep` | `#13232A` | Pull quotes, contact panel, footer |
-| Ink Primary | `--color-ink` | `#182024` | Headings and primary copy (15.3:1 on Paper) |
-| Ink Secondary | `--color-ink-secondary` | `#434E54` | Body prose and leads (7.9:1 on Paper) |
-| Ink Muted | `--color-ink-muted` | `#636E74` | ISBNs, dates, metadata (4.8:1 on Paper) |
-| Brand Fjord | `--color-fjord` | `#1F4351` | Primary CTAs, links, authoritative anchors |
-| Accent Terracotta | `--color-terracotta` | `#A64A2B` | Award notes, eyebrows, featured badges, focus rings |
-| Semantic Sage | `--color-sage` | `#3F5E52` | Upcoming event status indicators |
+## Interaction and accessibility
 
-## 3. Typography
-
-All font families include full Norwegian glyph coverage (`Æ`, `Ø`, `Å`, `æ`, `ø`, `å`):
-
-- **Editorial Serif (`--font-serif`)**: `Newsreader` — Display, H1–H3, pull quotes, and tactile book jackets.
-- **UI & Prose Sans (`--font-sans`)**: `Plus Jakarta Sans` — Body copy (`1rem`, `1.68` line-height), navigation, controls, and retailer links.
-- **Catalog Monospace (`--font-mono`)**: `IBM Plex Mono` — ISBNs, publication metadata, and token labels.
-
-## 4. Spatial Rhythm & Radii
-
-- **Spacing scale**: 4px base grid (`--space-1` = `0.25rem` up to `--space-24` = `6rem`).
-- **Containers**: `--container-max: 74rem` (editorial grid) and `--container-narrow: 52rem` (focused reading).
-- **Radii**: `--radius-sm: 4px`, `--radius-md: 8px`, `--radius-lg: 14px`, `--radius-pill: 999px`.
-
-## 5. Core Components
-
-All component primitives live in [`src/styles/components.css`](./src/styles/components.css):
-
-- **Header & Bilingual Switcher (`.site-header`, `.lang-switch`)**: Sticky translucent paper bar with `NO` / `EN` route switcher preserving context across home and design system pages.
-- **Tactile Book Jacket & Book Card (`.book-jacket`, `.book-card`)**: Physical book presentation with subtle spine crease, fine-art plate, ISBN metadata bar, theme chips, verified bookstore action buttons (`.retailer-link`), and accessible `<details>` disclosure.
-- **Event Row & Filter Bar (`.event-row`, `.filter-bar`)**: Scannable chronology with `All` / `Upcoming` / `Past` filtering, sage accent indicator for upcoming appearances, and external registration links.
-- **Editorial Pull Quote (`.quote-card`)**: Deep fjord slate block with Newsreader italic typography and source attribution.
-- **Credentials Index (`.credentials-card`)**: Clean horizontal hairline rows for clinical, academic, and advisory roles.
-
-## 6. Accessibility & Motion
-
-- Skip link (`.skip-link`) and semantic HTML5 landmarks (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<aside>`, `<footer>`).
-- High-visibility `:focus-visible` outlines using `--color-terracotta`.
-- Full `@media (prefers-reduced-motion: reduce)` support disabling animations and transitions.
+- Preserve the skip link, focus indicators, semantic headings, visible labels and reduced-motion behavior.
+- When upcoming events exist, the enhanced calendar lists the next event first. Older appearances remain in the past and all views. Keep the source JSON newest first.
+- Archive search combines with category selection. Reset restores all years and returns focus to search.
+- Without JavaScript, the links, navigation and book disclosures still work. Show all articles and events and hide filtering controls.

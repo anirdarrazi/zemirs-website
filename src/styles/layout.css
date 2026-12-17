@@ -1,260 +1,121 @@
-/* ==========================================================================
-   Architectural Grids & Section Rhythm (Cardless Monograph Layout)
-   ========================================================================== */
-
 .container {
-  width: min(100% - 3rem, var(--container-max));
+  width: min(88%, var(--container-max));
   margin-inline: auto;
 }
 
 .container--narrow {
-  width: min(100% - 3rem, var(--container-narrow));
-  margin-inline: auto;
+  max-width: var(--container-narrow);
 }
 
 .section {
-  padding-block: clamp(3.25rem, 7vw, 6.75rem);
-  border-top: 1px solid var(--color-rule);
+  padding-block: clamp(3rem, 4vw, 4rem);
+  background: var(--color-surface);
 }
 
 .section--tint {
-  background-color: var(--color-sage-band);
+  background: var(--color-paper);
 }
 
 .section-header {
-  display: grid;
-  gap: var(--space-2);
-  margin-bottom: clamp(2rem, 4.5vw, 3.75rem);
+  margin-bottom: clamp(1.5rem, 1.8vw, 1.875rem);
 }
 
 .section-header--split {
-  grid-template-columns: minmax(0, 1fr) auto;
-  align-items: end;
-  gap: var(--space-4) var(--space-6);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3) var(--space-6);
 }
 
-/* Monograph Editorial Hero */
-.hero {
-  padding-top: clamp(2rem, 4vw, 3.5rem);
-  padding-bottom: 0;
+.hero, .archive-hero, .not-found {
+  background: var(--color-paper);
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+}
+
+.hero::before, .archive-hero::before, .not-found::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url('/images/fjord.webp') right 57% / 80% auto no-repeat;
+  mask-image: linear-gradient(90deg, transparent 20%, #0001 32%, #000 68%);
 }
 
 .hero__grid {
   display: grid;
-  grid-template-columns: minmax(0, 0.98fr) minmax(0, 1.02fr);
-  gap: clamp(2rem, 4.5vw, 4rem);
-  align-items: end;
+  grid-template-columns: 53% 47%;
+  align-items: center;
 }
 
 .hero__copy {
-  display: grid;
-  gap: var(--space-5);
-  padding-bottom: clamp(2.5rem, 5vw, 4rem);
+  padding-block: clamp(3.75rem, 5.4vw, 5.375rem) clamp(4rem, 6vw, 6rem);
+  position: relative;
+  z-index: 1;
 }
 
-.hero__award {
-  font-family: var(--font-mono);
-  font-size: var(--text-micro);
-  font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.14em;
-  color: var(--color-terracotta);
+.hero__portrait {
+  align-self: end;
+  position: relative;
+  width: 124%;
+  margin-left: -13%;
+  pointer-events: none;
 }
 
-.hero__subtitle {
-  font-family: var(--font-serif);
-  font-size: clamp(1.3rem, 2.1vw, 1.72rem);
-  font-style: italic;
-  font-weight: 400;
-  color: var(--color-pine);
-  line-height: 1.3;
-  margin: 0;
-}
-
-.hero__lead {
-  max-width: 40ch;
-  margin: 0;
+.hero__portrait img {
+  width: 100%;
 }
 
 .hero__actions {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: var(--space-4) var(--space-6);
-  padding-top: var(--space-2);
+  gap: var(--space-4);
 }
 
-/* Frameless portrait resting flush on the hero's full-width bottom rule */
-.hero__portrait {
-  margin: 0;
-  display: flex;
-  align-items: flex-end;
-  justify-content: flex-end;
-  position: relative;
-}
-
-.hero__portrait img {
-  display: block;
-  width: min(100%, 40rem);
-  height: auto;
-}
-
-/* Warm Sunlit Clay Pull-Quote Band */
-.quote-band {
-  background-color: var(--color-clay-band);
-  border-top: 1px solid var(--color-rule);
-  padding-block: clamp(2.75rem, 5.5vw, 4.5rem);
-}
-
-.quote-band__inner {
-  max-width: 56rem;
-  display: grid;
-  gap: var(--space-3);
-  border-left: 2px solid var(--color-terracotta);
-  padding-left: clamp(1.25rem, 2.5vw, 2rem);
-}
-
-.quote-band__text {
-  margin: 0;
-  font-family: var(--font-serif);
-  font-size: var(--text-quote);
-  font-style: italic;
-  font-weight: 400;
-  line-height: 1.36;
-  letter-spacing: -0.015em;
-  color: var(--color-ink);
-}
-
-.quote-band__source {
-  font-family: var(--font-mono);
-  font-size: var(--text-micro);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--color-ink-secondary);
-}
-
-.quote-band__source a {
-  display: inline-flex;
-  align-items: center;
-  padding-block: 0.35rem;
-  color: var(--color-pine);
-  text-decoration: underline;
-  text-decoration-color: rgba(31, 68, 60, 0.38);
-}
-
-.quote-band__source a:hover {
-  color: var(--color-terracotta);
-  text-decoration-color: var(--color-terracotta);
-}
-
-/* Side-by-Side Unboxed 2-Column Book Gallery */
-.books-gallery {
+.books-gallery, .about-grid, .speaking-grid, .topics-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: clamp(3rem, 6vw, 5.5rem);
-  align-items: stretch;
+  gap: clamp(1.25rem, 2vw, 2rem);
 }
 
-/* About Asymmetric Monograph Spread */
-.about-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
-  gap: clamp(2.5rem, 6vw, 5.5rem);
-  align-items: start;
+.about-grid, .speaking-grid {
+  gap: clamp(2.75rem, 6vw, 6rem);
 }
 
-.about-aside {
-  display: grid;
-  gap: var(--space-5);
-}
-
-.about-prose {
-  display: grid;
-  gap: var(--space-5);
-  max-width: 56ch;
-  font-size: 1rem;
-  line-height: 1.76;
-}
-
-/* Speaking Asymmetric Split */
 .speaking-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
-  gap: clamp(2.5rem, 6vw, 5.5rem);
-  align-items: start;
+  grid-template-columns: minmax(0, 1.5fr) minmax(20rem, 1fr);
 }
 
-.topics-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--space-8);
+@media (max-width: 1100px) {
+  .books-gallery { grid-template-columns: 1fr; }
+  .hero__portrait { width: 134%; margin-left: -17%; }
+  .hero::before { background-size: cover; }
 }
 
 @media (max-width: 960px) {
-  .hero {
-    padding-top: clamp(2rem, 5vw, 3rem);
-  }
-
-  .hero__grid {
-    grid-template-columns: 1fr;
-    gap: var(--space-6);
-    align-items: start;
-  }
-
-  .books-gallery,
-  .about-grid,
-  .speaking-grid,
-  .section-header--split {
-    grid-template-columns: 1fr;
-    align-items: start;
-  }
-
-  .about-grid > aside {
-    padding-top: 0;
-  }
-
-  .hero__copy {
-    padding-bottom: 0;
-    gap: var(--space-4);
-  }
-
-  .hero__portrait {
-    justify-content: center;
-    margin-inline: auto;
-    width: 100%;
-    max-width: 24rem;
-  }
+  .container { width: 91%; }
+  .about-grid, .speaking-grid { grid-template-columns: 1fr; }
+  .hero__portrait { width: 147%; margin-left: -23%; }
 }
 
-@media (max-width: 680px) {
-  .container,
-  .container--narrow {
-    width: min(100% - 2.25rem, var(--container-max));
+@media (max-width: 760px) {
+  .container { width: calc(100% - 2.5rem); }
+  .hero__grid { grid-template-columns: 1fr; text-align: center; }
+  .hero__copy { padding-block: 2.5rem 1.75rem; }
+  .hero__actions { justify-content: center; gap: 0.625rem; }
+  .hero__portrait { width: min(109%, 26rem); justify-self: center; margin: 0 0 0 -12%; }
+  .hero::before {
+    background-size: max(100%, 41rem) auto;
+    background-position: right bottom;
   }
+  .archive-hero::before, .not-found::before { background-size: cover; opacity: 0.32; }
+  .section { padding-block: 2.5rem; }
+  .not-found { text-align: center; }
+}
 
-  .hero {
-    padding-top: var(--space-6);
-  }
-
-  .hero__grid {
-    gap: var(--space-5);
-  }
-
-  .hero__portrait {
-    max-width: 21.5rem;
-  }
-
-  .books-gallery {
-    gap: var(--space-12);
-  }
-
-  .topics-grid {
-    grid-template-columns: 1fr;
-    gap: var(--space-6);
-  }
-
-  .about-prose {
-    font-size: 0.985rem;
-    line-height: 1.72;
-  }
+@media (max-width: 600px) {
+  .topics-grid { grid-template-columns: 1fr; }
 }
