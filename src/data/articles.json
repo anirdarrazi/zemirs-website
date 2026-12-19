@@ -23,6 +23,29 @@
     }
   },
   {
+    "id": "nrk-ekko-nar-eit-hei-kan-redde-liv-2026",
+    "isoDate": "2026-11-25",
+    "year": 2026,
+    "category": "interview",
+    "featured": false,
+    "publication": "NRK Ekko",
+    "url": "https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram/l_c4ef56c0-cf73-4c99-a665-b417c995df58",
+    "nb": {
+      "dateDisplay": "NOV 2026",
+      "typeLabel": "Podkast",
+      "title": "Når eit «hei» kan redde liv",
+      "summary": "Samtale i NRK Ekko om hvorfor barn og unge havner i kriminalitet, og hvordan små grep kan snu utviklingen.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "NOV 2026",
+      "typeLabel": "Podcast",
+      "title": "When a “Hello” Can Save Lives",
+      "summary": "NRK Ekko conversation on why children and youth enter crime — and how small interventions can turn trajectories around.",
+      "cta": "Listen"
+    }
+  },
+  {
     "id": "psyk-deg-opp-ungdomskriminalitet-2026",
     "isoDate": "2026-11-24",
     "year": 2026,
