@@ -29,19 +29,11 @@
 }
 
 .hero, .archive-hero, .not-found {
-  background: var(--color-paper);
+  background: var(--color-cover-blue);
+  color: #fff;
   position: relative;
   isolation: isolate;
   overflow: clip;
-}
-
-.hero::before, .archive-hero::before, .not-found::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background: url('/images/fjord.webp') right 57% / 80% auto no-repeat;
-  mask-image: linear-gradient(90deg, transparent 20%, #0001 32%, #000 68%);
 }
 
 .hero__grid {
@@ -92,7 +84,6 @@
 @media (max-width: 1100px) {
   .books-gallery { grid-template-columns: 1fr; }
   .hero__portrait { width: 134%; margin-left: -17%; }
-  .hero::before { background-size: cover; }
 }
 
 @media (max-width: 960px) {
@@ -107,11 +98,6 @@
   .hero__copy { padding-block: 2.5rem 1.75rem; }
   .hero__actions { justify-content: center; gap: 0.625rem; }
   .hero__portrait { width: min(109%, 26rem); justify-self: center; margin: 0 0 0 -12%; }
-  .hero::before {
-    background-size: max(100%, 41rem) auto;
-    background-position: right bottom;
-  }
-  .archive-hero::before, .not-found::before { background-size: cover; opacity: 0.32; }
   .section { padding-block: 2.5rem; }
   .not-found { text-align: center; }
 }

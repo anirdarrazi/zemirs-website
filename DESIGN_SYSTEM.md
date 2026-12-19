@@ -1,6 +1,6 @@
 # Nordlys & Papir
 
-The website pairs Zemir Popovac’s existing portrait and book covers with an original AI-generated watercolor fjord landscape. The landscape is decorative. Keep the text, portrait and landscape separate so each can adapt to narrow screens and assistive technology.
+The website pairs Zemir Popovac’s black-and-white portrait and book covers with the cobalt blue (`#2856a3`) of *Barn som utøver vold*. Keep the text, portrait and section surfaces separate so each can adapt to narrow screens and assistive technology.
 
 ## Foundations
 
@@ -8,13 +8,14 @@ The values in [tokens.json](design-system/tokens.json) correspond to the [CSS cu
 
 | Role | CSS token | Use |
 | --- | --- | --- |
-| Paper | `--color-paper` | Masthead, opening spread, alternating sections |
+| Paper | `--color-paper` | Masthead, alternating sections, primary hero CTA |
 | White | `--color-surface` | Books, calendar, speaking and archive |
 | Mist and sand | `--color-mist`, `--color-sand` | Alternating book backgrounds |
 | Ink | `--color-ink` | Headings, primary controls, quote and inquiry backgrounds |
 | Secondary and muted ink | `--color-ink-secondary`, `--color-ink-muted` | Body text and metadata |
 | Blue | `--color-blue` | Subtitles, links and button hover |
-| Copper | `--color-copper` | Award, section indicators, event status and keyboard focus on light backgrounds |
+| Cover blue | `--color-cover-blue` | Opening spread, archive header and 404 hero background (`#2856a3`) |
+| Copper | `--color-copper` | Section indicators, event status and keyboard focus on light backgrounds |
 
 [Local fonts](public/fonts) include Latin characters for both Norwegian Bokmål and English. Newsreader provides display and italic faces. Plus Jakarta Sans handles prose, navigation and controls. The WOFF2 files come from Fontsource variable packages version 5.3.1 and include both SIL Open Font Licenses.
 
