@@ -67,7 +67,7 @@
   },
   {
     "id": "stavanger-bokbad-2026",
-    "status": "upcoming",
+    "status": "past",
     "isoDate": "2026-12-17",
     "url": "https://fagbokforlaget.hoopla.no/event/ungdomskriminalitet-bokbad",
     "nb": {
@@ -76,7 +76,7 @@
       "city": "Stavanger",
       "title": "Bokbad: Ungdomskriminalitet – veier inn og veier ut",
       "venue": "Universitetet i Stavanger · Med Henning Mohaupt",
-      "cta": "Påmelding"
+      "cta": "Program"
     },
     "en": {
       "dayNum": "17",
@@ -84,7 +84,7 @@
       "city": "Stavanger",
       "title": "Author Talk: Youth Crime — Paths In and Paths Out",
       "venue": "University of Stavanger · With Henning Mohaupt",
-      "cta": "Register"
+      "cta": "Details"
     }
   },
   {
