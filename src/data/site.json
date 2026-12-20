@@ -5,7 +5,14 @@
     "norliAuthorUrl": "https://www.norli.no/forfatter/zemir-popovac",
     "arkAuthorUrl": "https://www.ark.no/forfattere/zemir-popovac",
     "linkedinUrl": "https://www.linkedin.com/in/zemir-popovac-a62b7253/",
-    "awardArticleUrl": "https://www.psykologforeningen.no/aktuelt/--det-handler-om-kontakt"
+    "awardArticleUrl": "https://www.psykologforeningen.no/aktuelt/--det-handler-om-kontakt",
+    "email": "zemir.popovac@gmail.com",
+    "phone": "+4795126304",
+    "phoneDisplay": "951 26 304"
+  },
+  "contactForm": {
+    "endpoint": "/api/contact",
+    "turnstileSiteKey": "0x4AAAAAAG5bU4LoD_OKMDk4"
   },
   "nb": {
     "lang": "nb",
@@ -122,6 +129,23 @@
           "desc": "Tilhørighet, integrering og samarbeid mellom familie og hjelpeapparat."
         }
       ],
+      "form": {
+        "heading": "Send en melding",
+        "intro": "Spørsmål om foredrag, veiledning eller presse? Skriv noen ord her, eller ta kontakt direkte.",
+        "emailLabel": "E-post",
+        "phoneLabel": "Telefon",
+        "nameField": "Navn",
+        "emailField": "E-post",
+        "phoneField": "Telefon",
+        "optional": "valgfritt",
+        "messageField": "Melding",
+        "submit": "Send melding",
+        "sending": "Sender …",
+        "success": "Takk! Meldingen er sendt, og du får svar så snart som mulig.",
+        "error": "Meldingen ble ikke sendt. Prøv igjen, eller send en e-post direkte.",
+        "verify": "Vent til sikkerhetssjekken under er fullført, og prøv igjen.",
+        "privacy": "Opplysningene brukes bare til å svare på henvendelsen din."
+      },
       "contactHeading": "Henvendelser og forlag",
       "contactBody": "Foredrag, veiledning, presse og bøker:",
       "contactLinks": [
@@ -251,6 +275,23 @@
           "desc": "Belonging, integration, and trust between families and public services."
         }
       ],
+      "form": {
+        "heading": "Send a message",
+        "intro": "Questions about talks, supervision or press? Write a few words here, or get in touch directly.",
+        "emailLabel": "Email",
+        "phoneLabel": "Phone",
+        "nameField": "Name",
+        "emailField": "Email",
+        "phoneField": "Phone",
+        "optional": "optional",
+        "messageField": "Message",
+        "submit": "Send message",
+        "sending": "Sending…",
+        "success": "Thank you! Your message has been sent, and you will hear back as soon as possible.",
+        "error": "Your message was not sent. Please try again, or send an email directly.",
+        "verify": "Please wait for the security check below to finish, then try again.",
+        "privacy": "Your details are only used to reply to your message."
+      },
       "contactHeading": "Inquiries & Publisher",
       "contactBody": "Speaking, supervision, press, and books:",
       "contactLinks": [

@@ -380,6 +380,62 @@ function renderHomePage(lang) {
     )
     .join('');
 
+  const f = t.speakingSection.form;
+  const contactId = lang === 'nb' ? 'kontakt' : 'contact';
+  const contactHtml = `
+        <div class="contact-block" id="${contactId}">
+          <div class="contact-block__intro">
+            <h3 id="heading-contact">${escapeHtml(f.heading)}</h3>
+            <p>${escapeHtml(f.intro)}</p>
+            <dl class="contact-direct">
+              <div>
+                <dt>${escapeHtml(f.emailLabel)}</dt>
+                <dd><a href="mailto:${site.author.email}">${escapeHtml(site.author.email)}</a></dd>
+              </div>
+              <div>
+                <dt>${escapeHtml(f.phoneLabel)}</dt>
+                <dd><a href="tel:${site.author.phone}">${escapeHtml(site.author.phoneDisplay)}</a></dd>
+              </div>
+            </dl>
+          </div>
+
+          <form class="contact-form" action="${site.contactForm.endpoint}" method="post" aria-labelledby="heading-contact"
+            data-contact-form
+            data-sitekey="${escapeHtml(site.contactForm.turnstileSiteKey)}"
+            data-msg-sending="${escapeHtml(f.sending)}"
+            data-msg-success="${escapeHtml(f.success)}"
+            data-msg-error="${escapeHtml(f.error)}"
+            data-msg-verify="${escapeHtml(f.verify)}">
+            <input type="hidden" name="lang" value="${lang}" />
+            <div class="contact-form__hp" aria-hidden="true">
+              <label for="contact-website">Website</label>
+              <input id="contact-website" name="website" type="text" tabindex="-1" autocomplete="off" />
+            </div>
+            <div class="field field--full">
+              <label for="contact-name">${escapeHtml(f.nameField)}</label>
+              <input id="contact-name" name="name" type="text" autocomplete="name" required maxlength="100" />
+            </div>
+            <div class="field">
+              <label for="contact-email">${escapeHtml(f.emailField)}</label>
+              <input id="contact-email" name="email" type="email" autocomplete="email" required maxlength="200" />
+            </div>
+            <div class="field">
+              <label for="contact-phone">${escapeHtml(f.phoneField)} <span class="field__optional">(${escapeHtml(f.optional)})</span></label>
+              <input id="contact-phone" name="phone" type="tel" autocomplete="tel" maxlength="40" />
+            </div>
+            <div class="field field--full">
+              <label for="contact-message">${escapeHtml(f.messageField)}</label>
+              <textarea id="contact-message" name="message" rows="6" required maxlength="5000"></textarea>
+            </div>
+            <div class="contact-form__turnstile field--full" data-turnstile></div>
+            <div class="contact-form__footer field--full">
+              <button type="submit" class="btn-editorial contact-form__submit">${escapeHtml(f.submit)}</button>
+              <p class="contact-form__privacy">${escapeHtml(f.privacy)}</p>
+            </div>
+            <p class="contact-form__status field--full" role="status" aria-live="polite" hidden></p>
+          </form>
+        </div>`;
+
   const bodyHtml = `
     <section class="hero">
       <div class="container hero__grid">
@@ -514,6 +570,7 @@ function renderHomePage(lang) {
             </div>
           </aside>
         </div>
+        ${contactHtml}
       </div>
     </section>
 
@@ -546,6 +603,8 @@ function renderHomePage(lang) {
         jobTitle: lang === 'nb' ? 'Psykologspesialist og forfatter' : 'Clinical Psychologist and Author',
         alumniOf: { '@type': 'CollegeOrUniversity', name: 'University of Oslo' },
         award: 'Åse Gruda Skard-prisen 2026',
+        email: `mailto:${site.author.email}`,
+        telephone: site.author.phone,
         sameAs: [site.author.linkedinUrl, site.author.fagbokforlagetUrl, site.author.norliAuthorUrl, site.author.arkAuthorUrl]
       },
       ...books.map((book) => ({

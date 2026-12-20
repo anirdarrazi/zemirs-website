@@ -236,4 +236,96 @@
       });
     }
   }
+
+  /* Contact form: Turnstile is loaded only when the form comes near the viewport,
+     rendered explicitly, and reset after every attempt (tokens are single-use). */
+  const contactForm = document.querySelector('[data-contact-form]');
+  if (contactForm) {
+    const statusEl = contactForm.querySelector('.contact-form__status');
+    const submitBtn = contactForm.querySelector('button[type="submit"]');
+    const turnstileEl = contactForm.querySelector('[data-turnstile]');
+    const submitLabel = submitBtn ? submitBtn.textContent : '';
+    const msg = (key) => contactForm.getAttribute(`data-msg-${key}`) || '';
+    let widgetId;
+    let turnstileRequested = false;
+
+    const setStatus = (text, state) => {
+      if (!statusEl) return;
+      statusEl.textContent = text;
+      statusEl.hidden = !text;
+      if (state) statusEl.setAttribute('data-state', state);
+      else statusEl.removeAttribute('data-state');
+    };
+
+    window.onContactTurnstileLoad = () => {
+      if (!window.turnstile || !turnstileEl || widgetId !== undefined) return;
+      widgetId = window.turnstile.render(turnstileEl, {
+        sitekey: contactForm.getAttribute('data-sitekey'),
+        action: 'contact',
+        language: document.documentElement.lang === 'en' ? 'en' : 'nb',
+        theme: 'light',
+      });
+    };
+
+    const loadTurnstile = () => {
+      if (turnstileRequested) return;
+      turnstileRequested = true;
+      const script = document.createElement('script');
+      script.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?onload=onContactTurnstileLoad&render=explicit';
+      script.async = true;
+      script.defer = true;
+      document.head.appendChild(script);
+    };
+
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          observer.disconnect();
+          loadTurnstile();
+        }
+      }, { rootMargin: '600px 0px' });
+      observer.observe(contactForm);
+    } else {
+      loadTurnstile();
+    }
+    contactForm.addEventListener('focusin', loadTurnstile, { once: true });
+
+    contactForm.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      if (!contactForm.reportValidity()) return;
+
+      const data = new FormData(contactForm);
+      if (!data.get('cf-turnstile-response')) {
+        loadTurnstile();
+        setStatus(msg('verify'), 'error');
+        return;
+      }
+
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = msg('sending');
+      }
+      setStatus('', null);
+
+      try {
+        const res = await fetch(contactForm.action, {
+          method: 'POST',
+          body: data,
+          headers: { Accept: 'application/json' },
+        });
+        const json = await res.json().catch(() => ({}));
+        if (!res.ok || json.ok !== true) throw new Error(json.error || `HTTP ${res.status}`);
+        contactForm.reset();
+        setStatus(msg('success'), 'success');
+      } catch {
+        setStatus(msg('error'), 'error');
+      } finally {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = submitLabel;
+        }
+        if (widgetId !== undefined && window.turnstile) window.turnstile.reset(widgetId);
+      }
+    });
+  }
 })();
