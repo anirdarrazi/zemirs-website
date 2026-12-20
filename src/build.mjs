@@ -487,25 +487,6 @@ function renderHomePage(lang) {
       </div>
     </div>
 
-    <section class="section section--tint" id="${anchors.about}" aria-labelledby="heading-about">
-      <div class="container about-grid">
-        <div style="display: grid; gap: var(--space-5);">
-          <span class="eyebrow">${escapeHtml(t.aboutSection.eyebrow)}</span>
-          <h2 id="heading-about">${escapeHtml(t.aboutSection.title)}</h2>
-          <div class="about-prose">
-            ${aboutParagraphsHtml}
-          </div>
-        </div>
-
-        <aside class="about-aside" aria-label="${escapeHtml(t.aboutSection.credentialsEyebrow)}">
-          <span class="eyebrow">${escapeHtml(t.aboutSection.credentialsEyebrow)}</span>
-          <ul class="credentials-index">
-            ${credentialsHtml}
-          </ul>
-        </aside>
-      </div>
-    </section>
-
     <section class="section" id="${anchors.speaking}" aria-labelledby="heading-speaking">
       <div class="container">
         <div class="section-header">
@@ -527,6 +508,25 @@ function renderHomePage(lang) {
             </div>
           </aside>
         </div>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="${anchors.about}" aria-labelledby="heading-about">
+      <div class="container about-grid">
+        <div style="display: grid; gap: var(--space-5);">
+          <span class="eyebrow">${escapeHtml(t.aboutSection.eyebrow)}</span>
+          <h2 id="heading-about">${escapeHtml(t.aboutSection.title)}</h2>
+          <div class="about-prose">
+            ${aboutParagraphsHtml}
+          </div>
+        </div>
+
+        <aside class="about-aside" aria-label="${escapeHtml(t.aboutSection.credentialsEyebrow)}">
+          <span class="eyebrow">${escapeHtml(t.aboutSection.credentialsEyebrow)}</span>
+          <ul class="credentials-index">
+            ${credentialsHtml}
+          </ul>
+        </aside>
       </div>
     </section>
   `;

@@ -6,7 +6,7 @@ Bilingual (**Norwegian Bokmål** & **English**) static website and **Nordlys & P
 
 | Route | Language | Description |
 | --- | --- | --- |
-| `/` | Norwegian (`nb`) | Main author site: Hero, Books & Buy Links, Selected Articles, Podcast, Events, Biography, Speaking |
+| `/` | Norwegian (`nb`) | Main author site: Hero, Books & Buy Links, Selected Articles, Podcast, Events, Speaking, Biography |
 | `/artikler/` | Norwegian (`nb`) | Full filterable Article Archive (essays, op-eds, journal articles, and press interviews) |
 | `/en/` | English (`en`) | Full English edition |
 | `/en/articles/` | English (`en`) | Full English Article Archive |
