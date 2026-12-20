@@ -30,9 +30,10 @@ const faviconVer = crypto
   .update(fs.readFileSync(path.join(rootDir, 'public/favicon.svg')))
   .digest('hex')
   .slice(0, 8);
+const heroPortrait = Buffer.from(fs.readFileSync(path.join(__dirname, 'data/hero-portrait.webp.base64'), 'utf8'), 'base64');
 const portraitVer = crypto
   .createHash('sha256')
-  .update(fs.readFileSync(path.join(rootDir, 'public/images/zemir-popovac.png')))
+  .update(heroPortrait)
   .digest('hex')
   .slice(0, 8);
 
@@ -188,7 +189,7 @@ function renderDocument({ lang, title, description, canonicalPath, nbPath, enPat
   <meta property="og:url" content="${SITE_ORIGIN}${canonicalPath}" />
   <meta property="og:title" content="${escapeHtml(title)}" />
   <meta property="og:description" content="${escapeHtml(description)}" />
-  <meta property="og:image" content="${SITE_ORIGIN}/images/zemir-popovac.png?v=${portraitVer}" />
+  <meta property="og:image" content="${SITE_ORIGIN}/images/zemir-popovac.webp?v=${portraitVer}" />
   <meta property="og:locale" content="${lang === 'nb' ? 'nb_NO' : 'en_US'}" />
   <link rel="preload" href="/fonts/newsreader-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
@@ -443,7 +444,7 @@ function renderHomePage(lang) {
         </div>
 
         <figure class="hero__portrait">
-          <img fetchpriority="high" src="/images/zemir-popovac.png?v=${portraitVer}" alt="${escapeHtml(t.hero.imageAlt)}" width="960" height="637" />
+          <img fetchpriority="high" src="/images/zemir-popovac.webp?v=${portraitVer}" alt="${escapeHtml(t.hero.imageAlt)}" width="1647" height="955" />
         </figure>
       </div>
     </section>
@@ -807,6 +808,7 @@ fs.mkdirSync(distDir, { recursive: true });
 copyRecursive(path.join(rootDir, 'public'), distDir);
 const speakingPortrait = fs.readFileSync(path.join(__dirname, 'data/speaking-portrait.webp.base64'), 'utf8').trim();
 fs.mkdirSync(path.join(distDir, 'images'), { recursive: true });
+fs.writeFileSync(path.join(distDir, 'images/zemir-popovac.webp'), heroPortrait);
 fs.writeFileSync(path.join(distDir, 'images/zemir-speaking-portrait.webp'), Buffer.from(speakingPortrait, 'base64'));
 copyRecursive(path.join(__dirname, 'styles'), path.join(distDir, 'styles'));
 copyRecursive(path.join(__dirname, 'scripts'), path.join(distDir, 'scripts'));
