@@ -370,16 +370,6 @@ function renderHomePage(lang) {
     )
     .join('');
 
-  const contactLinksHtml = t.speakingSection.contactLinks
-    .map(
-      (link, idx) => `
-      <a class="channel-row" id="contact-channel-${idx}" href="${link.url}" target="_blank" rel="noopener noreferrer">
-        <span>${escapeHtml(link.title)}</span>
-        ${icon('external', 16)}
-      </a>`
-    )
-    .join('');
-
   const f = t.speakingSection.form;
   const contactId = lang === 'nb' ? 'kontakt' : 'contact';
   const contactHtml = `
@@ -560,15 +550,10 @@ function renderHomePage(lang) {
             ${topicsHtml}
           </div>
 
-          <aside class="channels-block">
-            <div style="display: grid; gap: var(--space-2);">
-              <h3>${escapeHtml(t.speakingSection.contactHeading)}</h3>
-              <p class="channels-block__intro">${escapeHtml(t.speakingSection.contactBody)}</p>
-            </div>
-            <div class="channels-list">
-              ${contactLinksHtml}
-            </div>
-          </aside>
+          <figure class="speaking-portrait">
+            <img src="/images/zemir-speaking-portrait.webp" width="720" height="1080" loading="lazy" decoding="async" alt="${escapeHtml(t.hero.imageAlt)}">
+            <figcaption>${lang === 'nb' ? 'Foto' : 'Photo'}: Jan Inge Haga</figcaption>
+          </figure>
         </div>
         ${contactHtml}
       </div>
@@ -820,6 +805,9 @@ fs.rmSync(distDir, { recursive: true, force: true });
 fs.mkdirSync(distDir, { recursive: true });
 
 copyRecursive(path.join(rootDir, 'public'), distDir);
+const speakingPortrait = fs.readFileSync(path.join(__dirname, 'data/speaking-portrait.webp.base64'), 'utf8').trim();
+fs.mkdirSync(path.join(distDir, 'images'), { recursive: true });
+fs.writeFileSync(path.join(distDir, 'images/zemir-speaking-portrait.webp'), Buffer.from(speakingPortrait, 'base64'));
 copyRecursive(path.join(__dirname, 'styles'), path.join(distDir, 'styles'));
 copyRecursive(path.join(__dirname, 'scripts'), path.join(distDir, 'scripts'));
 

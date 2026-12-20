@@ -366,6 +366,25 @@
 .channel-row:hover, .quote-band a:hover { color: #ecd1ab; text-decoration: underline; }
 :is(.channels-block, .quote-band) :focus-visible { outline-color: white; }
 
+.speaking-portrait {
+  align-self: start;
+  justify-self: center;
+  width: min(100%, 22rem);
+  margin: 0;
+}
+.speaking-portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.9rem;
+}
+.speaking-portrait figcaption {
+  margin-top: 0.5rem;
+  font-size: var(--text-small);
+  color: var(--color-ink-muted);
+  text-align: right;
+}
+
 /* Contact form */
 .contact-block {
   display: grid;
