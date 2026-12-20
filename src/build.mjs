@@ -552,7 +552,7 @@ function renderHomePage(lang) {
           </div>
 
           <figure class="speaking-portrait">
-            <img src="/images/zemir-speaking-portrait.webp?v=13bcc197" width="1018" height="1324" loading="lazy" decoding="async" alt="${escapeHtml(t.hero.imageAlt)}">
+            <img src="/images/zemir-speaking-portrait.webp?v=1c51034e" width="720" height="1080" loading="lazy" decoding="async" alt="${escapeHtml(t.hero.imageAlt)}">
             <figcaption>${lang === 'nb' ? 'Foto' : 'Photo'}: Jan Inge Haga</figcaption>
           </figure>
         </div>
