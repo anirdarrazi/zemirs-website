@@ -395,6 +395,21 @@
   }
 }
 
+.speaking-portrait figcaption {
+  margin-top: 0.5rem;
+  font-size: var(--text-small);
+  color: var(--color-ink-muted);
+  text-align: center;
+}
+@media (min-width: 961px) {
+  .speaking-portrait figcaption {
+    position: absolute;
+    top: 100%;
+    width: 100%;
+    margin-top: 0.25rem;
+  }
+}
+
 /* Contact form */
 .contact-block {
   display: grid;
