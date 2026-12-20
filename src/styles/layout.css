@@ -72,6 +72,8 @@
   position: relative;
   width: 124%;
   margin-left: -13%;
+  transform: scale(1.28);
+  transform-origin: 55% bottom;
   pointer-events: none;
 }
 
@@ -108,7 +110,7 @@
 @media (max-width: 960px) {
   .container { width: 91%; }
   .about-grid, .speaking-grid { grid-template-columns: 1fr; }
-  .hero__portrait { width: 147%; margin-left: -23%; }
+  .hero__portrait { width: 147%; margin-left: -23%; transform: scale(1.2); }
 }
 
 @media (max-width: 760px) {
@@ -116,7 +118,7 @@
   .hero__grid { grid-template-columns: 1fr; text-align: center; }
   .hero__copy { padding-block: 2.5rem 1.75rem; }
   .hero__actions { justify-content: center; gap: 0.625rem; }
-  .hero__portrait { width: min(109%, 26rem); justify-self: center; margin: 0 0 0 -12%; }
+  .hero__portrait { width: min(140%, 33rem); justify-self: center; margin: 0 0 0 -14%; transform: none; }
   .section { padding-block: 2.5rem; }
   .not-found { text-align: center; }
 }
