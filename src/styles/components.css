@@ -367,22 +367,32 @@
 :is(.channels-block, .quote-band) :focus-visible { outline-color: white; }
 
 .speaking-portrait {
-  align-self: start;
-  justify-self: center;
-  width: min(100%, 22rem);
   margin: 0;
+  position: relative;
+  align-self: stretch;
+  min-width: 0;
 }
 .speaking-portrait img {
   display: block;
-  width: 100%;
-  height: auto;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: auto;
+  height: calc(100% - 0.25rem);
+  max-width: 100%;
+  object-fit: cover;
+  object-position: center 35%;
   border-radius: 0.9rem;
 }
-.speaking-portrait figcaption {
-  margin-top: 0.5rem;
-  font-size: var(--text-small);
-  color: var(--color-ink-muted);
-  text-align: right;
+@media (max-width: 960px) {
+  .speaking-portrait img {
+    position: static;
+    transform: none;
+    width: min(100%, 22rem);
+    height: auto;
+    margin-inline: auto;
+  }
 }
 
 /* Contact form */
