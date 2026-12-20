@@ -23,6 +23,29 @@
     }
   },
   {
+    "id": "litteraturhuset-trondheim-ungdomskriminalitet-2026",
+    "isoDate": "2026-11-26",
+    "year": 2026,
+    "category": "interview",
+    "featured": false,
+    "publication": "Litteraturhuset i Trondheim",
+    "url": "https://podcasts.apple.com/us/podcast/prisvinner-zemir-popovac-ungdomskriminalitet-veier/id1291777658?i=1000806952976",
+    "nb": {
+      "dateDisplay": "NOV 2026",
+      "typeLabel": "Podkast",
+      "title": "Prisvinner Zemir Popovac: Ungdomskriminalitet – veier inn og veier ut",
+      "summary": "Opptak fra boksamtale med Sarmed Saify om ungdomskriminalitet, forebygging, straff og rehabilitering.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "NOV 2026",
+      "typeLabel": "Podcast",
+      "title": "Prize-Winner Zemir Popovac: Youth Crime — Paths In and Paths Out",
+      "summary": "Recorded book conversation with Sarmed Saify on youth crime, prevention, punishment, and rehabilitation.",
+      "cta": "Listen"
+    }
+  },
+  {
     "id": "nrk-ekko-nar-eit-hei-kan-redde-liv-2026",
     "isoDate": "2026-11-25",
     "year": 2026,
@@ -226,6 +249,29 @@
       "typeLabel": "Podcast",
       "title": "#269: Relationships, Developmental Psychology, and Attachment",
       "summary": "Podcast conversation on how relationships shape self-esteem and regulation, “contract without contact,” and children who use violence.",
+      "cta": "Listen"
+    }
+  },
+  {
+    "id": "litteraturhuset-trondheim-barn-som-utover-vold-2026",
+    "isoDate": "2026-05-20",
+    "year": 2026,
+    "category": "interview",
+    "featured": false,
+    "publication": "Litteraturhuset i Trondheim",
+    "url": "https://podcasts.apple.com/us/podcast/barn-som-ut%C3%B8ver-vold-med-zemir-popovac/id1291777658?i=1000768928988",
+    "nb": {
+      "dateDisplay": "MAI 2026",
+      "typeLabel": "Podkast",
+      "title": "Barn som utøver vold – foredrag",
+      "summary": "Opptak fra foredraget om voldens psykologi, tidlig innsats og effektive hjelpetiltak for barn og unge.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "MAY 2026",
+      "typeLabel": "Podcast",
+      "title": "Children Who Use Violence — Lecture",
+      "summary": "Recorded lecture on the psychology of violence, early intervention, and effective support for children and youth.",
       "cta": "Listen"
     }
   },
@@ -483,6 +529,29 @@
     }
   },
   {
+    "id": "tango-med-tenaringer-kultursensitivitet-2025",
+    "isoDate": "2025-05-28",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "Tango med tenåringer",
+    "url": "https://podcasts.apple.com/ca/podcast/35-tango-med-zemir-popovac-kultursensitivitet-menneskem%C3%B8ter/id1623369426?i=1000674247763",
+    "nb": {
+      "dateDisplay": "MAI 2025",
+      "typeLabel": "Podkast",
+      "title": "#35: Kultursensitivitet, menneskemøter, tro, håp og kjærlighet",
+      "summary": "Samtale med Jon Hynne Auby og Lars Christian Vold om kultursensitivitet, kontekstforståelse og menneskemøter.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "MAY 2025",
+      "typeLabel": "Podcast",
+      "title": "#35: Cultural Sensitivity, Human Encounters, Faith, Hope, and Love",
+      "summary": "Conversation with Jon Hynne Auby and Lars Christian Vold on cultural sensitivity, context, and human connection.",
+      "cta": "Listen"
+    }
+  },
+  {
     "id": "tango-med-tenaringer-vold-aggresjon-2025",
     "isoDate": "2025-04-02",
     "year": 2025,
@@ -575,6 +644,29 @@
     }
   },
   {
+    "id": "tango-med-tenaringer-frustrasjon-2024",
+    "isoDate": "2024-09-11",
+    "year": 2024,
+    "category": "interview",
+    "featured": false,
+    "publication": "Tango med tenåringer",
+    "url": "https://podcasts.apple.com/no/podcast/32-hva-er-bra-med-frustrasjon-tango-med-zemir-popovac/id1623369426?i=1000669235631&l=nb",
+    "nb": {
+      "dateDisplay": "SEP 2024",
+      "typeLabel": "Podkast",
+      "title": "#32: Hva er bra med frustrasjon?",
+      "summary": "Samtale med Jon Auby og Lars Christian Vold om når frustrasjon skaper utvikling – og når den overvelder.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "SEP 2024",
+      "typeLabel": "Podcast",
+      "title": "#32: What Is Good About Frustration?",
+      "summary": "Conversation with Jon Auby and Lars Christian Vold on when frustration fosters growth rather than overwhelm.",
+      "cta": "Listen"
+    }
+  },
+  {
     "id": "frustrasjon-som-betingelse-for-vekst",
     "isoDate": "2024-09-03",
     "year": 2024,
@@ -641,6 +733,29 @@
       "title": "Validation Gone Astray",
       "summary": "A clinical critique of validation practices that conflate a child’s emotions with external reality.",
       "cta": "Read"
+    }
+  },
+  {
+    "id": "atlaspodden-postmigrasjonsvansker-2024",
+    "isoDate": "2024-02-14",
+    "year": 2024,
+    "category": "interview",
+    "featured": false,
+    "publication": "Atlaspodden",
+    "url": "https://rss.com/podcasts/atlaspodden/1334751/",
+    "nb": {
+      "dateDisplay": "FEB 2024",
+      "typeLabel": "Podkast",
+      "title": "E1: Postmigrasjonsvansker",
+      "summary": "Samtale hos Atlas Kompetanse om veiledning av nyankomne familier, tap av identitet og betydningen av sosialt nettverk.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "FEB 2024",
+      "typeLabel": "Podcast",
+      "title": "E1: Post-Migration Living Difficulties",
+      "summary": "Atlas Kompetanse conversation on supporting newly arrived families, identity loss, and social networks.",
+      "cta": "Listen"
     }
   },
   {
@@ -713,6 +828,29 @@
     }
   },
   {
+    "id": "sinnrik-den-kulturbevisste-terapeuten-2021",
+    "isoDate": "2021-11-10",
+    "year": 2021,
+    "category": "interview",
+    "featured": false,
+    "publication": "Sinnrik",
+    "url": "https://podcasts.apple.com/cy/podcast/5-den-kulturbevisste-terapeuten/id1590314412?i=1000541463283",
+    "nb": {
+      "dateDisplay": "NOV 2021",
+      "typeLabel": "Podkast",
+      "title": "#5: Den kulturbevisste terapeuten",
+      "summary": "Samtale med Akiah Ottesen om makt, kultur og egne blindsoner i terapirommet.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "NOV 2021",
+      "typeLabel": "Podcast",
+      "title": "#5: The Culturally Aware Therapist",
+      "summary": "Conversation with Akiah Ottesen on power, culture, and blind spots in the therapy room.",
+      "cta": "Listen"
+    }
+  },
+  {
     "id": "innvandrerhelse-og-postmigrasjonsvansker",
     "isoDate": "2020-11-25",
     "year": 2020,
@@ -733,6 +871,29 @@
       "title": "Migrant Health and Post-Migration Living Difficulties",
       "summary": "Peer-reviewed article on identity loss, social roles, and mental health after resettlement in Norway.",
       "cta": "Read"
+    }
+  },
+  {
+    "id": "hverdagspsyken-innvandrerhelse-utenforskap-2020",
+    "isoDate": "2020-07-13",
+    "year": 2020,
+    "category": "interview",
+    "featured": false,
+    "publication": "Hverdagspsyken",
+    "url": "https://podcasts.apple.com/us/podcast/innvandrerhelse-og-utenforskap-m-zemir/id1447425293?i=1000484582225",
+    "nb": {
+      "dateDisplay": "JUL 2020",
+      "typeLabel": "Podkast",
+      "title": "Innvandrerhelse og utenforskap",
+      "summary": "Episode fra Hverdagspsyken om psykisk helse hos innvandrere og opplevelsen av utenforskap.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "JUL 2020",
+      "typeLabel": "Podcast",
+      "title": "Migrant Health and Exclusion",
+      "summary": "Hverdagspsyken episode on mental health among immigrants and the experience of social exclusion.",
+      "cta": "Listen"
     }
   },
   {
