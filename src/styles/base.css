@@ -83,7 +83,7 @@ a:hover {
   text-decoration-color: var(--color-copper);
 }
 
-button, input {
+button, input, textarea {
   font: inherit;
 }
 

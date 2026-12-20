@@ -28,8 +28,24 @@
       "/en/articles",
       "/en/articles/",
       "/no",
-      "/no/*"
+      "/no/*",
+      "/api/*"
     ]
+  },
+  // Contact form: messages are emailed to Zemir through Cloudflare Email Service.
+  // The binding can only ever send to CONTACT_TO, so the endpoint cannot be used to mail anyone else.
+  "send_email": [
+    {
+      "name": "EMAIL",
+      "destination_address": "zemir.popovac@gmail.com"
+    }
+  ],
+  "vars": {
+    "CONTACT_TO": "zemir.popovac@gmail.com",
+    "CONTACT_FROM": "nettside@zemirpopovac.com",
+    // Frontend hostnames Turnstile tokens must come from (comma-separated). Never add localhost here.
+    "TURNSTILE_HOSTNAMES": "zemirpopovac.com",
+    "TURNSTILE_ALLOW_TEST_KEYS": "false"
   },
   "observability": {
     "enabled": true,

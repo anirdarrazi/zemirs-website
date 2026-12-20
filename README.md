@@ -41,6 +41,26 @@ Design system tokens and guidelines are kept internally in [`DESIGN_SYSTEM.md`](
 
 Push to `main` on GitHub and GitHub Actions will automatically build (`npm run build`), type-check, and deploy (`npx wrangler deploy`) the updated site to `https://zemirpopovac.com/`.
 
+## Contact Form
+
+The "Send en melding" form in the Speaking section posts to `/api/contact` in `src/worker.ts`, which:
+
+1. Checks the Turnstile token with Cloudflare Siteverify (action `contact`, hostname in `TURNSTILE_HOSTNAMES`), failing closed.
+2. Validates the fields and emails the message to `CONTACT_TO` through the `EMAIL` (`send_email`) binding, with the visitor as Reply-To. The binding is locked to that single destination address.
+
+Configuration:
+
+- **Turnstile site key** (public): `contactForm.turnstileSiteKey` in `src/data/site.json`.
+- **Turnstile secret**: Worker secret `TURNSTILE_SECRET` (`npx wrangler secret put TURNSTILE_SECRET`). Never commit it.
+- **Addresses and hostnames**: `vars` and `send_email` in `wrangler.jsonc`. Email Sending is enabled for `zemirpopovac.com` on the Cloudflare account.
+- **Local development**: create a git-ignored `.dev.vars` with Cloudflare's test secret so the form works on `localhost` (`wrangler dev` only simulates sending and logs the email):
+
+  ```text
+  TURNSTILE_SECRET=1x0000000000000000000000000000000AA
+  TURNSTILE_HOSTNAMES=example.com,localhost
+  TURNSTILE_ALLOW_TEST_KEYS=true
+  ```
+
 ## Local Development
 
 ```bash

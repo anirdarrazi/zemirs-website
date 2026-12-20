@@ -149,6 +149,12 @@ for (const [index, ev] of events.entries()) {
 const site = readJson('site.json');
 assert(site.author && isValidHttpUrl(site.author.fagbokforlagetUrl), 'site.json: invalid author.fagbokforlagetUrl');
 assert(isValidHttpUrl(site.author.linkedinUrl), 'site.json: invalid author.linkedinUrl');
+assert(/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(site.author.email ?? ''), 'site.json: invalid author.email');
+assert(/^\+\d{8,15}$/.test(site.author.phone ?? ''), 'site.json: author.phone must be E.164, e.g. +4795126304');
+assert(typeof site.contactForm?.turnstileSiteKey === 'string' && site.contactForm.turnstileSiteKey.length > 0, 'site.json: missing contactForm.turnstileSiteKey');
+for (const lang of ['nb', 'en']) {
+  assert(site[lang]?.speakingSection?.form?.submit, `site.json: missing ${lang}.speakingSection.form copy`);
+}
 assert(site.nb && site.en, 'site.json: must include both "nb" and "en" locales');
 
 if (errors.length > 0) {
