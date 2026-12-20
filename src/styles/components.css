@@ -366,11 +366,6 @@
 .channel-row:hover, .quote-band a:hover { color: #ecd1ab; text-decoration: underline; }
 :is(.channels-block, .quote-band) :focus-visible { outline-color: white; }
 
-@media (width > 960px) {
-  .speaking-grid .topics-grid {
-    row-gap: calc(clamp(1.25rem, 2vw, 2rem) + 2rem);
-  }
-}
 .speaking-portrait {
   margin: 0;
   position: relative;
@@ -382,7 +377,7 @@
   position: absolute;
   top: 0;
   left: 50%;
-  transform: translateX(-50%);
+  transform: translateX(-50%) scale(1.1);
   width: auto;
   height: calc(100% - 0.25rem);
   max-width: 100%;
@@ -409,7 +404,7 @@
 @media (width > 960px) {
   .speaking-portrait figcaption {
     position: absolute;
-    top: 100%;
+    top: 105%;
     width: 100%;
     margin-top: 0.25rem;
   }
