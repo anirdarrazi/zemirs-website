@@ -13,7 +13,7 @@ The values in [tokens.json](design-system/tokens.json) correspond to the [CSS cu
 | Mist and sand | `--color-mist`, `--color-sand` | Alternating book backgrounds |
 | Ink | `--color-ink` | Headings, primary controls, quote and inquiry backgrounds |
 | Secondary and muted ink | `--color-ink-secondary`, `--color-ink-muted` | Body text and metadata |
-| Blue | `--color-blue` | Subtitles, links and button hover |
+| Blue | `--color-blue` | Subtitles, links, year headings and button hover; same cobalt as cover blue (`#2856a3`) |
 | Cover blue | `--color-cover-blue` | Opening spread, archive header and 404 hero background (`#2856a3`) |
 | Copper | `--color-copper` | Section indicators, event status and keyboard focus on light backgrounds |
 
