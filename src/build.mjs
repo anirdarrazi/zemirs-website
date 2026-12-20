@@ -68,6 +68,7 @@ const icons = {
   book: 'M12 6Q7 3 2 4.5v14Q7 17 12 20q5-3 10-1.5v-14Q17 3 12 6v14',
   calendar: 'M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2ZM7 3v4m10-4v4M3 10h18',
   pin: 'M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z',
+  headphones: 'M3 18v-6a9 9 0 0 1 18 0v6M3 18a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3v5Zm18 0a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3v5Z',
 };
 
 function icon(name, size = 18) {
@@ -81,10 +82,15 @@ function laurel() {
   </svg>`;
 }
 
+// Key order is the navigation order (header and footer). "about" stays last, furthest right.
 const sectionIds = {
-  nb: { books: 'boker', articles: 'artikler', events: 'arrangementer', about: 'om', speaking: 'foredrag' },
-  en: { books: 'books', articles: 'articles', events: 'events', about: 'about', speaking: 'speaking' },
+  nb: { books: 'boker', articles: 'artikler', podcast: 'podkast', events: 'arrangementer', speaking: 'foredrag', about: 'om' },
+  en: { books: 'books', articles: 'articles', podcast: 'podcast', events: 'events', speaking: 'speaking', about: 'about' },
 };
+
+// Podcast episodes live in articles.json alongside other media; they are identified by type label.
+const isPodcast = (item) => item.en.typeLabel === 'Podcast';
+const podcasts = articles.filter(isPodcast);
 
 function renderHeader(lang, { nbPath, enPath, activeNav }) {
   const t = site[lang];
@@ -131,8 +137,11 @@ function renderHeader(lang, { nbPath, enPath, activeNav }) {
 function renderFooter(lang, { nbPath = '/', enPath = '/en/' } = {}) {
   const t = site[lang];
   const homeHref = lang === 'nb' ? '/' : '/en/';
-  const { books, events, about, speaking } = sectionIds[lang];
   const articlesHref = lang === 'nb' ? '/artikler/' : '/en/articles/';
+  const footerLinks = Object.entries(sectionIds[lang]).map(([key, id]) => {
+    const href = key === 'articles' ? articlesHref : `${homeHref}#${id}`;
+    return `<li><a href="${href}">${escapeHtml(t.nav[key])}</a></li>`;
+  });
 
   return `
   <footer class="site-footer">
@@ -140,11 +149,7 @@ function renderFooter(lang, { nbPath = '/', enPath = '/en/' } = {}) {
       <span>${escapeHtml(t.footer.copyright)}</span>
 
       <ul class="footer-links">
-        <li><a href="${homeHref}#${books}">${escapeHtml(t.nav.books)}</a></li>
-        <li><a href="${articlesHref}">${escapeHtml(t.nav.articles)}</a></li>
-        <li><a href="${homeHref}#${events}">${escapeHtml(t.nav.events)}</a></li>
-        <li><a href="${homeHref}#${about}">${escapeHtml(t.nav.about)}</a></li>
-        <li><a href="${homeHref}#${speaking}">${escapeHtml(t.nav.speaking)}</a></li>
+        ${footerLinks.join('\n        ')}
       </ul>
 
       <div class="footer-right">
@@ -418,14 +423,30 @@ function renderHomePage(lang) {
 
         <div class="articles-table">
           ${articles
-            .filter((item) => item.featured)
+            .filter((item) => item.featured && !isPodcast(item))
             .map((item) => renderArticleRow(item, lang, { showSummary: false, filterable: false }))
             .join('')}
         </div>
       </div>
     </section>
 
-    <section class="section" id="${anchors.events}" aria-labelledby="heading-events">
+    <section class="section" id="${anchors.podcast}" aria-labelledby="heading-podcast">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div class="section-header__stack">
+            <h2 id="heading-podcast">${escapeHtml(t.podcastSection.title)}</h2>
+            <p class="section-header__lead">${escapeHtml(t.podcastSection.lead)}</p>
+          </div>
+          <span class="section-header__meta">${icon('headphones', 16)} ${podcasts.length} ${escapeHtml(t.podcastSection.countSuffix)}</span>
+        </div>
+
+        <div class="articles-table podcast-list">
+          ${podcasts.map((item) => renderArticleRow(item, lang, { showSummary: true, filterable: false })).join('')}
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="${anchors.events}" aria-labelledby="heading-events">
       <div class="container">
         <div class="section-header section-header--split">
           <h2 id="heading-events">${escapeHtml(t.eventsSection.title)}</h2>

@@ -6,7 +6,7 @@ Bilingual (**Norwegian Bokmål** & **English**) static website and **Nordlys & P
 
 | Route | Language | Description |
 | --- | --- | --- |
-| `/` | Norwegian (`nb`) | Main author site: Hero, Books & Buy Links, Selected Articles, Events, Biography, Speaking |
+| `/` | Norwegian (`nb`) | Main author site: Hero, Books & Buy Links, Selected Articles, Podcast, Events, Biography, Speaking |
 | `/artikler/` | Norwegian (`nb`) | Full filterable Article Archive (essays, op-eds, journal articles, and press interviews) |
 | `/en/` | English (`en`) | Full English edition |
 | `/en/articles/` | English (`en`) | Full English Article Archive |
@@ -34,7 +34,7 @@ Design system tokens and guidelines are kept internally in [`DESIGN_SYSTEM.md`](
 
 ## Updating Content
 
-- **Add a new article (e.g. shared on LinkedIn)**: Prepend an entry to `src/data/articles.json` with `category: "authored"` (for Zemir's own essays/op-eds/articles) or `"interview"`, `publication`, `url`, and `nb` / `en` metadata. Set `"featured": true` to also surface it in the homepage preview.
+- **Add a new article (e.g. shared on LinkedIn)**: Prepend an entry to `src/data/articles.json` with `category: "authored"` (for Zemir's own essays/op-eds/articles) or `"interview"`, `publication`, `url`, and `nb` / `en` metadata. Set `"featured": true` to also surface it in the homepage preview. Podcast episodes go in the same file with `typeLabel: "Podkast"` / `"Podcast"`; they appear automatically in the homepage Podcast section (and in the archive).
 - **Add or update a book**: Edit `src/data/books.json` (both `nb` and `en` fields plus `retailers` URLs).
 - **Add or update an event**: Edit `src/data/events.json` (`status: "upcoming"` or `"past"`).
 - **Update bio or copy**: Edit `src/data/site.json`.

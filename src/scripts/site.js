@@ -75,7 +75,10 @@
         const el = hash ? document.getElementById(hash) : null;
         return el ? { el, link } : null;
       })
-      .filter(Boolean);
+      .filter(Boolean)
+      // Navigation order can differ from page order ("About" sits last in the menu),
+      // so track sections in the order they appear on the page.
+      .sort((a, b) => (a.el.compareDocumentPosition(b.el) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1));
 
     if (sections.length > 0) {
       const languageLinks = document.querySelectorAll('.lang-toggle a');

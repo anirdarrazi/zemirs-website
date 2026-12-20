@@ -15,6 +15,7 @@
     "nav": {
       "books": "Bøker",
       "articles": "Artikler",
+      "podcast": "Podkast",
       "events": "Arrangementer",
       "about": "Om",
       "speaking": "Foredrag",
@@ -58,6 +59,11 @@
         "authored": "Artikler & essays",
         "interview": "Intervjuer & presse"
       }
+    },
+    "podcastSection": {
+      "title": "Podkast",
+      "lead": "Samtaler om barn, ungdom, vold og relasjoner i norske podkaster.",
+      "countSuffix": "episoder"
     },
     "eventsSection": {
       "eyebrow": "Kalender",
@@ -138,6 +144,7 @@
     "nav": {
       "books": "Books",
       "articles": "Articles",
+      "podcast": "Podcast",
       "events": "Events",
       "about": "About",
       "speaking": "Speaking",
@@ -181,6 +188,11 @@
         "authored": "Articles & Essays",
         "interview": "Interviews & Press"
       }
+    },
+    "podcastSection": {
+      "title": "Podcast",
+      "lead": "Conversations on children, youth, violence, and relationships on Norwegian podcasts.",
+      "countSuffix": "episodes"
     },
     "eventsSection": {
       "eyebrow": "Calendar",
