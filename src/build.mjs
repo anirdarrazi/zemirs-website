@@ -25,6 +25,11 @@ const cssVer = {
   components: assetHash('styles/components.css'),
 };
 const jsVer = assetHash('scripts/site.js');
+const faviconVer = crypto
+  .createHash('sha256')
+  .update(fs.readFileSync(path.join(rootDir, 'public/favicon.svg')))
+  .digest('hex')
+  .slice(0, 8);
 const portraitVer = crypto
   .createHash('sha256')
   .update(fs.readFileSync(path.join(rootDir, 'public/images/zemir-popovac.png')))
@@ -173,7 +178,7 @@ function renderDocument({ lang, title, description, canonicalPath, nbPath, enPat
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>${escapeHtml(title)}</title>
   <meta name="description" content="${escapeHtml(description)}" />
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon.svg?v=${faviconVer}" type="image/svg+xml" />
   <link rel="canonical" href="${SITE_ORIGIN}${canonicalPath}" />
   <link rel="alternate" hreflang="nb" href="${SITE_ORIGIN}${nbPath}" />
   <link rel="alternate" hreflang="en" href="${SITE_ORIGIN}${enPath}" />
