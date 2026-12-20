@@ -158,6 +158,7 @@ function renderFooter(lang, { nbPath = '/', enPath = '/en/' } = {}) {
       </ul>
 
       <div class="footer-right">
+        <a class="footer-social" href="${site.author.linkedinUrl}" target="_blank" rel="noopener noreferrer">LinkedIn ${icon('external', 14)}</a>
         <a href="#top">${escapeHtml(t.footer.backToTop)}</a>
         <div class="lang-toggle">
           <a href="${nbPath}" hreflang="nb" ${lang === 'nb' ? 'aria-current="true"' : ''}>NO</a>
@@ -545,7 +546,7 @@ function renderHomePage(lang) {
         jobTitle: lang === 'nb' ? 'Psykologspesialist og forfatter' : 'Clinical Psychologist and Author',
         alumniOf: { '@type': 'CollegeOrUniversity', name: 'University of Oslo' },
         award: 'Åse Gruda Skard-prisen 2026',
-        sameAs: [site.author.fagbokforlagetUrl, site.author.norliAuthorUrl, site.author.arkAuthorUrl]
+        sameAs: [site.author.linkedinUrl, site.author.fagbokforlagetUrl, site.author.norliAuthorUrl, site.author.arkAuthorUrl]
       },
       ...books.map((book) => ({
         '@type': 'Book',

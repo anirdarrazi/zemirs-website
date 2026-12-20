@@ -148,6 +148,7 @@ for (const [index, ev] of events.entries()) {
 // 4. Validate site.json basics
 const site = readJson('site.json');
 assert(site.author && isValidHttpUrl(site.author.fagbokforlagetUrl), 'site.json: invalid author.fagbokforlagetUrl');
+assert(isValidHttpUrl(site.author.linkedinUrl), 'site.json: invalid author.linkedinUrl');
 assert(site.nb && site.en, 'site.json: must include both "nb" and "en" locales');
 
 if (errors.length > 0) {
