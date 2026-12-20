@@ -401,7 +401,7 @@
   color: var(--color-ink-muted);
   text-align: center;
 }
-@media (min-width: 961px) {
+@media (width > 960px) {
   .speaking-portrait figcaption {
     position: absolute;
     top: 100%;
