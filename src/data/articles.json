@@ -69,6 +69,29 @@
     }
   },
   {
+    "id": "akerselvapsykologene-ungdomskriminalitet-2026",
+    "isoDate": "2026-11-24",
+    "year": 2026,
+    "category": "interview",
+    "featured": false,
+    "publication": "Akerselvapsykologene",
+    "url": "https://www.youtube.com/watch?v=hcQdHG5VK-8",
+    "nb": {
+      "dateDisplay": "NOV 2026",
+      "typeLabel": "Videointervju",
+      "title": "Om ungdomskriminalitet",
+      "summary": "Samtale med Akerselvapsykologene om ungdomskriminalitet.",
+      "cta": "Se"
+    },
+    "en": {
+      "dateDisplay": "NOV 2026",
+      "typeLabel": "Video interview",
+      "title": "On Youth Crime",
+      "summary": "Conversation with Akerselvapsykologene on youth crime.",
+      "cta": "Watch"
+    }
+  },
+  {
     "id": "foreldre-uten-autoritet",
     "isoDate": "2026-11-23",
     "year": 2026,
@@ -112,6 +135,29 @@
       "title": "Two in Three Children in Prison Were Born in Norway: “We Intervene Too Late”",
       "summary": "Commentary on NRK’s youth-prison investigation on early intervention, boundaries, and care.",
       "cta": "Read"
+    }
+  },
+  {
+    "id": "gatekapital-vold-traumer-straff-2026",
+    "isoDate": "2026-10-02",
+    "year": 2026,
+    "category": "interview",
+    "featured": false,
+    "publication": "Gatekapital",
+    "url": "https://www.youtube.com/watch?v=3wcO66bqtqM",
+    "nb": {
+      "dateDisplay": "OKT 2026",
+      "typeLabel": "Podkast",
+      "title": "Vold, traumer og hvorfor straff ikke er nok",
+      "summary": "Samtale med Ghulam Abbas om ungdomsvold, minoritetsungdom, straff og egne erfaringer fra krigen i Bosnia og flukten til Norge.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "OCT 2026",
+      "typeLabel": "Podcast",
+      "title": "Violence, Trauma, and Why Punishment Isn’t Enough",
+      "summary": "Conversation with Ghulam Abbas on youth violence, minority youth, punishment, and fleeing the war in Bosnia for Norway.",
+      "cta": "Listen"
     }
   },
   {
@@ -230,6 +276,29 @@
     }
   },
   {
+    "id": "jungeltelegraf1-ungdomsvold-tilhorighet-2025",
+    "isoDate": "2025-10-12",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "JungelTelegraf1",
+    "url": "https://jungeltelegraf1.no/ungdomsvold-og-tilknytning/",
+    "nb": {
+      "dateDisplay": "OKT 2025",
+      "typeLabel": "Podkast",
+      "title": "Ungdomsvold og tilknytning",
+      "summary": "Podkastsamtale om rekruttering av unge til kriminelle nettverk via sosiale medier, utenforskap og relasjoner.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "OCT 2025",
+      "typeLabel": "Podcast",
+      "title": "Youth Violence and Attachment",
+      "summary": "Podcast conversation on youth recruitment into criminal networks via social media, exclusion, and relationships.",
+      "cta": "Listen"
+    }
+  },
+  {
     "id": "hverdagspsyken-vold-barn-psyken-2025",
     "isoDate": "2025-10-05",
     "year": 2025,
@@ -249,6 +318,29 @@
       "typeLabel": "Podcast",
       "title": "Violence, Children, and the Psyche",
       "summary": "Podcast conversation on the nature and psychology of violence in children and youth, trauma, and anger as a coping mechanism.",
+      "cta": "Listen"
+    }
+  },
+  {
+    "id": "spesialpedagogens-hjorne-barn-som-utover-vold-2025",
+    "isoDate": "2025-09-22",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "Spesialpedagogens hjørne",
+    "url": "https://www.youtube.com/watch?v=2Jw18PViW2A",
+    "nb": {
+      "dateDisplay": "SEP 2025",
+      "typeLabel": "Podkast",
+      "title": "Bokspesial: Barn som utøver vold",
+      "summary": "Ekstraepisode om boken Barn som utøver vold, tilknytning, ansvar og mentaliseringsfremmende tiltak.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "SEP 2025",
+      "typeLabel": "Podcast",
+      "title": "Book Special: Children Who Use Violence",
+      "summary": "Bonus episode on Children Who Use Violence, attachment, responsibility, and mentalization-based support.",
       "cta": "Listen"
     }
   },
@@ -391,6 +483,29 @@
     }
   },
   {
+    "id": "tango-med-tenaringer-vold-aggresjon-2025",
+    "isoDate": "2025-04-02",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "Tango med tenåringer",
+    "url": "https://podcasts.apple.com/no/podcast/1-barn-som-ut%C3%B8ver-vold-med-zemir-popovac-vold-og-aggresjon/id1623369426?i=1000701996874&l=nb",
+    "nb": {
+      "dateDisplay": "APR 2025",
+      "typeLabel": "Podkast",
+      "title": "#1: Barn som utøver vold – vold og aggresjon",
+      "summary": "Første episode i serien om boken Barn som utøver vold, med Jon Hynne Auby og Lars Christian Vold.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "APR 2025",
+      "typeLabel": "Podcast",
+      "title": "#1: Children Who Use Violence — Violence and Aggression",
+      "summary": "First episode in the series on Children Who Use Violence, with Jon Hynne Auby and Lars Christian Vold.",
+      "cta": "Listen"
+    }
+  },
+  {
     "id": "psykt-interessant-barn-som-utover-vold-2025",
     "isoDate": "2025-03-10",
     "year": 2025,
@@ -434,6 +549,29 @@
       "title": "Children Who Use Violence: How to Understand Them and What to Do",
       "summary": "On developmental context, attachment, frustration, and grounded adult leadership in early childhood.",
       "cta": "Read"
+    }
+  },
+  {
+    "id": "akerselvapsykologene-barn-og-vold-2025",
+    "isoDate": "2025-01-12",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "Akerselvapsykologene",
+    "url": "https://www.youtube.com/watch?v=YsSCvAiy1sg",
+    "nb": {
+      "dateDisplay": "JAN 2025",
+      "typeLabel": "Videointervju",
+      "title": "Om barn og vold: Psykologi og kontekst",
+      "summary": "Samtale med Akerselvapsykologene om barn og vold, psykologi og kontekst.",
+      "cta": "Se"
+    },
+    "en": {
+      "dateDisplay": "JAN 2025",
+      "typeLabel": "Video interview",
+      "title": "On Children and Violence: Psychology and Context",
+      "summary": "Conversation with Akerselvapsykologene on children and violence, psychology, and context.",
+      "cta": "Watch"
     }
   },
   {
