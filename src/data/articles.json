@@ -230,6 +230,29 @@
     }
   },
   {
+    "id": "hverdagspsyken-vold-barn-psyken-2025",
+    "isoDate": "2025-10-05",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "Hverdagspsyken",
+    "url": "https://podcasts.apple.com/no/podcast/vold-barn-og-psyken-m-zemir-popovac/id1447425293?i=1000730340824",
+    "nb": {
+      "dateDisplay": "OKT 2025",
+      "typeLabel": "Podkast",
+      "title": "Vold, barn og psyken",
+      "summary": "Podkastsamtale om voldens natur og psykologi hos barn og unge, traumer og sinne som mestringsstrategi.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "OCT 2025",
+      "typeLabel": "Podcast",
+      "title": "Violence, Children, and the Psyche",
+      "summary": "Podcast conversation on the nature and psychology of violence in children and youth, trauma, and anger as a coping mechanism.",
+      "cta": "Listen"
+    }
+  },
+  {
     "id": "utdanningsforskning-hvorfor-blir-barn-voldelige",
     "isoDate": "2025-09-21",
     "year": 2025,

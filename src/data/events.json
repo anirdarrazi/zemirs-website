@@ -88,6 +88,28 @@
     }
   },
   {
+    "id": "oslo-ous-nrapp-faglunsj-2026",
+    "status": "past",
+    "isoDate": "2026-12-09",
+    "url": "https://www.oslo-universitetssykehus.no/fag-og-forskning/nasjonale-og-regionale-tjenester/nrapp/arrangementer/faglunsj-med-nrapp/veiledning-tverrfaglige-team/",
+    "nb": {
+      "dayNum": "09",
+      "monthYear": "DES 2026",
+      "city": "Oslo / Digitalt",
+      "title": "Faglunsj: Fra avmakt til samspill – Veiledning for tverrfaglige team",
+      "venue": "Oslo universitetssykehus · NRAPP",
+      "cta": "Program"
+    },
+    "en": {
+      "dayNum": "09",
+      "monthYear": "DEC 2026",
+      "city": "Oslo / Online",
+      "title": "Seminar: From Powerlessness to Interaction — Multidisciplinary Supervision",
+      "venue": "Oslo University Hospital · NRAPP",
+      "cta": "Details"
+    }
+  },
+  {
     "id": "oslo-irn-konferanse-2026",
     "status": "past",
     "isoDate": "2026-11-28",
