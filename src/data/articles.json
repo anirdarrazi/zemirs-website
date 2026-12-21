@@ -23,6 +23,29 @@
     }
   },
   {
+    "id": "litteraturhuset-trondheim-ungdomskriminalitet-2026",
+    "isoDate": "2026-11-26",
+    "year": 2026,
+    "category": "interview",
+    "featured": false,
+    "publication": "Litteraturhuset i Trondheim",
+    "url": "https://litteraturhusetitrondheim.no/studio/prisvinner-zemir-popovac-ungdomskriminalitet-veier-inn-og-veier-ut/",
+    "nb": {
+      "dateDisplay": "NOV 2026",
+      "typeLabel": "Podkast",
+      "title": "Prisvinner Zemir Popovac: Ungdomskriminalitet – veier inn og veier ut",
+      "summary": "Podkastopptak av boksamtale med Sarmed Saify om Ungdomskriminalitet, forebygging, straff og muligheter for endring.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "NOV 2026",
+      "typeLabel": "Podcast",
+      "title": "Youth Crime — Ways In and Ways Out",
+      "summary": "Podcast recording of a book talk with Sarmed Saify on Youth Crime, prevention, punishment, and pathways out.",
+      "cta": "Listen"
+    }
+  },
+  {
     "id": "nrk-ekko-nar-eit-hei-kan-redde-liv-2026",
     "isoDate": "2026-11-25",
     "year": 2026,
@@ -111,6 +134,29 @@
       "typeLabel": "Essay",
       "title": "Parents Without Authority",
       "summary": "On validating children’s emotions without surrendering calm, trustworthy adult authority.",
+      "cta": "Read"
+    }
+  },
+  {
+    "id": "oslobodjenje-ambassade-oslo-2026",
+    "isoDate": "2026-11-20",
+    "year": 2026,
+    "category": "interview",
+    "featured": false,
+    "publication": "Oslobođenje",
+    "url": "https://www.oslobodjenje.ba/dijaspora/nagradeni-mostarski-psiholog-u-oslu-o-tome-sta-mlade-uvodi-u-kriminal/",
+    "nb": {
+      "dateDisplay": "NOV 2026",
+      "typeLabel": "Presse · BS",
+      "title": "Prisvinner Zemir Popovac i Oslo om hva som fører unge inn i kriminalitet",
+      "summary": "Bosniskspråklig reportasje fra boksamtalen ved Bosnia-Hercegovinas ambassade i Oslo om Ungdomskriminalitet og Åse Gruda Skard-prisen.",
+      "cta": "Les"
+    },
+    "en": {
+      "dateDisplay": "NOV 2026",
+      "typeLabel": "Press · BS",
+      "title": "Award-Winning Psychologist in Oslo on What Draws Youth Into Crime",
+      "summary": "Bosnian-language report from the book talk at the Embassy of Bosnia and Herzegovina in Oslo on Youth Crime and the Åse Gruda Skard Prize.",
       "cta": "Read"
     }
   },
@@ -644,6 +690,29 @@
     }
   },
   {
+    "id": "atlaspodden-postmigrasjonsvansker-2024",
+    "isoDate": "2024-02-14",
+    "year": 2024,
+    "category": "interview",
+    "featured": false,
+    "publication": "Atlaspodden",
+    "url": "https://rss.com/podcasts/atlaspodden/1334751/",
+    "nb": {
+      "dateDisplay": "FEB 2024",
+      "typeLabel": "Podkast",
+      "title": "E1: Postmigrasjonsvansker med Zemir Popovac",
+      "summary": "Samtale om veiledning av nyankomne familier, tap av identitet, ressurser og betydningen av sosialt nettverk.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "FEB 2024",
+      "typeLabel": "Podcast",
+      "title": "E1: Post-Migration Difficulties With Zemir Popovac",
+      "summary": "Conversation on supporting newly arrived families, identity loss, resources, and the role of social networks.",
+      "cta": "Listen"
+    }
+  },
+  {
     "id": "shame-reevaluated",
     "isoDate": "2022-10-21",
     "year": 2022,
@@ -713,6 +782,29 @@
     }
   },
   {
+    "id": "sinnrik-kulturbevisste-terapeuten-2021",
+    "isoDate": "2021-11-11",
+    "year": 2021,
+    "category": "interview",
+    "featured": false,
+    "publication": "Sinnrik",
+    "url": "https://podcasts.apple.com/cy/podcast/5-den-kulturbevisste-terapeuten/id1590314412?i=1000541463283",
+    "nb": {
+      "dateDisplay": "NOV 2021",
+      "typeLabel": "Podkast",
+      "title": "#5: Den kulturbevisste terapeuten",
+      "summary": "Samtale med Akiah Ottesen om makt, kultur og terapeuters egne blindsoner i terapirommet.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "NOV 2021",
+      "typeLabel": "Podcast",
+      "title": "#5: The Culturally Aware Therapist",
+      "summary": "Conversation with Akiah Ottesen on power, culture, and therapists’ own blind spots in the therapy room.",
+      "cta": "Listen"
+    }
+  },
+  {
     "id": "innvandrerhelse-og-postmigrasjonsvansker",
     "isoDate": "2020-11-25",
     "year": 2020,
@@ -733,6 +825,29 @@
       "title": "Migrant Health and Post-Migration Living Difficulties",
       "summary": "Peer-reviewed article on identity loss, social roles, and mental health after resettlement in Norway.",
       "cta": "Read"
+    }
+  },
+  {
+    "id": "pia-og-psyken-hat-avmakt-revitalisering-2020",
+    "isoDate": "2020-09-25",
+    "year": 2020,
+    "category": "interview",
+    "featured": false,
+    "publication": "Pia og psyken",
+    "url": "https://lytte.radioplay.no/9281295",
+    "nb": {
+      "dateDisplay": "SEP 2020",
+      "typeLabel": "Podkast",
+      "title": "#176: Om hat, avmakt og revitalisering",
+      "summary": "Samtale om følelser, egne krigs- og flukterfaringer og hvorfor man lett undervurderer egne traumer.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "SEP 2020",
+      "typeLabel": "Podcast",
+      "title": "#176: On Hate, Powerlessness, and Revitalization",
+      "summary": "Conversation on emotions, war and refugee experiences, and why people often underestimate their own trauma.",
+      "cta": "Listen"
     }
   },
   {
