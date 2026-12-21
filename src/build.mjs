@@ -195,6 +195,12 @@ function renderDocument({ lang, title, description, canonicalPath, nbPath, enPat
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PR4NXM7Z"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
   <title>${escapeHtml(title)}</title>
   <meta name="description" content="${escapeHtml(description)}" />
   ${noindex ? '<meta name="robots" content="noindex, follow" />' : ''}
