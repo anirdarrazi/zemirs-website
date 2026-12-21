@@ -198,6 +198,28 @@
     }
   },
   {
+    "id": "oslo-preporod-ambassade-2026",
+    "status": "past",
+    "isoDate": "2026-11-19",
+    "url": "https://izbih.no/2026/11/16/zemir-popovac-ungdomskriminalitet-veier-inn-og-veier-ut/",
+    "nb": {
+      "dayNum": "19",
+      "monthYear": "NOV 2026",
+      "city": "Oslo",
+      "title": "Boklansering: Ungdomskriminalitet (bosnisk)",
+      "venue": "Bosnia-Hercegovinas ambassade · Preporod, med Tarik Ljevo",
+      "cta": "Program"
+    },
+    "en": {
+      "dayNum": "19",
+      "monthYear": "NOV 2026",
+      "city": "Oslo",
+      "title": "Book Talk: Youth Crime (Bosnian)",
+      "venue": "Embassy of Bosnia and Herzegovina · Preporod, with Tarik Ljevo",
+      "cta": "Details"
+    }
+  },
+  {
     "id": "stavanger-skolemotet-2026",
     "status": "past",
     "isoDate": "2026-11-13",
