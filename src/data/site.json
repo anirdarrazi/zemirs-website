@@ -155,6 +155,35 @@
         { "title": "ARK Bokhandel", "url": "https://www.ark.no/forfattere/zemir-popovac" }
       ]
     },
+    "pagination": {
+      "label": "Sidenavigering",
+      "previous": "Forrige",
+      "next": "Neste",
+      "page": "Side",
+      "status": "Side {current} av {total}"
+    },
+    "searchPage": {
+      "navLabel": "Søk",
+      "pageTitle": "Søk — Zemir Popovac",
+      "pageDescription": "Søk i bøker, artikler, podkaster, intervjuer og arrangementer med Zemir Popovac.",
+      "eyebrow": "Søk",
+      "title": "Søk på nettstedet",
+      "lead": "Finn bøker, artikler, podkastepisoder, intervjuer, arrangementer og foredragstemaer.",
+      "inputLabel": "Søk på nettstedet",
+      "placeholder": "Skriv for eksempel «vold», «NRK» eller «2025» …",
+      "submit": "Søk",
+      "prompt": "Skriv inn et søkeord for å se treff fra hele nettstedet.",
+      "resultsOne": "1 treff for «{query}»",
+      "resultsMany": "{count} treff for «{query}»",
+      "empty": "Ingen treff for «{query}». Prøv et annet ord, eller se hele artikkelarkivet.",
+      "noscript": "Søket krever JavaScript. Se artikkelarkivet eller forsiden i stedet.",
+      "types": {
+        "book": "Bok",
+        "event": "Arrangement",
+        "upcomingEvent": "Kommende arrangement",
+        "topic": "Foredragstema"
+      }
+    },
     "footer": {
       "copyright": "© 2026 Zemir Popovac",
       "backToTop": "Til toppen ↑"
@@ -300,6 +329,35 @@
         { "title": "Norli", "url": "https://www.norli.no/forfatter/zemir-popovac" },
         { "title": "ARK Bokhandel", "url": "https://www.ark.no/forfattere/zemir-popovac" }
       ]
+    },
+    "pagination": {
+      "label": "Pagination",
+      "previous": "Previous",
+      "next": "Next",
+      "page": "Page",
+      "status": "Page {current} of {total}"
+    },
+    "searchPage": {
+      "navLabel": "Search",
+      "pageTitle": "Search — Zemir Popovac",
+      "pageDescription": "Search books, articles, podcasts, interviews, and events with Zemir Popovac.",
+      "eyebrow": "Search",
+      "title": "Search the site",
+      "lead": "Find books, articles, podcast episodes, interviews, events, and speaking topics.",
+      "inputLabel": "Search the site",
+      "placeholder": "Try “violence”, “NRK” or “2025” …",
+      "submit": "Search",
+      "prompt": "Type a search term to see results from across the site.",
+      "resultsOne": "1 result for “{query}”",
+      "resultsMany": "{count} results for “{query}”",
+      "empty": "No results for “{query}”. Try another word, or browse the full article archive.",
+      "noscript": "Search requires JavaScript. Browse the article archive or the homepage instead.",
+      "types": {
+        "book": "Book",
+        "event": "Event",
+        "upcomingEvent": "Upcoming event",
+        "topic": "Speaking topic"
+      }
     },
     "footer": {
       "copyright": "© 2026 Zemir Popovac",

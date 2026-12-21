@@ -10,6 +10,8 @@ Bilingual (**Norwegian Bokmål** & **English**) static website and **Nordlys & P
 | `/artikler/` | Norwegian (`nb`) | Full filterable Article Archive (essays, op-eds, journal articles, and press interviews) |
 | `/en/` | English (`en`) | Full English edition |
 | `/en/articles/` | English (`en`) | Full English Article Archive |
+| `/sok/` | Norwegian (`nb`) | Site search across books, articles, podcasts, events and speaking topics |
+| `/en/search/` | English (`en`) | English site search |
 
 Design system tokens and guidelines are kept internally in [`DESIGN_SYSTEM.md`](./DESIGN_SYSTEM.md) and [`design-system/tokens.json`](./design-system/tokens.json) and are not published as public routes.
 
@@ -38,6 +40,8 @@ Design system tokens and guidelines are kept internally in [`DESIGN_SYSTEM.md`](
 - **Add or update a book**: Edit `src/data/books.json` (both `nb` and `en` fields plus `retailers` URLs).
 - **Add or update an event**: Edit `src/data/events.json` (`status: "upcoming"` or `"past"`).
 - **Update bio or copy**: Edit `src/data/site.json`.
+
+New content shows up in the site search automatically: the build inlines a search index in `/sok/` and `/en/search/`. Long lists are paginated in the browser (article archive 10 per page, podcast and events 6, search results 10); change `PAGE_SIZE` in `src/build.mjs` to adjust.
 
 Push to `main` on GitHub and GitHub Actions will automatically build (`npm run build`), type-check, and deploy (`npx wrangler deploy`) the updated site to `https://zemirpopovac.com/`.
 

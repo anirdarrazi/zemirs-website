@@ -75,6 +75,7 @@ const icons = {
   calendar: 'M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2ZM7 3v4m10-4v4M3 10h18',
   pin: 'M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z',
   headphones: 'M3 18v-6a9 9 0 0 1 18 0v6M3 18a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3v5Zm18 0a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3v5Z',
+  search: 'M17 11a6 6 0 1 1-12 0 6 6 0 1 1 12 0ZM15.5 15.5 20 20',
 };
 
 function icon(name, size = 18) {
@@ -94,12 +95,21 @@ const sectionIds = {
   en: { books: 'books', articles: 'articles', podcast: 'podcast', events: 'events', speaking: 'speaking', about: 'about' },
 };
 
+const paths = {
+  nb: { home: '/', articles: '/artikler/', search: '/sok/' },
+  en: { home: '/en/', articles: '/en/articles/', search: '/en/search/' },
+};
+
+// Items per page in paginated lists (archive, podcast, events, search results).
+const PAGE_SIZE = { articles: 10, podcast: 6, events: 6, search: 10 };
+
 // Podcast episodes live in articles.json alongside other media; they are identified by type label.
 const isPodcast = (item) => item.en.typeLabel === 'Podcast';
 const podcasts = articles.filter(isPodcast);
 
 function renderHeader(lang, { nbPath, enPath, activeNav }) {
   const t = site[lang];
+  const onSearchPage = activeNav === 'search';
   const homeHref = lang === 'nb' ? '/' : '/en/';
   const links = Object.entries(sectionIds[lang]).map(([key, id]) => {
     const current = key === activeNav;
@@ -130,11 +140,17 @@ function renderHeader(lang, { nbPath, enPath, activeNav }) {
         </ul>
       </nav>
 
-      <div class="lang-toggle" role="group" aria-label="${lang === 'nb' ? 'Velg språk' : 'Choose language'}">
-        ${icon('globe')}
-        <a id="lang-switch-nb" href="${nbPath}" hreflang="nb" lang="nb" aria-label="NO — Norsk" ${lang === 'nb' ? 'aria-current="true"' : ''}>NO</a>
-        <span class="lang-toggle__sep" aria-hidden="true">/</span>
-        <a id="lang-switch-en" href="${enPath}" hreflang="en" lang="en" aria-label="EN — English" ${lang === 'en' ? 'aria-current="true"' : ''}>EN</a>
+      <div class="site-header__tools">
+        <a id="header-search-link" class="header-search${onSearchPage ? ' is-active' : ''}" href="${paths[lang].search}"
+          aria-label="${escapeHtml(t.searchPage.inputLabel)}" title="${escapeHtml(t.searchPage.navLabel)}"${onSearchPage ? ' aria-current="page"' : ''}>
+          ${icon('search', 20)}
+        </a>
+        <div class="lang-toggle" role="group" aria-label="${lang === 'nb' ? 'Velg språk' : 'Choose language'}">
+          ${icon('globe')}
+          <a id="lang-switch-nb" href="${nbPath}" hreflang="nb" lang="nb" aria-label="NO — Norsk" ${lang === 'nb' ? 'aria-current="true"' : ''}>NO</a>
+          <span class="lang-toggle__sep" aria-hidden="true">/</span>
+          <a id="lang-switch-en" href="${enPath}" hreflang="en" lang="en" aria-label="EN — English" ${lang === 'en' ? 'aria-current="true"' : ''}>EN</a>
+        </div>
       </div>
     </div>
   </header>`;
@@ -148,6 +164,7 @@ function renderFooter(lang, { nbPath = '/', enPath = '/en/' } = {}) {
     const href = key === 'articles' ? articlesHref : `${homeHref}#${id}`;
     return `<li><a href="${href}">${escapeHtml(t.nav[key])}</a></li>`;
   });
+  footerLinks.push(`<li><a href="${paths[lang].search}">${escapeHtml(t.searchPage.navLabel)}</a></li>`);
 
   return `
   <footer class="site-footer">
@@ -171,7 +188,7 @@ function renderFooter(lang, { nbPath = '/', enPath = '/en/' } = {}) {
   </footer>`;
 }
 
-function renderDocument({ lang, title, description, canonicalPath, nbPath, enPath, activeNav = '', jsonLd, bodyHtml }) {
+function renderDocument({ lang, title, description, canonicalPath, nbPath, enPath, activeNav = '', jsonLd, bodyHtml, noindex = false }) {
   const t = site[lang];
   return `<!DOCTYPE html>
 <html lang="${lang}">
@@ -180,6 +197,7 @@ function renderDocument({ lang, title, description, canonicalPath, nbPath, enPat
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>${escapeHtml(title)}</title>
   <meta name="description" content="${escapeHtml(description)}" />
+  ${noindex ? '<meta name="robots" content="noindex, follow" />' : ''}
   <link rel="icon" href="/favicon.svg?v=${faviconVer}" type="image/svg+xml" />
   <link rel="canonical" href="${SITE_ORIGIN}${canonicalPath}" />
   <link rel="alternate" hreflang="nb" href="${SITE_ORIGIN}${nbPath}" />
@@ -199,7 +217,7 @@ function renderDocument({ lang, title, description, canonicalPath, nbPath, enPat
   <link rel="stylesheet" href="/styles/components.css?v=${cssVer.components}" />
   ${jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd)}</script>` : ''}
 </head>
-<body id="top">
+<body id="top" data-pagination="${escapeHtml(JSON.stringify(t.pagination))}">
   <a class="skip-link" href="#main-content">${escapeHtml(t.skipToContent)}</a>
   ${renderHeader(lang, { nbPath, enPath, activeNav })}
   <div class="nav-backdrop" id="nav-backdrop" hidden></div>
@@ -493,7 +511,7 @@ function renderHomePage(lang) {
           <span class="section-header__meta">${icon('headphones', 16)} ${podcasts.length} ${escapeHtml(t.podcastSection.countSuffix)}</span>
         </div>
 
-        <div class="articles-table podcast-list">
+        <div class="articles-table podcast-list" id="podcast-list" data-paginate="${PAGE_SIZE.podcast}">
           ${podcasts.map((item) => renderArticleRow(item, lang, { showSummary: true, filterable: false })).join('')}
         </div>
       </div>
@@ -520,7 +538,7 @@ function renderHomePage(lang) {
           </div>
         </div>
 
-        <div class="events-table" id="events-list">
+        <div class="events-table" id="events-list" data-paginate="${PAGE_SIZE.events}">
           ${eventsHtml}
         </div>
         <p id="events-empty-state" class="empty-state" role="status" hidden>
@@ -709,7 +727,7 @@ function renderArticlesPage(lang) {
           ${escapeHtml(a.showingPrefix)} ${articles.length} ${escapeHtml(a.showingOf)} ${articles.length}
         </p>
 
-        <div class="archive-groups" id="articles-list">
+        <div class="archive-groups" id="articles-list" data-paginate="${PAGE_SIZE.articles}">
           ${articlesGroupsHtml}
         </div>
 
@@ -755,6 +773,159 @@ function renderArticlesPage(lang) {
     activeNav: 'articles',
     jsonLd,
     bodyHtml
+  });
+}
+
+// Everything the site search can find, in one language. Kept small: it is inlined in the search page.
+function buildSearchIndex(lang) {
+  const t = site[lang];
+  const s = t.searchPage;
+  const anchors = sectionIds[lang];
+  const home = paths[lang].home;
+  const other = lang === 'nb' ? 'en' : 'nb';
+  const entries = [];
+
+  for (const book of books) {
+    const b = book[lang];
+    entries.push({
+      type: s.types.book,
+      title: b.translatedTitle || b.title,
+      meta: `${book.publisher} · ${book.year}`,
+      summary: b.summary,
+      url: `${home}#book-${book.id}`,
+      date: book.releaseDate,
+      boost: 2, // books are the main work: list them first among equally good matches
+      keywords: [book.nb.title, book.nb.subtitle, book.en.translatedTitle, book.isbn].filter(Boolean).join(' '),
+    });
+  }
+
+  for (const item of articles) {
+    const a = item[lang];
+    entries.push({
+      type: a.typeLabel,
+      title: a.title,
+      meta: `${item.publication} · ${a.dateDisplay}`,
+      summary: a.summary || '',
+      url: lang === 'en' && item.urlEn ? item.urlEn : item.url,
+      external: true,
+      date: item.isoDate,
+      keywords: [item[other].title, item[other].typeLabel, String(item.year), t.articlesSection.filters[item.category]]
+        .filter(Boolean)
+        .join(' '),
+    });
+  }
+
+  for (const ev of events) {
+    const e = ev[lang];
+    entries.push({
+      type: ev.status === 'upcoming' ? s.types.upcomingEvent : s.types.event,
+      title: e.title,
+      meta: `${e.dayNum} ${e.monthYear} · ${e.city}`,
+      summary: e.venue,
+      url: ev.url,
+      external: true,
+      date: ev.isoDate,
+      keywords: [ev[other].title, ev[other].venue, ev.isoDate.slice(0, 4)].join(' '),
+    });
+  }
+
+  for (const topic of t.speakingSection.topics) {
+    entries.push({
+      type: s.types.topic,
+      title: topic.title,
+      meta: t.speakingSection.title,
+      summary: topic.desc,
+      url: `${home}#${anchors.speaking}`,
+      keywords: t.nav.speaking,
+    });
+  }
+
+  entries.push({
+    type: t.nav.about,
+    title: t.aboutSection.title,
+    meta: t.aboutSection.eyebrow,
+    summary: t.aboutSection.paragraphs[0],
+    url: `${home}#${anchors.about}`,
+    keywords: [
+      ...t.aboutSection.paragraphs.slice(1),
+      t.aboutSection.award.title,
+      ...t.aboutSection.credentials.map((c) => c.value),
+    ].join(' '),
+  });
+
+  return entries;
+}
+
+function renderSearchPage(lang) {
+  const t = site[lang];
+  const s = t.searchPage;
+  const searchPath = paths[lang].search;
+  // "<" is escaped so no index text can close the script element early.
+  const indexJson = JSON.stringify(buildSearchIndex(lang)).replace(/</g, '\\u003c');
+
+  const bodyHtml = `
+    <section class="archive-hero">
+      <div class="container archive-hero__inner">
+        <a class="archive-back" href="${paths[lang].home}">${escapeHtml(t.articlesSection.backHomeLabel)}</a>
+        <span class="eyebrow">${escapeHtml(s.eyebrow)}</span>
+        <h1>${escapeHtml(s.title)}</h1>
+        <p class="lead archive-hero__lead">${escapeHtml(s.lead)}</p>
+      </div>
+    </section>
+
+    <section class="section archive-body" aria-label="${escapeHtml(s.title)}">
+      <div class="container">
+        <form class="site-search" role="search" action="${searchPath}" method="get" data-site-search
+          data-msg-prompt="${escapeHtml(s.prompt)}"
+          data-msg-one="${escapeHtml(s.resultsOne)}"
+          data-msg-many="${escapeHtml(s.resultsMany)}"
+          data-msg-empty="${escapeHtml(s.empty)}">
+          <div class="archive-search-wrap site-search__field">
+            ${icon('search', 16)}
+            <label class="sr-only" for="site-search-input">${escapeHtml(s.inputLabel)}</label>
+            <input
+              type="search"
+              id="site-search-input"
+              name="q"
+              class="archive-search"
+              placeholder="${escapeHtml(s.placeholder)}"
+              autocomplete="off"
+              enterkeyhint="search"
+            />
+          </div>
+          <button type="submit" class="btn-editorial site-search__submit">${escapeHtml(s.submit)}</button>
+        </form>
+
+        <noscript>
+          <p class="empty-state">${escapeHtml(s.noscript)}
+            <a href="${paths[lang].articles}">${escapeHtml(t.articlesSection.archiveTitle)}</a></p>
+        </noscript>
+
+        <p class="archive-count-line" id="search-status" aria-live="polite"></p>
+
+        <div class="articles-table search-results" id="search-results" data-paginate="${PAGE_SIZE.search}" hidden></div>
+
+        <p class="site-search__archive-link" id="search-archive-link" hidden>
+          <a class="link-editorial" href="${paths[lang].articles}">
+            <span>${escapeHtml(t.articlesSection.viewAllLabel)} (${articles.length})</span> ${icon('arrow')}
+          </a>
+        </p>
+      </div>
+    </section>
+    <script type="application/json" id="search-index">${indexJson}</script>
+    <template id="search-icons">${icon('external', 16)}${icon('arrow', 16)}</template>
+  `;
+
+  return renderDocument({
+    lang,
+    title: s.pageTitle,
+    description: s.pageDescription,
+    canonicalPath: searchPath,
+    nbPath: paths.nb.search,
+    enPath: paths.en.search,
+    activeNav: 'search',
+    noindex: true,
+    bodyHtml,
   });
 }
 
@@ -817,7 +988,9 @@ writeHtml('index.html', renderHomePage('nb'));
 writeHtml('artikler/index.html', renderArticlesPage('nb'));
 writeHtml('en/index.html', renderHomePage('en'));
 writeHtml('en/articles/index.html', renderArticlesPage('en'));
+writeHtml('sok/index.html', renderSearchPage('nb'));
+writeHtml('en/search/index.html', renderSearchPage('en'));
 writeHtml('404.html', renderNotFoundPage());
 writeHtml('sitemap.xml', buildSitemap());
 
-console.log('Built static site to dist/: /, /artikler/, /en/, /en/articles/, /404.html, /sitemap.xml');
+console.log('Built static site to dist/: /, /artikler/, /sok/, /en/, /en/articles/, /en/search/, /404.html, /sitemap.xml');

@@ -27,6 +27,10 @@
       "/en/",
       "/en/articles",
       "/en/articles/",
+      "/sok",
+      "/sok/",
+      "/en/search",
+      "/en/search/",
       "/no",
       "/no/*",
       "/api/*"

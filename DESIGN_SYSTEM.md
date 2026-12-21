@@ -32,4 +32,6 @@ The values in [tokens.json](design-system/tokens.json) correspond to the [CSS cu
 - Preserve the skip link, focus indicators, semantic headings, visible labels and reduced-motion behavior.
 - When upcoming events exist, the enhanced calendar lists the next event first. Older appearances remain in the past and all views. Keep the source JSON newest first.
 - Archive search combines with category selection. Reset restores all years and returns focus to search.
-- Without JavaScript, the links, navigation and book disclosures still work. Show all articles and events and hide filtering controls.
+- Long lists (article archive, podcast, events, search results) are paginated. Pagination applies after filters and search, resets to page 1 when they change, and moves focus to the top of the list on page change. Year headings show only for years on the current page.
+- Site search lives at `/sok/` and `/en/search/`, reached from the search icon in the masthead. Every query word must match; title matches rank first, then newest. The query is kept in the URL and when switching language.
+- Without JavaScript, the links, navigation and book disclosures still work. Show all articles and events (no pagination) and hide filtering controls. Search requires JavaScript and says so.

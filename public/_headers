@@ -10,6 +10,9 @@
 /artikler/*
   Content-Language: nb
 
+/sok/*
+  Content-Language: nb
+
 /en/*
   Content-Language: en
 
