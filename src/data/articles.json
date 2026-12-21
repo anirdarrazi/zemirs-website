@@ -276,6 +276,29 @@
     }
   },
   {
+    "id": "litteraturhuset-trondheim-barn-som-utover-vold-2026",
+    "isoDate": "2026-05-20",
+    "year": 2026,
+    "category": "interview",
+    "featured": false,
+    "publication": "Litteraturhuset i Trondheim",
+    "url": "https://podcasts.apple.com/us/podcast/barn-som-ut%C3%B8ver-vold-med-zemir-popovac/id1291777658?i=1000768928988",
+    "nb": {
+      "dateDisplay": "MAI 2026",
+      "typeLabel": "Podkast",
+      "title": "Barn som utøver vold – foredrag",
+      "summary": "Podkastopptak fra Litteraturhuset i Trondheim om boken Barn som utøver vold, årsaksmekanismer og forebygging.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "MAY 2026",
+      "typeLabel": "Podcast",
+      "title": "Children Who Use Violence — Public Lecture",
+      "summary": "Podcast recording from Litteraturhuset i Trondheim on Children Who Use Violence, underlying drivers, and prevention.",
+      "cta": "Listen"
+    }
+  },
+  {
     "id": "fodt-sann-eller-blitt-sann",
     "isoDate": "2026-02-01",
     "year": 2026,
@@ -621,6 +644,52 @@
     }
   },
   {
+    "id": "rbup-frustrasjonens-betydning-2024",
+    "isoDate": "2024-09-27",
+    "year": 2024,
+    "category": "interview",
+    "featured": false,
+    "publication": "RBUP Øst og Sør",
+    "url": "https://www.youtube.com/watch?v=_9FShYHvvNA",
+    "nb": {
+      "dateDisplay": "SEP 2024",
+      "typeLabel": "Video",
+      "title": "Frustrasjonens betydning for god følelsesutvikling",
+      "summary": "Kort fagfilm i RBUPs serie om følelser og psykisk helse om validering, frustrasjon og grensesetting.",
+      "cta": "Se"
+    },
+    "en": {
+      "dateDisplay": "SEP 2024",
+      "typeLabel": "Video",
+      "title": "The Role of Frustration in Healthy Emotional Development",
+      "summary": "Short educational film in RBUP’s series on emotions and mental health about validation, frustration, and boundaries.",
+      "cta": "Watch"
+    }
+  },
+  {
+    "id": "tango-med-tenaringer-frustrasjon-2024",
+    "isoDate": "2024-09-11",
+    "year": 2024,
+    "category": "interview",
+    "featured": false,
+    "publication": "Tango med tenåringer",
+    "url": "https://podcasts.apple.com/no/podcast/32-hva-er-bra-med-frustrasjon-tango-med-zemir-popovac/id1623369426?i=1000669235631&l=nb",
+    "nb": {
+      "dateDisplay": "SEP 2024",
+      "typeLabel": "Podkast",
+      "title": "#32: Hva er bra med frustrasjon?",
+      "summary": "Samtale med Jon Auby og Lars Christian Vold om når frustrasjon skaper vekst fremfor overveldelse hos barn.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "SEP 2024",
+      "typeLabel": "Podcast",
+      "title": "#32: What Is Good About Frustration?",
+      "summary": "Conversation with Jon Auby and Lars Christian Vold on when frustration fosters growth rather than overwhelm in children.",
+      "cta": "Listen"
+    }
+  },
+  {
     "id": "frustrasjon-som-betingelse-for-vekst",
     "isoDate": "2024-09-03",
     "year": 2024,
@@ -847,6 +916,29 @@
       "typeLabel": "Podcast",
       "title": "#176: On Hate, Powerlessness, and Revitalization",
       "summary": "Conversation on emotions, war and refugee experiences, and why people often underestimate their own trauma.",
+      "cta": "Listen"
+    }
+  },
+  {
+    "id": "hverdagspsyken-innvandrerhelse-utenforskap-2020",
+    "isoDate": "2020-07-13",
+    "year": 2020,
+    "category": "interview",
+    "featured": false,
+    "publication": "Hverdagspsyken",
+    "url": "https://podcasts.apple.com/us/podcast/innvandrerhelse-og-utenforskap-m-zemir/id1447425293?i=1000484582225",
+    "nb": {
+      "dateDisplay": "JUL 2020",
+      "typeLabel": "Podkast",
+      "title": "Innvandrerhelse og utenforskap",
+      "summary": "Podkastepisode (S2E30) om innvandrerhelse og utenforskap med The Human Aspect.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "JUL 2020",
+      "typeLabel": "Podcast",
+      "title": "Migrant Health and Social Exclusion",
+      "summary": "Podcast episode (S2E30) on migrant health and social exclusion with The Human Aspect.",
       "cta": "Listen"
     }
   },
