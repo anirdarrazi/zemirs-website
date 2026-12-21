@@ -444,7 +444,7 @@ function renderHomePage(lang) {
         </div>
 
         <figure class="hero__portrait">
-          <img fetchpriority="high" src="/images/zemir-popovac.webp?v=${portraitVer}" alt="${escapeHtml(t.hero.imageAlt)}" width="1240" height="1134" />
+          <img fetchpriority="high" src="/images/zemir-popovac.webp?v=${portraitVer}" alt="${escapeHtml(t.hero.imageAlt)}" width="720" height="1080" />
         </figure>
       </div>
     </section>

@@ -58,6 +58,7 @@
 .hero__grid {
   display: grid;
   grid-template-columns: 53% 47%;
+  min-height: 33vw;
   align-items: center;
 }
 
@@ -68,16 +69,19 @@
 }
 
 .hero__portrait {
-  align-self: end;
-  position: relative;
-  width: min(106%, 37rem);
-  justify-self: center;
-  padding-top: 1rem;
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 44%;
+  margin: 0;
   pointer-events: none;
 }
 
 .hero__portrait img {
+  display: block;
   width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 30%;
 }
 
 .hero__actions {
@@ -112,10 +116,17 @@
 
 @media (max-width: 760px) {
   .container { width: calc(100% - 2.5rem); }
-  .hero__grid { grid-template-columns: 1fr; text-align: center; }
+  .hero__grid { grid-template-columns: minmax(0, 1fr); text-align: center; }
   .hero__copy { padding-block: 2.5rem 1.75rem; }
   .hero__actions { justify-content: center; gap: 0.625rem; }
-  .hero__portrait { width: min(110%, 28rem); padding-top: 0; }
+  .hero__portrait {
+    position: relative;
+    inset: auto;
+    width: calc(100% + 2.5rem);
+    margin-inline: -1.25rem;
+    aspect-ratio: 6 / 5;
+  }
+  .hero__portrait img { position: absolute; inset: 0; }
   .section { padding-block: 2.5rem; }
   .not-found { text-align: center; }
 }
