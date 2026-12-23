@@ -835,13 +835,15 @@ function renderArticlePage(article, lang) {
       : '',
     via ? `${escapeHtml(t.via)} <a href="${escapeHtml(via.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(via.name)}</a>.` : '',
     permission === 'publisher' ? escapeHtml(t.withPermission) : '',
-    isTranslation
-      ? `${escapeHtml(t.translated.replace('{language}', language))}${
-          originalLang === 'nb' ? ` <a href="${articlePath(article, 'nb')}" hreflang="nb">${escapeHtml(t.readInOriginalLanguage)}</a>.` : ''
-        }`
-      : '',
     textLang !== lang ? escapeHtml(t.notTranslated.replace('{language}', language)) : '',
   ].filter(Boolean);
+
+  // Our own translations are made with AI, so every one of them carries this disclaimer above and below the text.
+  const aiDisclaimer = isTranslation
+    ? `<p class="ai-disclaimer"><strong>${escapeHtml(t.aiTranslationLabel)}</strong> ${escapeHtml(t.aiTranslation.replace('{language}', language))}${
+        originalLang === 'nb' ? ` <a href="${articlePath(article, 'nb')}" hreflang="nb">${escapeHtml(t.readInOriginalLanguage)}</a>.` : ''
+      }</p>`
+    : '';
 
   const bodyHtml = `
     <article>
@@ -860,6 +862,7 @@ function renderArticlePage(article, lang) {
             <div>
               <p><strong>${escapeHtml(t.publishedIn)}</strong> ${published}.</p>
               ${notes.length > 0 ? `<p>${notes.join(' ')}</p>` : ''}
+              ${aiDisclaimer}
             </div>
             <a class="btn-editorial" id="article-source-link" href="${escapeHtml(original)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t.readOriginal)} ${icon('external', 16)}</a>
           </aside>
@@ -869,6 +872,7 @@ function renderArticlePage(article, lang) {
           </div>
 
           <footer class="article-footer">
+            ${aiDisclaimer}
             <p>${escapeHtml(t.sourceLabel)}: ${escapeHtml(byline)}, <cite lang="${originalLang}">${escapeHtml(originalTitle)}</cite>, ${published}. <a href="${escapeHtml(original)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t.readOriginal)}</a></p>
             <a class="link-editorial" href="${paths[lang].articles}">${escapeHtml(t.backLabel)}</a>
           </footer>

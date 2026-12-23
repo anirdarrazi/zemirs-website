@@ -64,7 +64,7 @@ Articles can be republished in full on this site, always with author, publicatio
 - `permission`: `"author"` for Zemir's own texts, `"publisher"` when the publisher has agreed. **Never add `mirror` without a confirmed permission for that article.** The scheduled content sync must not add it; new articles link out until the owner confirms.
 - The text goes in `src/content/articles/<id>.<originalLang>.md`, word for word as published. Leave out photos: they usually have separate rights. A first paragraph in bold is shown as the standfirst.
 - Optional: `originalTitle` (required if the original is neither Norwegian nor English), `authorType: "Organization"`, and `via` (`name`, `url`) if the text was taken from somewhere other than `url`.
-- **Translations**: add `<id>.en.md` (or `.nb.md`). Without one, the page shows the original text and says so. Translations must be approved by the owner before they are merged.
+- **Translations**: add `<id>.en.md` (or `.nb.md`). Without one, the page shows the original text and says so. Every translation automatically gets an AI translation disclaimer above and below the text (`aiTranslation` in `site.json`); English editions released by the publisher (`urlEn`) do not. Translations must be approved by the owner before they are merged.
 - **Search engines**: original-language copies set their canonical link to the publisher's page. Translations are canonical here and listed in the sitemap. If the entry has `urlEn`, the English text counts as the publisher's own edition.
 - **Remove a mirror**: delete the `mirror` object and the text files. The article then links straight to the publisher again.
 
