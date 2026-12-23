@@ -201,7 +201,8 @@
       }
     },
     "footer": {
-      "copyright": "© 2026 Zemir Popovac",
+      "copyright": "Powered by Artificial Persona",
+      "copyrightUrl": "https://artificialpersona.org",
       "backToTop": "Til toppen ↑"
     }
   },
@@ -392,7 +393,8 @@
       }
     },
     "footer": {
-      "copyright": "© 2026 Zemir Popovac",
+      "copyright": "Powered by Artificial Persona",
+      "copyrightUrl": "https://artificialpersona.org",
       "backToTop": "Back to top ↑"
     }
   }

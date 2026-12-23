@@ -189,7 +189,7 @@ function renderFooter(lang, { nbPath = '/', enPath = '/en/' } = {}) {
   return `
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>${escapeHtml(t.footer.copyright)}</span>
+      <span><a href="${escapeHtml(t.footer.copyrightUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t.footer.copyright)}</a></span>
 
       <ul class="footer-links">
         ${footerLinks.join('\n        ')}
