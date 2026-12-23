@@ -115,29 +115,6 @@
     }
   },
   {
-    "id": "foreldre-uten-autoritet",
-    "isoDate": "2026-11-23",
-    "year": 2026,
-    "category": "authored",
-    "featured": true,
-    "publication": "BROR Mental Helse",
-    "url": "https://brormentalhelse.com/2026/11/23/psykologspesialist-zemir-popovac-foreldre-uten-autoritet/",
-    "nb": {
-      "dateDisplay": "NOV 2026",
-      "typeLabel": "Kronikk",
-      "title": "Foreldre uten autoritet",
-      "summary": "Om forskjellen mellom å anerkjenne barns følelser og å gi slipp på trygg voksenautoritet.",
-      "cta": "Les"
-    },
-    "en": {
-      "dateDisplay": "NOV 2026",
-      "typeLabel": "Essay",
-      "title": "Parents Without Authority",
-      "summary": "On validating children’s emotions without surrendering calm, trustworthy adult authority.",
-      "cta": "Read"
-    }
-  },
-  {
     "id": "oslobodjenje-ambassade-oslo-2026",
     "isoDate": "2026-11-20",
     "year": 2026,
