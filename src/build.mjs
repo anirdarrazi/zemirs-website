@@ -226,7 +226,7 @@ function renderDocument({ lang, title, description, canonicalPath, nbPath, enPat
   ${noindex ? '<meta name="robots" content="noindex, follow" />' : ''}
   <link rel="icon" href="/favicon.svg?v=${faviconVer}" type="image/svg+xml" />
   <link rel="canonical" href="${escapeHtml(canonicalUrl || `${SITE_ORIGIN}${canonicalPath}`)}" />
-  ${canonicalUrl ? '' : `<link rel="alternate" hreflang="nb" href="${SITE_ORIGIN}${nbPath}" />
+  ${ogType === 'article' ? '' : `<link rel="alternate" hreflang="nb" href="${SITE_ORIGIN}${nbPath}" />
   <link rel="alternate" hreflang="en" href="${SITE_ORIGIN}${enPath}" />
   <link rel="alternate" hreflang="x-default" href="${SITE_ORIGIN}${nbPath}" />`}
   <meta property="og:type" content="${ogType}" />
@@ -883,6 +883,7 @@ function renderArticlePage(article, lang) {
     description: a.summary,
     canonicalPath: articlePath(article, lang),
     // Copies of a published text point search engines to the publisher; only our own translations rank here.
+    // The two languages therefore never form an hreflang pair, so renderDocument leaves hreflang out for articles.
     canonicalUrl: isTranslation ? '' : original,
     nbPath: articlePath(article, 'nb'),
     enPath: articlePath(article, 'en'),
