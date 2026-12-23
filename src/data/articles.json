@@ -207,6 +207,29 @@
     }
   },
   {
+    "id": "nextgen-neighbor-ungdomskriminalitet-2026",
+    "isoDate": "2026-09-19",
+    "year": 2026,
+    "category": "interview",
+    "featured": true,
+    "publication": "NextGen Neighbor Network",
+    "url": "https://www.nextgenneighbor.com/a-conversation-with-zemir-popovac",
+    "nb": {
+      "dateDisplay": "SEP 2026",
+      "typeLabel": "Intervju på engelsk",
+      "title": "En samtale med Zemir Popovac om «Ungdomskriminalitet – veier inn og veier ut»",
+      "summary": "I dette engelskspråklige intervjuet forteller Zemir Popovac hvorfor han skrev boken, og hvordan både personlige erfaringer og samfunnsforhold kan føre unge inn i kriminalitet.",
+      "cta": "Les på engelsk"
+    },
+    "en": {
+      "dateDisplay": "SEP 2026",
+      "typeLabel": "Interview",
+      "title": "A Conversation with Zemir Popovac on His New Book Youth Crime – Pathways In and Pathways Out",
+      "summary": "Zemir Popovac discusses why he wrote the book and how personal experiences and social conditions can draw young people into crime.",
+      "cta": "Read"
+    }
+  },
+  {
     "id": "det-handler-om-kontakt",
     "isoDate": "2026-09-10",
     "year": 2026,
