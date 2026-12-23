@@ -276,6 +276,29 @@
     }
   },
   {
+    "id": "litteraturhuset-trondheim-barn-som-utover-vold-2026",
+    "isoDate": "2026-05-20",
+    "year": 2026,
+    "category": "interview",
+    "featured": false,
+    "publication": "Litteraturhuset i Trondheim",
+    "url": "https://podcasts.apple.com/us/podcast/barn-som-ut%C3%B8ver-vold-med-zemir-popovac/id1291777658?i=1000768928988",
+    "nb": {
+      "dateDisplay": "MAI 2026",
+      "typeLabel": "Podkast",
+      "title": "Barn som utøver vold – med Zemir Popovac",
+      "summary": "Podkastopptak fra Litteraturhuset i Trondheim om årsaksmekanismene bak vold hos barn og unge og forebyggende tiltak.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "MAY 2026",
+      "typeLabel": "Podcast",
+      "title": "Children Who Use Violence — With Zemir Popovac",
+      "summary": "Podcast recording from Litteraturhuset i Trondheim on the drivers of violence in children and youth and preventive support.",
+      "cta": "Listen"
+    }
+  },
+  {
     "id": "fodt-sann-eller-blitt-sann",
     "isoDate": "2026-02-01",
     "year": 2026,
@@ -621,6 +644,29 @@
     }
   },
   {
+    "id": "tango-med-tenaringer-frustrasjon-2024",
+    "isoDate": "2024-09-11",
+    "year": 2024,
+    "category": "interview",
+    "featured": false,
+    "publication": "Tango med tenåringer",
+    "url": "https://podcasts.apple.com/no/podcast/32-hva-er-bra-med-frustrasjon-tango-med-zemir-popovac/id1623369426?i=1000669235631&l=nb",
+    "nb": {
+      "dateDisplay": "SEP 2024",
+      "typeLabel": "Podkast",
+      "title": "#32: Hva er bra med frustrasjon?",
+      "summary": "Podkastsamtale om når frustrasjon er nyttig for barns utvikling, og hvordan voksne kan bidra til at den skaper vekst.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "SEP 2024",
+      "typeLabel": "Podcast",
+      "title": "#32: What’s Good About Frustration?",
+      "summary": "Podcast conversation on when frustration supports children’s development and how adults can help it foster growth.",
+      "cta": "Listen"
+    }
+  },
+  {
     "id": "frustrasjon-som-betingelse-for-vekst",
     "isoDate": "2024-09-03",
     "year": 2024,
@@ -709,6 +755,29 @@
       "typeLabel": "Podcast",
       "title": "E1: Post-Migration Difficulties With Zemir Popovac",
       "summary": "Conversation on supporting newly arrived families, identity loss, resources, and the role of social networks.",
+      "cta": "Listen"
+    }
+  },
+  {
+    "id": "hverdagspsyken-individsamfunnet-2023",
+    "isoDate": "2023-05-21",
+    "year": 2023,
+    "category": "interview",
+    "featured": false,
+    "publication": "Hverdagspsyken",
+    "url": "https://www.podplay.com/no-no/podcasts/hverdagspsyken-85138/episodes/individsamfunnet-og-psykisk-helse-m-zemir-popovac-143864260",
+    "nb": {
+      "dateDisplay": "MAI 2023",
+      "typeLabel": "Podkast",
+      "title": "Individsamfunnet og psykisk helse",
+      "summary": "Samtale med Jimmy Westerheim om individualisering, psykisk helse og egne erfaringer som krigsflyktning fra Bosnia i 1993.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "MAY 2023",
+      "typeLabel": "Podcast",
+      "title": "The Individualist Society and Mental Health",
+      "summary": "Conversation with Jimmy Westerheim on individualism, mental health, and Zemir’s own experience arriving from Bosnia as a war refugee in 1993.",
       "cta": "Listen"
     }
   },
@@ -847,6 +916,29 @@
       "typeLabel": "Podcast",
       "title": "#176: On Hate, Powerlessness, and Revitalization",
       "summary": "Conversation on emotions, war and refugee experiences, and why people often underestimate their own trauma.",
+      "cta": "Listen"
+    }
+  },
+  {
+    "id": "hverdagspsyken-innvandrerhelse-utenforskap-2020",
+    "isoDate": "2020-07-13",
+    "year": 2020,
+    "category": "interview",
+    "featured": false,
+    "publication": "Hverdagspsyken",
+    "url": "https://podcasts.apple.com/us/podcast/innvandrerhelse-og-utenforskap-m-zemir/id1447425293?i=1000484582225",
+    "nb": {
+      "dateDisplay": "JUL 2020",
+      "typeLabel": "Podkast",
+      "title": "Innvandrerhelse og utenforskap",
+      "summary": "Podkastsamtale i Hverdagspsyken om innvandrerhelse og utenforskap.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "JUL 2020",
+      "typeLabel": "Podcast",
+      "title": "Immigrant Health and Exclusion",
+      "summary": "Podcast conversation on Hverdagspsyken about immigrant health and social exclusion.",
       "cta": "Listen"
     }
   },
