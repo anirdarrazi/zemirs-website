@@ -688,29 +688,6 @@
     }
   },
   {
-    "id": "frustrasjon-som-betingelse-for-vekst",
-    "isoDate": "2024-09-03",
-    "year": 2024,
-    "category": "authored",
-    "featured": true,
-    "publication": "Tidsskrift for Norsk psykologforening",
-    "url": "https://www.helsebiblioteket.no/innhold/artikler/psykisk-helse/psyknytt/fagessay-om-barneoppdragelse-frustrasjon-som-betingelse-for-vekst-tidsskrift-for-norsk-psykologforening",
-    "nb": {
-      "dateDisplay": "SEP 2024",
-      "typeLabel": "Fagessay",
-      "title": "Frustrasjon som betingelse for vekst",
-      "summary": "Hvorfor motgang og hverdagslig frustrasjon er nødvendige utviklingspsykologiske erfaringer for barn.",
-      "cta": "Les"
-    },
-    "en": {
-      "dateDisplay": "SEP 2024",
-      "typeLabel": "Essay",
-      "title": "Frustration as a Condition for Growth",
-      "summary": "Why everyday frustration and constructive limits are essential drivers of psychological growth.",
-      "cta": "Read"
-    }
-  },
-  {
     "id": "psykisk-helse-sma-tyranner",
     "isoDate": "2024-07-01",
     "year": 2024,
@@ -738,6 +715,36 @@
       "title": "Are We Turning Our Children Into Little Tyrants?",
       "summary": "In-depth interview on authoritative care, boundaries, and the pitfalls of misapplied validation.",
       "cta": "Read"
+    }
+  },
+  {
+    "id": "frustrasjon-som-betingelse-for-vekst",
+    "isoDate": "2024-06-27",
+    "year": 2024,
+    "category": "authored",
+    "featured": true,
+    "publication": "Tidsskrift for Norsk psykologforening",
+    "url": "https://www.psykologtidsskriftet.no/artikkel/2024as06ae-Frustrasjon-som-betingelse-for-vekst",
+    "nb": {
+      "dateDisplay": "JUN 2024",
+      "typeLabel": "Fagessay",
+      "title": "Frustrasjon som betingelse for vekst",
+      "summary": "Hvorfor motgang og hverdagslig frustrasjon er nødvendige utviklingspsykologiske erfaringer for barn.",
+      "cta": "Les"
+    },
+    "en": {
+      "dateDisplay": "JUN 2024",
+      "typeLabel": "Essay",
+      "title": "Frustration as a Condition for Growth",
+      "summary": "Why everyday frustration and constructive limits are essential drivers of psychological growth.",
+      "cta": "Read"
+    },
+    "mirror": {
+      "authors": [
+        "Zemir Popovac"
+      ],
+      "originalLang": "nb",
+      "permission": "author"
     }
   },
   {
