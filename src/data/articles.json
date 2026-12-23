@@ -754,17 +754,13 @@
     "category": "authored",
     "featured": true,
     "publication": "Tidsskrift for Norsk psykologforening",
-    "url": "https://www.psykologtidsskriftet.no/artikkel/2024as03ae-Validering-p%C3%A5-avveie",
+    "url": "https://www.psykologtidsskriftet.no/artikkel/2024as03ae-Validering-pa-avveie",
     "mirror": {
       "authors": [
         "Zemir Popovac"
       ],
       "originalLang": "nb",
-      "permission": "author",
-      "via": {
-        "name": "BROR Mental Helse",
-        "url": "https://brormentalhelse.com/2026/11/23/psykologspesialist-zemir-popovac-foreldre-uten-autoritet/"
-      }
+      "permission": "author"
     },
     "nb": {
       "dateDisplay": "MAR 2024",
