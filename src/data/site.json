@@ -68,6 +68,21 @@
         "interview": "Intervjuer & presse"
       }
     },
+    "articlePage": {
+      "backLabel": "← Alle artikler",
+      "byline": "Av",
+      "and": "og",
+      "publishedIn": "Opprinnelig publisert:",
+      "originalTitle": "Originaltittel:",
+      "withPermission": "Gjengitt med tillatelse.",
+      "via": "Teksten er hentet fra gjengivelsen hos",
+      "readOriginal": "Les originalen",
+      "translated": "Oversatt fra {language}.",
+      "readInOriginalLanguage": "Les på originalspråket",
+      "notTranslated": "Artikkelen vises på originalspråket ({language}).",
+      "sourceLabel": "Kilde",
+      "languages": { "nb": "norsk", "en": "engelsk", "bs": "bosnisk" }
+    },
     "podcastSection": {
       "title": "Podkast",
       "lead": "Samtaler om barn, ungdom, vold og relasjoner i norske podkaster.",
@@ -242,6 +257,21 @@
         "authored": "Articles & Essays",
         "interview": "Interviews & Press"
       }
+    },
+    "articlePage": {
+      "backLabel": "← All articles",
+      "byline": "By",
+      "and": "and",
+      "publishedIn": "Originally published:",
+      "originalTitle": "Original title:",
+      "withPermission": "Republished with permission.",
+      "via": "Text taken from the reproduction at",
+      "readOriginal": "Read the original",
+      "translated": "Translated from {language}.",
+      "readInOriginalLanguage": "Read in the original language",
+      "notTranslated": "This article is shown in its original language ({language}).",
+      "sourceLabel": "Source",
+      "languages": { "nb": "Norwegian", "en": "English", "bs": "Bosnian" }
     },
     "podcastSection": {
       "title": "Podcast",

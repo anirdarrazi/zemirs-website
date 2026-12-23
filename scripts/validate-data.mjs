@@ -6,6 +6,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..');
 const dataDir = path.join(rootDir, 'src/data');
 const publicDir = path.join(rootDir, 'public');
+const contentDir = path.join(rootDir, 'src/content/articles');
 
 const errors = [];
 
@@ -99,6 +100,25 @@ for (const [index, article] of articles.entries()) {
     assert(isValidHttpUrl(article.urlEn), `${prefix}: invalid urlEn "${article.urlEn}"`);
   }
 
+  // Mirrored articles: credit and an original-language text are mandatory.
+  if (article.mirror !== undefined) {
+    const { authors, originalLang, permission, via } = article.mirror ?? {};
+    assert(/^[a-z0-9-]+$/.test(article.id), `${prefix}: id is used in the page address, so only a-z, 0-9 and "-" are allowed`);
+    assert(
+      Array.isArray(authors) && authors.length > 0 && authors.every((name) => typeof name === 'string' && name.trim().length > 0),
+      `${prefix}.mirror: authors must name at least one author`
+    );
+    assert(permission === 'author' || permission === 'publisher', `${prefix}.mirror: permission must be "author" or "publisher"`);
+    assert(['nb', 'en', 'bs'].includes(originalLang), `${prefix}.mirror: originalLang must be "nb", "en" or "bs"`);
+    assert(
+      originalLang === 'nb' || originalLang === 'en' || article.mirror.originalTitle,
+      `${prefix}.mirror: originalTitle is required when the original is neither Norwegian nor English`
+    );
+    if (via !== undefined) assert(via.name && isValidHttpUrl(via.url), `${prefix}.mirror: via needs a name and a valid url`);
+    const textFile = path.join(contentDir, `${article.id}.${originalLang}.md`);
+    assert(fs.existsSync(textFile) && fs.readFileSync(textFile, 'utf8').trim().length > 0, `${prefix}.mirror: missing text src/content/articles/${article.id}.${originalLang}.md`);
+  }
+
   for (const lang of ['nb', 'en']) {
     const loc = article[lang];
     assert(loc && typeof loc === 'object', `${prefix}: missing "${lang}" object`);
@@ -110,6 +130,12 @@ for (const [index, article] of articles.entries()) {
       assert(typeof loc.cta === 'string' && loc.cta.trim().length > 0, `${prefix}.${lang}: missing cta`);
     }
   }
+}
+
+const mirroredIds = new Set(articles.filter((article) => article.mirror).map((article) => article.id));
+for (const file of fs.existsSync(contentDir) ? fs.readdirSync(contentDir) : []) {
+  const match = /^([a-z0-9-]+)\.(nb|en|bs)\.md$/.exec(file);
+  assert(match && mirroredIds.has(match[1]), `src/content/articles/${file}: no article with "mirror" matches this file`);
 }
 
 // 3. Validate events.json

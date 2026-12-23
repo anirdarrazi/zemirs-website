@@ -2,6 +2,7 @@ import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { renderMarkdown } from './markdown.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..');
@@ -107,15 +108,34 @@ const PAGE_SIZE = { articles: 10, podcast: 6, events: 6, search: 10 };
 const isPodcast = (item) => item.en.typeLabel === 'Podcast';
 const podcasts = articles.filter(isPodcast);
 
+// Articles with a "mirror" object are republished on this site; the rest link out to the publisher.
+const mirrored = articles.filter((item) => item.mirror);
+const articlePath = (article, lang) => `${paths[lang].articles}${article.id}/`;
+const sourceUrl = (article, lang) => (lang === 'en' && article.urlEn ? article.urlEn : article.url);
+const articleHref = (article, lang) => (article.mirror ? articlePath(article, lang) : sourceUrl(article, lang));
+
+// The text to show in one language: its own version if there is one, otherwise the original.
+function articleText(article, lang) {
+  const { originalLang } = article.mirror;
+  const file = (l) => path.join(__dirname, 'content/articles', `${article.id}.${l}.md`);
+  const textLang = fs.existsSync(file(lang)) ? lang : originalLang;
+  // An English edition the publisher released itself (urlEn) is a source text, not our translation.
+  const isTranslation = textLang !== originalLang && !(textLang === 'en' && article.urlEn);
+  return { textLang, isTranslation, source: fs.readFileSync(file(textLang), 'utf8') };
+}
+
 function renderHeader(lang, { nbPath, enPath, activeNav }) {
   const t = site[lang];
   const onSearchPage = activeNav === 'search';
   const homeHref = lang === 'nb' ? '/' : '/en/';
   const links = Object.entries(sectionIds[lang]).map(([key, id]) => {
     const current = key === activeNav;
-    const href = current ? (lang === 'nb' ? nbPath : enPath) : `${homeHref}#${id}`;
+    // Inside an article the menu item leads back to the archive.
+    const inArticle = current && key === 'articles';
+    const href = inArticle ? paths[lang].articles : current ? (lang === 'nb' ? nbPath : enPath) : `${homeHref}#${id}`;
+    const ariaCurrent = inArticle && (lang === 'nb' ? nbPath : enPath) !== href ? 'true' : 'page';
     return `<li><a id="nav-link-${key}" class="site-nav__link${current ? ' is-active' : ''}" href="${href}"
-      data-nb="${sectionIds.nb[key]}" data-en="${sectionIds.en[key]}"${current ? ' aria-current="page"' : ''}>${escapeHtml(t.nav[key])}</a></li>`;
+      data-nb="${sectionIds.nb[key]}" data-en="${sectionIds.en[key]}"${current ? ` aria-current="${ariaCurrent}"` : ''}>${escapeHtml(t.nav[key])}</a></li>`;
   });
 
   return `
@@ -188,7 +208,7 @@ function renderFooter(lang, { nbPath = '/', enPath = '/en/' } = {}) {
   </footer>`;
 }
 
-function renderDocument({ lang, title, description, canonicalPath, nbPath, enPath, activeNav = '', jsonLd, bodyHtml, noindex = false }) {
+function renderDocument({ lang, title, description, canonicalPath, nbPath, enPath, activeNav = '', jsonLd, bodyHtml, noindex = false, canonicalUrl = '', ogType = 'website' }) {
   const t = site[lang];
   return `<!DOCTYPE html>
 <html lang="${lang}">
@@ -205,11 +225,11 @@ function renderDocument({ lang, title, description, canonicalPath, nbPath, enPat
   <meta name="description" content="${escapeHtml(description)}" />
   ${noindex ? '<meta name="robots" content="noindex, follow" />' : ''}
   <link rel="icon" href="/favicon.svg?v=${faviconVer}" type="image/svg+xml" />
-  <link rel="canonical" href="${SITE_ORIGIN}${canonicalPath}" />
-  <link rel="alternate" hreflang="nb" href="${SITE_ORIGIN}${nbPath}" />
+  <link rel="canonical" href="${escapeHtml(canonicalUrl || `${SITE_ORIGIN}${canonicalPath}`)}" />
+  ${canonicalUrl ? '' : `<link rel="alternate" hreflang="nb" href="${SITE_ORIGIN}${nbPath}" />
   <link rel="alternate" hreflang="en" href="${SITE_ORIGIN}${enPath}" />
-  <link rel="alternate" hreflang="x-default" href="${SITE_ORIGIN}${nbPath}" />
-  <meta property="og:type" content="website" />
+  <link rel="alternate" hreflang="x-default" href="${SITE_ORIGIN}${nbPath}" />`}
+  <meta property="og:type" content="${ogType}" />
   <meta property="og:url" content="${SITE_ORIGIN}${canonicalPath}" />
   <meta property="og:title" content="${escapeHtml(title)}" />
   <meta property="og:description" content="${escapeHtml(description)}" />
@@ -239,7 +259,8 @@ function renderDocument({ lang, title, description, canonicalPath, nbPath, enPat
 
 function renderArticleRow(article, lang, { showSummary = true, filterable = false } = {}) {
   const a = article[lang];
-  const href = lang === 'en' && article.urlEn ? article.urlEn : article.url;
+  const href = articleHref(article, lang);
+  const linkTarget = article.mirror ? '' : ' target="_blank" rel="noopener noreferrer"';
   const searchTokens = [
     a.title,
     a.summary,
@@ -264,11 +285,11 @@ function renderArticleRow(article, lang, { showSummary = true, filterable = fals
         <div class="article-main">
           <span class="article-publication">${escapeHtml(article.publication)}</span>
           <h3>
-            <a class="article-title-link" id="article-link-${escapeHtml(article.id)}" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(a.title)}<span class="sr-only"> — ${escapeHtml(a.cta)}</span></a>
+            <a class="article-title-link" id="article-link-${escapeHtml(article.id)}" href="${escapeHtml(href)}"${linkTarget}>${escapeHtml(a.title)}<span class="sr-only"> — ${escapeHtml(a.cta)}</span></a>
           </h3>
           ${showSummary && a.summary ? `<p class="article-summary">${escapeHtml(a.summary)}</p>` : ''}
         </div>
-        <span class="article-action" aria-hidden="true">${escapeHtml(a.cta)} ${icon('external')}</span>
+        <span class="article-action" aria-hidden="true">${escapeHtml(a.cta)} ${icon(article.mirror ? 'arrow' : 'external')}</span>
       </article>`;
 }
 
@@ -762,8 +783,8 @@ function renderArticlesPage(lang) {
           headline: item[lang].title,
           datePublished: item.isoDate,
           publisher: { '@type': 'Organization', name: item.publication },
-          url: lang === 'en' && item.urlEn ? item.urlEn : item.url,
-          author: { '@type': 'Person', name: 'Zemir Popovac' }
+          url: item.mirror ? `${SITE_ORIGIN}${articlePath(item, lang)}` : sourceUrl(item, lang),
+          ...articleCredits(item)
         }
       }))
     }
@@ -778,6 +799,107 @@ function renderArticlesPage(lang) {
     enPath: '/en/articles/',
     activeNav: 'articles',
     jsonLd,
+    bodyHtml
+  });
+}
+
+// schema.org credits: the real authors where known, and Zemir as the subject of interviews and press.
+function articleCredits(item) {
+  const zemir = { '@type': 'Person', name: 'Zemir Popovac' };
+  const authors = item.mirror?.authors ?? (item.category === 'authored' ? [zemir.name] : []);
+  return {
+    ...(authors.length > 0 && {
+      author: authors.map((name) => ({ '@type': item.mirror?.authorType ?? 'Person', name }))
+    }),
+    ...(item.category === 'interview' && { about: zemir })
+  };
+}
+
+const monthYear = (article, lang) =>
+  new Intl.DateTimeFormat(lang === 'nb' ? 'nb-NO' : 'en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(article.isoDate));
+
+function renderArticlePage(article, lang) {
+  const t = site[lang].articlePage;
+  const a = article[lang];
+  const { authors, originalLang, permission, via } = article.mirror;
+  const { textLang, isTranslation, source } = articleText(article, lang);
+  const original = sourceUrl(article, lang);
+  const language = t.languages[originalLang];
+  const originalTitle = article.mirror.originalTitle ?? article[originalLang]?.title;
+  const byline = authors.length > 1 ? `${authors.slice(0, -1).join(', ')} ${t.and} ${authors.at(-1)}` : authors[0];
+  const published = `${escapeHtml(article.publication)}, ${escapeHtml(monthYear(article, lang))}`;
+
+  const notes = [
+    isTranslation || (textLang !== lang && originalTitle !== a.title)
+      ? `${escapeHtml(t.originalTitle)} <cite lang="${originalLang}">${escapeHtml(originalTitle)}</cite>.`
+      : '',
+    via ? `${escapeHtml(t.via)} <a href="${escapeHtml(via.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(via.name)}</a>.` : '',
+    permission === 'publisher' ? escapeHtml(t.withPermission) : '',
+    isTranslation
+      ? `${escapeHtml(t.translated.replace('{language}', language))}${
+          originalLang === 'nb' ? ` <a href="${articlePath(article, 'nb')}" hreflang="nb">${escapeHtml(t.readInOriginalLanguage)}</a>.` : ''
+        }`
+      : '',
+    textLang !== lang ? escapeHtml(t.notTranslated.replace('{language}', language)) : '',
+  ].filter(Boolean);
+
+  const bodyHtml = `
+    <article>
+      <header class="archive-hero">
+        <div class="container archive-hero__inner article-header">
+          <a class="archive-back" href="${paths[lang].articles}">${escapeHtml(t.backLabel)}</a>
+          <span class="eyebrow">${escapeHtml(a.typeLabel)}</span>
+          <h1>${escapeHtml(a.title)}</h1>
+          <p class="article-byline">${escapeHtml(t.byline)} ${escapeHtml(byline)} · ${published}</p>
+        </div>
+      </header>
+
+      <div class="section article-body">
+        <div class="container container--narrow">
+          <aside class="source-box" aria-label="${escapeHtml(t.sourceLabel)}">
+            <div>
+              <p><strong>${escapeHtml(t.publishedIn)}</strong> ${published}.</p>
+              ${notes.length > 0 ? `<p>${notes.join(' ')}</p>` : ''}
+            </div>
+            <a class="btn-editorial" id="article-source-link" href="${escapeHtml(original)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t.readOriginal)} ${icon('external', 16)}</a>
+          </aside>
+
+          <div class="article-prose" lang="${textLang}">
+            ${renderMarkdown(source)}
+          </div>
+
+          <footer class="article-footer">
+            <p>${escapeHtml(t.sourceLabel)}: ${escapeHtml(byline)}, <cite lang="${originalLang}">${escapeHtml(originalTitle)}</cite>, ${published}. <a href="${escapeHtml(original)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t.readOriginal)}</a></p>
+            <a class="link-editorial" href="${paths[lang].articles}">${escapeHtml(t.backLabel)}</a>
+          </footer>
+        </div>
+      </div>
+    </article>
+  `;
+
+  return renderDocument({
+    lang,
+    title: `${a.title} — ${article.publication}`,
+    description: a.summary,
+    canonicalPath: articlePath(article, lang),
+    // Copies of a published text point search engines to the publisher; only our own translations rank here.
+    canonicalUrl: isTranslation ? '' : original,
+    nbPath: articlePath(article, 'nb'),
+    enPath: articlePath(article, 'en'),
+    activeNav: 'articles',
+    ogType: 'article',
+    jsonLd: {
+      '@context': 'https://schema.org',
+      '@type': 'Article',
+      headline: a.title,
+      description: a.summary,
+      datePublished: article.isoDate,
+      inLanguage: textLang,
+      url: `${SITE_ORIGIN}${articlePath(article, lang)}`,
+      publisher: { '@type': 'Organization', name: article.publication },
+      isBasedOn: original,
+      ...articleCredits(article)
+    },
     bodyHtml
   });
 }
@@ -812,8 +934,8 @@ function buildSearchIndex(lang) {
       title: a.title,
       meta: `${item.publication} · ${a.dateDisplay}`,
       summary: a.summary || '',
-      url: lang === 'en' && item.urlEn ? item.urlEn : item.url,
-      external: true,
+      url: articleHref(item, lang),
+      external: !item.mirror,
       date: item.isoDate,
       keywords: [item[other].title, item[other].typeLabel, String(item.year), t.articlesSection.filters[item.category]]
         .filter(Boolean)
@@ -960,7 +1082,10 @@ function renderNotFoundPage() {
 }
 
 function buildSitemap() {
-  const routes = ['/', '/artikler/', '/en/', '/en/articles/'];
+  const translations = ['nb', 'en'].flatMap((lang) =>
+    mirrored.filter((item) => articleText(item, lang).isTranslation).map((item) => articlePath(item, lang))
+  );
+  const routes = ['/', '/artikler/', '/en/', '/en/articles/', ...translations];
   const lastmod = new Date().toISOString().slice(0, 10);
   const urls = routes
     .map(
@@ -994,9 +1119,15 @@ writeHtml('index.html', renderHomePage('nb'));
 writeHtml('artikler/index.html', renderArticlesPage('nb'));
 writeHtml('en/index.html', renderHomePage('en'));
 writeHtml('en/articles/index.html', renderArticlesPage('en'));
+for (const article of mirrored) {
+  for (const lang of ['nb', 'en']) {
+    writeHtml(`${articlePath(article, lang).slice(1)}index.html`, renderArticlePage(article, lang));
+  }
+}
 writeHtml('sok/index.html', renderSearchPage('nb'));
 writeHtml('en/search/index.html', renderSearchPage('en'));
 writeHtml('404.html', renderNotFoundPage());
 writeHtml('sitemap.xml', buildSitemap());
 
 console.log('Built static site to dist/: /, /artikler/, /sok/, /en/, /en/articles/, /en/search/, /404.html, /sitemap.xml');
+console.log(`Mirrored articles: ${mirrored.length} (each in nb and en).`);

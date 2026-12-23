@@ -122,6 +122,14 @@
     "featured": false,
     "publication": "Oslobođenje",
     "url": "https://www.oslobodjenje.ba/dijaspora/nagradeni-mostarski-psiholog-u-oslu-o-tome-sta-mlade-uvodi-u-kriminal/",
+    "mirror": {
+      "authors": [
+        "Fahro Konjhodžić"
+      ],
+      "originalLang": "bs",
+      "permission": "publisher",
+      "originalTitle": "Nagrađeni mostarski psiholog u Oslu o tome šta mlade uvodi u kriminal"
+    },
     "nb": {
       "dateDisplay": "NOV 2026",
       "typeLabel": "Presse · BS",
@@ -145,6 +153,13 @@
     "featured": false,
     "publication": "Utrop",
     "url": "https://www.utrop.no/nyheter/nytt/393213/",
+    "mirror": {
+      "authors": [
+        "Miro Salihh"
+      ],
+      "originalLang": "nb",
+      "permission": "publisher"
+    },
     "nb": {
       "dateDisplay": "NOV 2026",
       "typeLabel": "Presse",
@@ -214,6 +229,13 @@
     "featured": false,
     "publication": "Norsk psykologforening",
     "url": "https://www.psykologforeningen.no/aktuelt/--det-handler-om-kontakt",
+    "mirror": {
+      "authors": [
+        "Karine Lindholm Liland"
+      ],
+      "originalLang": "nb",
+      "permission": "publisher"
+    },
     "nb": {
       "dateDisplay": "SEP 2026",
       "typeLabel": "Portrett",
@@ -237,6 +259,14 @@
     "featured": false,
     "publication": "Oslo kommune",
     "url": "https://aktuelt.oslo.kommune.no/konflikter-og-vold-blant-jenter-gar-under-radaren",
+    "mirror": {
+      "authors": [
+        "Bydel Stovner"
+      ],
+      "authorType": "Organization",
+      "originalLang": "nb",
+      "permission": "publisher"
+    },
     "nb": {
       "dateDisplay": "SEP 2026",
       "typeLabel": "Presse",
@@ -277,21 +307,28 @@
   },
   {
     "id": "fodt-sann-eller-blitt-sann",
-    "isoDate": "2026-02-01",
-    "year": 2026,
+    "isoDate": "2025-12-16",
+    "year": 2025,
     "category": "authored",
     "featured": true,
     "publication": "Stendi",
     "url": "https://stendi.no/barnevern/fodt-sann-eller-blitt-sann-om-barn-og-personlighetsforstyrrelser/",
+    "mirror": {
+      "authors": [
+        "Zemir Popovac"
+      ],
+      "originalLang": "nb",
+      "permission": "author"
+    },
     "nb": {
-      "dateDisplay": "2026",
+      "dateDisplay": "DES 2025",
       "typeLabel": "Kronikk",
       "title": "Født sånn eller blitt sånn? Om barn, kaos og personlighetsforstyrrelser",
       "summary": "Hvordan utrygghet og små svik former barns indre verden — og hvorfor reparasjon alltid er mulig.",
       "cta": "Les"
     },
     "en": {
-      "dateDisplay": "2026",
+      "dateDisplay": "DEC 2025",
       "typeLabel": "Op-ed",
       "title": "Born That Way or Made That Way? On Children, Chaos, and Personality Disorders",
       "summary": "How instability shapes children’s inner world — and why relational repair remains possible.",
@@ -306,6 +343,13 @@
     "featured": true,
     "publication": "Stendi",
     "url": "https://stendi.no/barnevern/ungdoms-kriminalitet-handler-det-om-dem-eller-oss/",
+    "mirror": {
+      "authors": [
+        "Zemir Popovac"
+      ],
+      "originalLang": "nb",
+      "permission": "author"
+    },
     "nb": {
       "dateDisplay": "DES 2025",
       "typeLabel": "Kronikk",
@@ -421,6 +465,14 @@
     "featured": false,
     "publication": "RVTS Sør",
     "url": "https://rvtssor.no/aktuelt/525/barn-som-slar-og-voksne-som-svikter-zemir-popovac-om-ungdomsvold/",
+    "mirror": {
+      "authors": [
+        "Jan Frantzen",
+        "Siri L. Thorkildsen"
+      ],
+      "originalLang": "nb",
+      "permission": "publisher"
+    },
     "nb": {
       "dateDisplay": "SEP 2025",
       "typeLabel": "Intervju",
@@ -444,6 +496,14 @@
     "featured": false,
     "publication": "Stendi · Arendalsuka",
     "url": "https://stendi.no/om-oss/aktuelt/nar-barn-blir-kriminelle-pa-sosiale-medier/",
+    "mirror": {
+      "authors": [
+        "Stendi"
+      ],
+      "authorType": "Organization",
+      "originalLang": "nb",
+      "permission": "publisher"
+    },
     "nb": {
       "dateDisplay": "SEP 2025",
       "typeLabel": "Debatt",
@@ -582,6 +642,13 @@
     "featured": false,
     "publication": "Barnehage.no",
     "url": "https://www.barnehage.no/barn-som-utover-vold-barnehageansatte-utviklingspsykologi/barn-som-utover-vold-hvordan-forsta-dem-og-hva-gjor-man/263528",
+    "mirror": {
+      "authors": [
+        "Mariell Tverrå Løkås"
+      ],
+      "originalLang": "nb",
+      "permission": "publisher"
+    },
     "nb": {
       "dateDisplay": "JAN 2025",
       "typeLabel": "Intervju",
@@ -651,6 +718,13 @@
     "featured": false,
     "publication": "Magasinet Psykisk helse",
     "url": "https://psykiskhelse.no/magasinet/gjor-vi-ungene-vare-til-sma-tyranner/",
+    "mirror": {
+      "authors": [
+        "Liz Buer"
+      ],
+      "originalLang": "nb",
+      "permission": "publisher"
+    },
     "nb": {
       "dateDisplay": "JUL 2024",
       "typeLabel": "Intervju",
@@ -673,7 +747,18 @@
     "category": "authored",
     "featured": true,
     "publication": "Tidsskrift for Norsk psykologforening",
-    "url": "https://search.proquest.com/openview/27b68fda5d85bec96aeadbef77fa8dd2/1.pdf?pq-origsite=gscholar&cbl=7264804",
+    "url": "https://www.psykologtidsskriftet.no/artikkel/2024as03ae-Validering-p%C3%A5-avveie",
+    "mirror": {
+      "authors": [
+        "Zemir Popovac"
+      ],
+      "originalLang": "nb",
+      "permission": "author",
+      "via": {
+        "name": "BROR Mental Helse",
+        "url": "https://brormentalhelse.com/2026/11/23/psykologspesialist-zemir-popovac-foreldre-uten-autoritet/"
+      }
+    },
     "nb": {
       "dateDisplay": "MAR 2024",
       "typeLabel": "Kronikk",
@@ -720,6 +805,13 @@
     "featured": false,
     "publication": "Favne Psykologbistand",
     "url": "https://favne.no/psykolog/shame-reevaluated/",
+    "mirror": {
+      "authors": [
+        "Zemir Popovac"
+      ],
+      "originalLang": "en",
+      "permission": "author"
+    },
     "nb": {
       "dateDisplay": "OKT 2022",
       "typeLabel": "Fagessay · EN",
@@ -743,6 +835,14 @@
     "featured": false,
     "publication": "Fontene",
     "url": "https://www.fontene.no/fagartikler/fagligheten-i-miljoterapien-ma-kvalitetssikres/2493059",
+    "mirror": {
+      "authors": [
+        "Zemir Popovac",
+        "Reidun Jerpstad"
+      ],
+      "originalLang": "nb",
+      "permission": "author"
+    },
     "nb": {
       "dateDisplay": "DES 2021",
       "typeLabel": "Fagartikkel",
@@ -859,6 +959,13 @@
     "publication": "Favne / Flyktninghjelpen",
     "url": "https://favne.no/psykolog/samtaleterapi/postmigrasjonsvansker-nar-livet-er-i-ferd-med-a-rakne/",
     "urlEn": "https://favne.no/psykolog/samtaleterapi/post-migration-difficulties-when-life-is-falling-apart/",
+    "mirror": {
+      "authors": [
+        "Kristine Grønhaug"
+      ],
+      "originalLang": "nb",
+      "permission": "publisher"
+    },
     "nb": {
       "dateDisplay": "JAN 2019",
       "typeLabel": "Intervju",
