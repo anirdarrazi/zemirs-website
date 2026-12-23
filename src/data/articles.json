@@ -276,6 +276,52 @@
     }
   },
   {
+    "id": "dagens-medisin-grunnlov-psykisk-helsehjelp-2026",
+    "isoDate": "2026-08-03",
+    "year": 2026,
+    "category": "authored",
+    "featured": false,
+    "publication": "Dagens Medisin",
+    "url": "https://www.dagensmedisin.no/jan-christian-vestre-psykisk-helse/vi-trenger-en-grunnlov-for-psykisk-helsehjelp/762706",
+    "nb": {
+      "dateDisplay": "AUG 2026",
+      "typeLabel": "Kronikk",
+      "title": "Vi trenger en grunnlov for psykisk helsehjelp",
+      "summary": "Medforfattet kronikk med 13 andre fagpersoner om prinsipper for helhetlig, relasjonell og nærområdebasert psykisk helsehjelp.",
+      "cta": "Les"
+    },
+    "en": {
+      "dateDisplay": "AUG 2026",
+      "typeLabel": "Op-ed",
+      "title": "We Need a Constitution for Mental Health Care",
+      "summary": "Co-authored op-ed with 13 specialists calling for holistic, relational, community-based mental health care.",
+      "cta": "Read"
+    }
+  },
+  {
+    "id": "litteraturhuset-trondheim-barn-som-utover-vold-2026",
+    "isoDate": "2026-05-20",
+    "year": 2026,
+    "category": "interview",
+    "featured": false,
+    "publication": "Litteraturhuset i Trondheim",
+    "url": "https://podcasts.apple.com/us/podcast/barn-som-ut%C3%B8ver-vold-med-zemir-popovac/id1291777658?i=1000768928988",
+    "nb": {
+      "dateDisplay": "MAI 2026",
+      "typeLabel": "Podkast",
+      "title": "Barn som utøver vold – med Zemir Popovac",
+      "summary": "Podkastopptak av foredrag om boken Barn som utøver vold, tidlig innsats og hvordan teori omsettes til praksis.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "MAY 2026",
+      "typeLabel": "Podcast",
+      "title": "Children Who Use Violence — With Zemir Popovac",
+      "summary": "Podcast recording of a talk on Children Who Use Violence, early intervention, and translating theory into practice.",
+      "cta": "Listen"
+    }
+  },
+  {
     "id": "fodt-sann-eller-blitt-sann",
     "isoDate": "2026-02-01",
     "year": 2026,
@@ -506,6 +552,52 @@
     }
   },
   {
+    "id": "tango-med-tenaringer-mentaliseringsfremmende-tiltak-2025",
+    "isoDate": "2025-06-12",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "Tango med tenåringer",
+    "url": "https://podcasts.apple.com/no/podcast/11-barn-som-ut%C3%B8ver-vold-med-zemir-popovac-mentaliseringsfremmende/id1623369426?i=1000712538523&l=nb",
+    "nb": {
+      "dateDisplay": "JUN 2025",
+      "typeLabel": "Podkast",
+      "title": "#11: Barn som utøver vold – mentaliseringsfremmende tiltak",
+      "summary": "Samtale om å forstå hverandre innenfra og ut, og hvordan voksne styrker tillit og trygge relasjoner i arbeidet med vold.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "JUN 2025",
+      "typeLabel": "Podcast",
+      "title": "#11: Children Who Use Violence — Mentalization-Based Support",
+      "summary": "Conversation on understanding each other from the inside out and how adults build trust and safe relationships.",
+      "cta": "Listen"
+    }
+  },
+  {
+    "id": "tango-med-tenaringer-konsekvenser-2025",
+    "isoDate": "2025-06-05",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "Tango med tenåringer",
+    "url": "https://podcasts.apple.com/no/podcast/10-barn-som-ut%C3%B8ver-vold-med-zemir-popovac-konsekvenser/id1623369426?i=1000711249798&l=nb",
+    "nb": {
+      "dateDisplay": "JUN 2025",
+      "typeLabel": "Podkast",
+      "title": "#10: Barn som utøver vold – konsekvenser",
+      "summary": "Samtale om grensen mellom hensiktsmessige konsekvenser og straff, og om fysisk holding og anmeldelse i institusjon.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "JUN 2025",
+      "typeLabel": "Podcast",
+      "title": "#10: Children Who Use Violence — Consequences",
+      "summary": "Conversation on distinguishing constructive consequences from punishment, physical holding, and police reports in residential care.",
+      "cta": "Listen"
+    }
+  },
+  {
     "id": "menneskemotepodden-barn-som-utover-vold-2025",
     "isoDate": "2025-06-03",
     "year": 2025,
@@ -526,6 +618,98 @@
       "title": "Children Who Use Violence: Transforming Pain",
       "summary": "Conversation with Heine Steinkopf on drivers of violence, boundaries, and transforming rather than transporting pain.",
       "cta": "Read"
+    }
+  },
+  {
+    "id": "tango-med-tenaringer-normative-tiltak-2025",
+    "isoDate": "2025-05-29",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "Tango med tenåringer",
+    "url": "https://podcasts.apple.com/mx/podcast/9-barn-som-ut%C3%B8ver-vold-med-zemir-popovac-normative/id1623369426?i=1000710380428",
+    "nb": {
+      "dateDisplay": "MAI 2025",
+      "typeLabel": "Podkast",
+      "title": "#9: Barn som utøver vold – normative tiltak",
+      "summary": "Samtale om å sette grenser, stille krav og balansere forutsigbare rammer med varme relasjoner.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "MAY 2025",
+      "typeLabel": "Podcast",
+      "title": "#9: Children Who Use Violence — Normative Measures",
+      "summary": "Conversation on setting boundaries, making demands, and balancing predictable structure with warm relationships.",
+      "cta": "Listen"
+    }
+  },
+  {
+    "id": "tango-med-tenaringer-kultursensitivitet-2025",
+    "isoDate": "2025-05-28",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "Tango med tenåringer",
+    "url": "https://podcasts.apple.com/ca/podcast/35-tango-med-zemir-popovac-kultursensitivitet-menneskem%C3%B8ter/id1623369426?i=1000674247763",
+    "nb": {
+      "dateDisplay": "MAI 2025",
+      "typeLabel": "Podkast",
+      "title": "#35: Kultursensitivitet, menneskemøter, tro, håp og kjærlighet",
+      "summary": "Samtale om kultursensitivitet, menneskemøter og hva som bærer i relasjonelt arbeid med barn og unge.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "MAY 2025",
+      "typeLabel": "Podcast",
+      "title": "#35: Cultural Sensitivity, Human Encounters, Faith, Hope, and Love",
+      "summary": "Conversation on cultural sensitivity, human encounters, and what sustains relational work with children and youth.",
+      "cta": "Listen"
+    }
+  },
+  {
+    "id": "tango-med-tenaringer-forebygging-2025",
+    "isoDate": "2025-05-21",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "Tango med tenåringer",
+    "url": "https://poddtoppen.se/podcast/1623369426/tango-med-tenaringer/8-barn-som-utover-vold-med-zemir-popovac-forebygging",
+    "nb": {
+      "dateDisplay": "MAI 2025",
+      "typeLabel": "Podkast",
+      "title": "#8: Barn som utøver vold – forebygging",
+      "summary": "Samtale om voksenrollen, å respondere i stedet for å reagere, og å ruste barn til å håndtere konflikter.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "MAY 2025",
+      "typeLabel": "Podcast",
+      "title": "#8: Children Who Use Violence — Prevention",
+      "summary": "Conversation on adult leadership, responding rather than reacting, and equipping children to navigate conflict.",
+      "cta": "Listen"
+    }
+  },
+  {
+    "id": "tango-med-tenaringer-er-noen-fodt-onde-2025",
+    "isoDate": "2025-05-15",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "Tango med tenåringer",
+    "url": "https://podcasts.apple.com/ca/podcast/7-barn-som-ut%C3%B8ver-vold-med-zemir-popovac-er-noen-f%C3%B8dt-onde/id1623369426?i=1000708539600",
+    "nb": {
+      "dateDisplay": "MAI 2025",
+      "typeLabel": "Podkast",
+      "title": "#7: Barn som utøver vold – er noen født onde?",
+      "summary": "Samtale om begreper som ondskap, psykopati og sadisme, temperament og forskjellen på reaktiv og proaktiv vold.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "MAY 2025",
+      "typeLabel": "Podcast",
+      "title": "#7: Children Who Use Violence — Are Some Born Evil?",
+      "summary": "Conversation on evil, psychopathy, and sadism, temperament vulnerabilities, and reactive versus proactive violence.",
+      "cta": "Listen"
     }
   },
   {
@@ -621,6 +805,52 @@
     }
   },
   {
+    "id": "rbup-frustrasjonens-betydning-2024",
+    "isoDate": "2024-09-27",
+    "year": 2024,
+    "category": "interview",
+    "featured": false,
+    "publication": "RBUP Øst og Sør",
+    "url": "https://www.youtube.com/watch?v=_9FShYHvvNA",
+    "nb": {
+      "dateDisplay": "SEP 2024",
+      "typeLabel": "Video",
+      "title": "Frustrasjonens betydning for god følelsesutvikling",
+      "summary": "Kort fagfilm om hvorfor validering av barns følelser ikke betyr fravær av frustrasjon og tydelig grensesetting.",
+      "cta": "Se"
+    },
+    "en": {
+      "dateDisplay": "SEP 2024",
+      "typeLabel": "Video",
+      "title": "The Role of Frustration in Healthy Emotional Development",
+      "summary": "Short educational video on why validating children’s emotions does not mean removing frustration or clear boundaries.",
+      "cta": "Watch"
+    }
+  },
+  {
+    "id": "tango-med-tenaringer-frustrasjon-2024",
+    "isoDate": "2024-09-12",
+    "year": 2024,
+    "category": "interview",
+    "featured": false,
+    "publication": "Tango med tenåringer",
+    "url": "https://podcasts.apple.com/no/podcast/32-hva-er-bra-med-frustrasjon-tango-med-zemir-popovac/id1623369426?i=1000669235631&l=nb",
+    "nb": {
+      "dateDisplay": "SEP 2024",
+      "typeLabel": "Podkast",
+      "title": "#32: Hva er bra med frustrasjon?",
+      "summary": "Samtale om når frustrasjon er nyttig for barns utvikling, og hvordan voksne hindrer at motgang blir til overveldelse.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "SEP 2024",
+      "typeLabel": "Podcast",
+      "title": "#32: What Is Good About Frustration?",
+      "summary": "Conversation on when frustration supports child development and how adults keep setback from turning into overwhelm.",
+      "cta": "Listen"
+    }
+  },
+  {
     "id": "frustrasjon-som-betingelse-for-vekst",
     "isoDate": "2024-09-03",
     "year": 2024,
@@ -710,6 +940,29 @@
       "title": "E1: Post-Migration Difficulties With Zemir Popovac",
       "summary": "Conversation on supporting newly arrived families, identity loss, resources, and the role of social networks.",
       "cta": "Listen"
+    }
+  },
+  {
+    "id": "fokus-pa-familien-botox-2023",
+    "isoDate": "2023-03-30",
+    "year": 2023,
+    "category": "authored",
+    "featured": false,
+    "publication": "Fokus på familien",
+    "url": "https://www.scup.com/doi/abs/10.18261/fokus.51.1.5",
+    "nb": {
+      "dateDisplay": "MAR 2023",
+      "typeLabel": "Fagartikkel",
+      "title": "Botox og den følelsesmessige kommunikasjonen mellom omsorgspersoner og barn",
+      "summary": "Fagfellevurdert artikkel med Tone Benedikte Hunskaar om hvordan begrenset ansiktsmimikk kan påvirke følelsesregulering hos spedbarn.",
+      "cta": "Les"
+    },
+    "en": {
+      "dateDisplay": "MAR 2023",
+      "typeLabel": "Journal Article",
+      "title": "Botox and Emotional Communication Between Caregivers and Children",
+      "summary": "Peer-reviewed article with Tone Benedikte Hunskaar on how restricted facial expression can disrupt emotional regulation in infants.",
+      "cta": "Read"
     }
   },
   {
