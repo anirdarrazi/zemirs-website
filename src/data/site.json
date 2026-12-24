@@ -270,7 +270,7 @@
       "via": "Text taken from the reproduction at",
       "readOriginal": "Read the original",
       "aiTranslationLabel": "AI translation:",
-      "aiTranslation": "This text was translated from {language} using artificial intelligence and may contain errors. If in doubt, the original text applies.",
+      "aiTranslation": "This article was translated from {language} into English using AI and may contain errors. Please consult the original article for the authoritative text.",
       "readInOriginalLanguage": "Read in the original language",
       "notTranslated": "This article is shown in its original language ({language}).",
       "sourceLabel": "Source",

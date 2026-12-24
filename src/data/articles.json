@@ -306,6 +306,29 @@
     }
   },
   {
+    "id": "tro-tvil-og-terapi-gjengmiljo-2026",
+    "isoDate": "2026-03-08",
+    "year": 2026,
+    "category": "interview",
+    "featured": false,
+    "publication": "Tro, Tvil og Terapi",
+    "url": "https://podcasts.apple.com/no/podcast/hvorfor-unge-trekkes-mot-gjengmilj%C3%B8-en-samtale-med/id1805630057?i=1000753916022",
+    "nb": {
+      "dateDisplay": "MAR 2026",
+      "typeLabel": "Podkast",
+      "title": "Hvorfor unge trekkes mot gjengmiljø – en samtale med Zemir Popovac",
+      "summary": "Hvordan kan gjenger utnytte unges behov for å bli sett, og hva skal til for å finne trygghet etter at man har brutt med miljøet?",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "MAR 2026",
+      "typeLabel": "Podcast",
+      "title": "Why Young People Are Drawn to Gangs – A Conversation with Zemir Popovac",
+      "summary": "How do gangs exploit young people’s need to feel seen, and what helps them feel safe again after leaving?",
+      "cta": "Listen"
+    }
+  },
+  {
     "id": "fodt-sann-eller-blitt-sann",
     "isoDate": "2025-12-16",
     "year": 2025,

@@ -42,6 +42,16 @@
         "url": "https://www.ark.no/produkt/ungdomskriminalitet-9788245064308"
       },
       {
+        "name": "Akademika",
+        "primary": false,
+        "url": "https://www.akademika.no/jus/ungdomskriminalitet/9788245064308"
+      },
+      {
+        "name": "Adlibris (Sverige)",
+        "primary": false,
+        "url": "https://www.adlibris.com/sv/bok/ungdomskriminalitet-9788245064308"
+      },
+      {
         "name": "Allvit (E-bok)",
         "primary": false,
         "url": "https://allvit.no/bok/9788245064421-ungdomskriminalitet-veier-inn-og-veier-ut-zemir-popovac-9788245064308"
@@ -94,6 +104,16 @@
         "name": "ARK",
         "primary": false,
         "url": "https://www.ark.no/produkt/barn-som-utover-vold-9788245051483"
+      },
+      {
+        "name": "Akademika",
+        "primary": false,
+        "url": "https://www.akademika.no/jus/kriminologi/barn-som-utover-vold/9788245051483"
+      },
+      {
+        "name": "Adlibris (Sverige)",
+        "primary": false,
+        "url": "https://www.adlibris.com/sv/bok/barn-som-utover-vold-9788245051483"
       },
       {
         "name": "Allvit (E-bok)",

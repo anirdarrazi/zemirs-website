@@ -22,6 +22,28 @@
     }
   },
   {
+    "id": "stavanger-forebyggingsforum-2027",
+    "status": "upcoming",
+    "isoDate": "2027-05-20",
+    "url": "https://korus.no/konferanser/forebyggingsforum",
+    "nb": {
+      "dayNum": "20",
+      "monthYear": "MAI 2027",
+      "city": "Stavanger / Digitalt",
+      "title": "Forebyggingsforum – Å bety noe redder liv",
+      "venue": "Radisson Blu Atlantic Hotel",
+      "cta": "Mer info"
+    },
+    "en": {
+      "dayNum": "20",
+      "monthYear": "MAY 2027",
+      "city": "Stavanger / Online",
+      "title": "Forebyggingsforum – Mattering Saves Lives",
+      "venue": "Radisson Blu Atlantic Hotel",
+      "cta": "Details"
+    }
+  },
+  {
     "id": "rbup-rus-avhengighet-ungdom-2027",
     "status": "upcoming",
     "isoDate": "2027-04-26",

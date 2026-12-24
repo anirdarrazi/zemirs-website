@@ -872,7 +872,6 @@ function renderArticlePage(article, lang) {
           </div>
 
           <footer class="article-footer">
-            ${aiDisclaimer}
             <p>${escapeHtml(t.sourceLabel)}: ${escapeHtml(byline)}, <cite lang="${originalLang}">${escapeHtml(originalTitle)}</cite>, ${published}. <a href="${escapeHtml(original)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t.readOriginal)}</a></p>
             <a class="link-editorial" href="${paths[lang].articles}">${escapeHtml(t.backLabel)}</a>
           </footer>
