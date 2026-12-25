@@ -522,7 +522,7 @@ function renderHomePage(lang) {
         <div class="articles-table">
           ${articles
             .filter((item) => item.featured && !isPodcast(item))
-            .map((item) => renderArticleRow(item, lang, { showSummary: false, filterable: false }))
+            .map((item) => renderArticleRow(item, lang, { showSummary: true, filterable: false }))
             .join('')}
         </div>
       </div>
