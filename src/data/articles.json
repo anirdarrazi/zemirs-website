@@ -389,6 +389,37 @@
     }
   },
   {
+    "id": "bol-kultura-i-femicid",
+    "isoDate": "2025-11-18",
+    "year": 2025,
+    "category": "authored",
+    "featured": true,
+    "publication": "Bljesak.info",
+    "url": "https://bljesak.info/vijesti/bih/bol-kultura-i-femicid/540537",
+    "mirror": {
+      "authors": [
+        "Zemir Popovac"
+      ],
+      "originalLang": "bs",
+      "permission": "author",
+      "originalTitle": "Bol, kultura i femicid"
+    },
+    "nb": {
+      "dateDisplay": "NOV 2025",
+      "typeLabel": "Kronikk på bosnisk",
+      "title": "Bol, kultura i femicid",
+      "summary": "Om avmakt, sårbarhet og kvinnedrap. Hvordan lærer vi barn å gi smerten et uttrykk uten å påføre andre den?",
+      "cta": "Les"
+    },
+    "en": {
+      "dateDisplay": "NOV 2025",
+      "typeLabel": "Opinion",
+      "title": "Pain, Culture and Femicide",
+      "summary": "How do we teach children to express pain without inflicting it on others? A reflection on powerlessness, vulnerability and violence against women.",
+      "cta": "Read"
+    }
+  },
+  {
     "id": "jungeltelegraf1-ungdomsvold-tilhorighet-2025",
     "isoDate": "2025-10-12",
     "year": 2025,
