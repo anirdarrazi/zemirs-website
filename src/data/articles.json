@@ -620,6 +620,52 @@
     }
   },
   {
+    "id": "tango-med-tenaringer-mentaliseringsfremmende-2025",
+    "isoDate": "2025-06-11",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "Tango med tenåringer",
+    "url": "https://podcasts.apple.com/no/podcast/11-barn-som-ut%C3%B8ver-vold-med-zemir-popovac-mentaliseringsfremmende/id1623369426?i=1000712538523",
+    "nb": {
+      "dateDisplay": "JUN 2025",
+      "typeLabel": "Podkast",
+      "title": "#11: Barn som utøver vold – mentaliseringsfremmende tiltak",
+      "summary": "Samtale om å møte barn og unge med forståelse innenfra, samtaler som bygger tillit og trygge relasjoner.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "JUN 2025",
+      "typeLabel": "Podcast",
+      "title": "#11: Children Who Use Violence — Mentalization-Based Support",
+      "summary": "Conversation on understanding youth from the inside, trust-building dialogue, and fostering safe relationships.",
+      "cta": "Listen"
+    }
+  },
+  {
+    "id": "tango-med-tenaringer-konsekvenser-2025",
+    "isoDate": "2025-06-04",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "Tango med tenåringer",
+    "url": "https://podcasts.apple.com/za/podcast/10-barn-som-ut%C3%B8ver-vold-med-zemir-popovac-konsekvenser/id1623369426?i=1000711249798",
+    "nb": {
+      "dateDisplay": "JUN 2025",
+      "typeLabel": "Podkast",
+      "title": "#10: Barn som utøver vold – konsekvenser",
+      "summary": "Om grensen mellom konsekvens og straff, å skille egne og barnas behov, og hvordan reaksjoner kan støtte læring.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "JUN 2025",
+      "typeLabel": "Podcast",
+      "title": "#10: Children Who Use Violence — Consequences",
+      "summary": "On the line between consequences and punishment, separating adult and child needs, and responses that support learning.",
+      "cta": "Listen"
+    }
+  },
+  {
     "id": "menneskemotepodden-barn-som-utover-vold-2025",
     "isoDate": "2025-06-03",
     "year": 2025,
@@ -640,6 +686,98 @@
       "title": "Children Who Use Violence: Transforming Pain",
       "summary": "Conversation with Heine Steinkopf on drivers of violence, boundaries, and transforming rather than transporting pain.",
       "cta": "Read"
+    }
+  },
+  {
+    "id": "tango-med-tenaringer-normative-tiltak-2025",
+    "isoDate": "2025-05-28",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "Tango med tenåringer",
+    "url": "https://podcasts.apple.com/mx/podcast/9-barn-som-ut%C3%B8ver-vold-med-zemir-popovac-normative/id1623369426?i=1000710380428",
+    "nb": {
+      "dateDisplay": "MAI 2025",
+      "typeLabel": "Podkast",
+      "title": "#9: Barn som utøver vold – normative tiltak",
+      "summary": "Samtale om å sette grenser, stille tydelige krav og balansere struktur med varme relasjoner.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "MAY 2025",
+      "typeLabel": "Podcast",
+      "title": "#9: Children Who Use Violence — Normative Measures",
+      "summary": "Conversation on setting boundaries, clear expectations, and balancing structure with warm relationships.",
+      "cta": "Listen"
+    }
+  },
+  {
+    "id": "tango-med-tenaringer-kultursensitivitet-2025",
+    "isoDate": "2025-05-28",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "Tango med tenåringer",
+    "url": "https://podcasts.apple.com/za/podcast/35-tango-med-zemir-popovac-kultursensitivitet-menneskem%C3%B8ter/id1623369426?i=1000674247763",
+    "nb": {
+      "dateDisplay": "MAI 2025",
+      "typeLabel": "Podkast",
+      "title": "#35: Kultursensitivitet, menneskemøter, tro, håp og kjærlighet",
+      "summary": "Bred samtale med Jon Hynne Auby og Lars Christian Vold om kultursensitivitet, kontekst og menneskemøter.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "MAY 2025",
+      "typeLabel": "Podcast",
+      "title": "#35: Cultural Sensitivity, Human Encounters, Faith, Hope, and Love",
+      "summary": "Wide-ranging conversation with Jon Hynne Auby and Lars Christian Vold on cultural sensitivity, context, and human connection.",
+      "cta": "Listen"
+    }
+  },
+  {
+    "id": "tango-med-tenaringer-forebygging-2025",
+    "isoDate": "2025-05-21",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "Tango med tenåringer",
+    "url": "https://poddtoppen.se/podcast/1623369426/tango-med-tenaringer/8-barn-som-utover-vold-med-zemir-popovac-forebygging",
+    "nb": {
+      "dateDisplay": "MAI 2025",
+      "typeLabel": "Podkast",
+      "title": "#8: Barn som utøver vold – forebygging",
+      "summary": "Om å forstå barnets signaler, trygg voksenledelse og relasjoner som tåler konflikter i hverdagen.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "MAY 2025",
+      "typeLabel": "Podcast",
+      "title": "#8: Children Who Use Violence — Prevention",
+      "summary": "On reading children’s signals, steady adult leadership, and building relationships that withstand conflict.",
+      "cta": "Listen"
+    }
+  },
+  {
+    "id": "tango-med-tenaringer-er-noen-fodt-onde-2025",
+    "isoDate": "2025-05-14",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "Tango med tenåringer",
+    "url": "https://podcasts.apple.com/no/podcast/7-barn-som-ut%C3%B8ver-vold-med-zemir-popovac-er-noen-f%C3%B8dt-onde/id1623369426?i=1000708539600",
+    "nb": {
+      "dateDisplay": "MAI 2025",
+      "typeLabel": "Podkast",
+      "title": "#7: Barn som utøver vold – er noen født onde?",
+      "summary": "Samtale om begreper som ondskap, psykopati og sadisme, samt forskjellen på reaktiv og proaktiv vold.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "MAY 2025",
+      "typeLabel": "Podcast",
+      "title": "#7: Children Who Use Violence — Are Some Born Evil?",
+      "summary": "Conversation on evil, psychopathy, sadism, and the distinction between reactive and proactive violence.",
+      "cta": "Listen"
     }
   },
   {

@@ -374,6 +374,28 @@
     }
   },
   {
+    "id": "oslo-psykologikongressen-2026",
+    "status": "past",
+    "isoDate": "2026-09-10",
+    "url": "https://www.psykologforeningen.no/hva-skjer/psykologikongressen-10-11-september-2026",
+    "nb": {
+      "dayNum": "10",
+      "monthYear": "SEP 2026",
+      "city": "Oslo",
+      "title": "Plenumsforedrag: Barn og ungdom som utøver vold",
+      "venue": "Oslo Kongressenter · Psykologikongressen 2026",
+      "cta": "Program"
+    },
+    "en": {
+      "dayNum": "10",
+      "monthYear": "SEP 2026",
+      "city": "Oslo",
+      "title": "Plenary Lecture: Children and Youth Who Use Violence",
+      "venue": "Oslo Congress Center · Psychology Congress 2026",
+      "cta": "Details"
+    }
+  },
+  {
     "id": "trondheim-barn-som-utover-vold-2026",
     "status": "past",
     "isoDate": "2026-05-20",
