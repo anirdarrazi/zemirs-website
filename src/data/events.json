@@ -132,6 +132,28 @@
     }
   },
   {
+    "id": "trondheim-map-nettverkssamling-2026",
+    "status": "past",
+    "isoDate": "2026-12-03",
+    "url": "https://www.sifer.no/nyheter/map-nettverksamling-i-trondheim/",
+    "nb": {
+      "dayNum": "3",
+      "monthYear": "DES 2026",
+      "city": "Trondheim / Digitalt",
+      "title": "Barn som utøver vold",
+      "venue": "MAP-nettverkssamling · SIFER",
+      "cta": "Program"
+    },
+    "en": {
+      "dayNum": "3",
+      "monthYear": "DEC 2026",
+      "city": "Trondheim / Online",
+      "title": "Children Who Use Violence",
+      "venue": "MAP Network Meeting · SIFER",
+      "cta": "Details"
+    }
+  },
+  {
     "id": "oslo-irn-konferanse-2026",
     "status": "past",
     "isoDate": "2026-11-28",

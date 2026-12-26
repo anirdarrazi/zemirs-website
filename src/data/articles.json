@@ -1,5 +1,35 @@
 [
   {
+    "id": "sammensatt-ungdomskriminalitet-2026",
+    "isoDate": "2026-12-21",
+    "year": 2026,
+    "category": "interview",
+    "featured": false,
+    "publication": "Tidsskrift for Norsk psykologforening",
+    "url": "https://www.psykologtidsskriftet.no/artikkel/2026as12ae-Sammensatt-ungdomskriminalitet",
+    "mirror": {
+      "authors": [
+        "Janneke Jansen Mans"
+      ],
+      "originalLang": "nb",
+      "permission": "publisher"
+    },
+    "nb": {
+      "dateDisplay": "DES 2026",
+      "typeLabel": "Bokanmeldelse",
+      "title": "Sammensatt ungdomskriminalitet",
+      "summary": "Janneke Jansen Mans anmelder «Ungdomskriminalitet – veier inn og veier ut». Hun fremhever det utviklingspsykologiske perspektivet og etterlyser flere eksempler på hvordan tiltak kan tilpasses den enkelte ungdom.",
+      "cta": "Les"
+    },
+    "en": {
+      "dateDisplay": "DEC 2026",
+      "typeLabel": "Book review",
+      "title": "The Complexity of Youth Crime",
+      "summary": "Janneke Jansen Mans reviews “Youth Crime – Ways In and Ways Out”. She values the developmental perspective and calls for more examples of how to tailor interventions to individual young people.",
+      "cta": "Read"
+    }
+  },
+  {
     "id": "psyk-deg-opp-oppdragelse-2026",
     "isoDate": "2026-12-01",
     "year": 2026,
@@ -739,6 +769,29 @@
       "title": "On Children and Violence: Psychology and Context",
       "summary": "Conversation with Akerselvapsykologene on children and violence, psychology, and context.",
       "cta": "Watch"
+    }
+  },
+  {
+    "id": "foreldrekoden-nar-barn-slar-2024",
+    "isoDate": "2024-11-18",
+    "year": 2024,
+    "category": "interview",
+    "featured": false,
+    "publication": "Foreldrekoden – med Hedvig Montgomery",
+    "url": "https://podme.com/no/episode/5092704/",
+    "nb": {
+      "dateDisplay": "NOV 2024",
+      "typeLabel": "Podkast",
+      "title": "Når barn slår og ødelegger for seg selv og andre",
+      "summary": "Hvordan kan foreldre hjelpe både barnet som slår og barnet som blir slått? Zemir Popovac gir råd om hvordan voksne kan møte slag, spark og trusler.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "NOV 2024",
+      "typeLabel": "Podcast",
+      "title": "When Children Hit Others and Hurt Themselves in the Process",
+      "summary": "How can parents support both the child who hits and the child who is hit? Zemir Popovac discusses how adults can respond to hitting, kicking and threats.",
+      "cta": "Listen"
     }
   },
   {
