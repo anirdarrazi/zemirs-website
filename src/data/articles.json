@@ -1,35 +1,5 @@
 [
   {
-    "id": "sammensatt-ungdomskriminalitet-2026",
-    "isoDate": "2026-12-21",
-    "year": 2026,
-    "category": "interview",
-    "featured": false,
-    "publication": "Tidsskrift for Norsk psykologforening",
-    "url": "https://www.psykologtidsskriftet.no/artikkel/2026as12ae-Sammensatt-ungdomskriminalitet",
-    "mirror": {
-      "authors": [
-        "Janneke Jansen Mans"
-      ],
-      "originalLang": "nb",
-      "permission": "publisher"
-    },
-    "nb": {
-      "dateDisplay": "DES 2026",
-      "typeLabel": "Bokanmeldelse",
-      "title": "Sammensatt ungdomskriminalitet",
-      "summary": "Janneke Jansen Mans anmelder «Ungdomskriminalitet – veier inn og veier ut». Hun fremhever det utviklingspsykologiske perspektivet og etterlyser flere eksempler på hvordan tiltak kan tilpasses den enkelte ungdom.",
-      "cta": "Les"
-    },
-    "en": {
-      "dateDisplay": "DEC 2026",
-      "typeLabel": "Book review",
-      "title": "The Complexity of Youth Crime",
-      "summary": "Janneke Jansen Mans reviews “Youth Crime – Ways In and Ways Out”. She values the developmental perspective and calls for more examples of how to tailor interventions to individual young people.",
-      "cta": "Read"
-    }
-  },
-  {
     "id": "psyk-deg-opp-oppdragelse-2026",
     "isoDate": "2026-12-01",
     "year": 2026,
