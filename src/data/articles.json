@@ -226,7 +226,7 @@
     "isoDate": "2026-09-10",
     "year": 2026,
     "category": "interview",
-    "featured": false,
+    "featured": true,
     "publication": "Norsk psykologforening",
     "url": "https://www.psykologforeningen.no/aktuelt/--det-handler-om-kontakt",
     "mirror": {
@@ -333,7 +333,7 @@
     "isoDate": "2025-12-16",
     "year": 2025,
     "category": "authored",
-    "featured": true,
+    "featured": false,
     "publication": "Stendi",
     "url": "https://stendi.no/barnevern/fodt-sann-eller-blitt-sann-om-barn-og-personlighetsforstyrrelser/",
     "mirror": {
@@ -363,7 +363,7 @@
     "isoDate": "2025-12-15",
     "year": 2025,
     "category": "authored",
-    "featured": true,
+    "featured": false,
     "publication": "Stendi",
     "url": "https://stendi.no/barnevern/ungdoms-kriminalitet-handler-det-om-dem-eller-oss/",
     "mirror": {
@@ -905,6 +905,29 @@
       "title": "Shame Reevaluated",
       "summary": "Why there is no “healthy shame” — and how signal anxiety, empathy, and guilt guide repair instead.",
       "cta": "Read"
+    }
+  },
+  {
+    "id": "fluktens-pris-postmigrasjonsvansker",
+    "isoDate": "2022-05-02",
+    "year": 2022,
+    "category": "authored",
+    "featured": true,
+    "publication": "Tidsskrift for Norsk psykologforening",
+    "url": "https://www.psykologtidsskriftet.no/artikkel/2022as04ae-Fluktens-pris-postmigrasjonsvansker",
+    "nb": {
+      "dateDisplay": "MAI 2022",
+      "typeLabel": "Fagessay",
+      "title": "Fluktens pris – postmigrasjonsvansker",
+      "summary": "Hvordan tap av roller og tilhørighet etter flukt kan påvirke selvfølelsen og den psykiske helsen.",
+      "cta": "Les"
+    },
+    "en": {
+      "dateDisplay": "MAY 2022",
+      "typeLabel": "Essay",
+      "title": "The Price of Flight – Post-Migration Difficulties",
+      "summary": "How losing familiar roles and a sense of belonging after fleeing home can affect self-esteem and mental health.",
+      "cta": "Read in Norwegian"
     }
   },
   {
