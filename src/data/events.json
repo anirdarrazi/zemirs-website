@@ -396,6 +396,28 @@
     }
   },
   {
+    "id": "oslo-rkbu-bokseminar-2026",
+    "status": "past",
+    "isoDate": "2026-05-27",
+    "url": "https://rkbu.norceresearch.no/arrangementer/bokseminar-i-oslo-barn-og-unge-med-utfordrande-atferd-korleis-forstar-og-moter-vi-dei",
+    "nb": {
+      "dayNum": "27",
+      "monthYear": "MAI 2026",
+      "city": "Oslo",
+      "title": "Bokseminar og panelsamtale om barn og unge med utfordrende atferd",
+      "venue": "Sentralen",
+      "cta": "Program"
+    },
+    "en": {
+      "dayNum": "27",
+      "monthYear": "MAY 2026",
+      "city": "Oslo",
+      "title": "Book Seminar and Panel Discussion on Challenging Behaviour in Children and Adolescents",
+      "venue": "Sentralen",
+      "cta": "Details"
+    }
+  },
+  {
     "id": "trondheim-barn-som-utover-vold-2026",
     "status": "past",
     "isoDate": "2026-05-20",

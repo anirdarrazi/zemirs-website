@@ -306,6 +306,29 @@
     }
   },
   {
+    "id": "litteraturhuset-trondheim-barn-som-utover-vold-2026",
+    "isoDate": "2026-05-20",
+    "year": 2026,
+    "category": "interview",
+    "featured": false,
+    "publication": "Litteraturhuset i Trondheim",
+    "url": "https://litteraturhusetitrondheim.no/studio/barn-som-utover-vold-med-zemir-popovac/",
+    "nb": {
+      "dateDisplay": "MAI 2026",
+      "typeLabel": "Podkast",
+      "title": "Barn som utøver vold – med Zemir Popovac",
+      "summary": "I dette foredraget utforsker Zemir Popovac hva som ligger bak vold hos barn og unge, og hvordan voksnes egne reaksjoner kan påvirke hjelpen de gir.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "MAY 2026",
+      "typeLabel": "Podcast",
+      "title": "Children Who Use Violence – with Zemir Popovac",
+      "summary": "In this talk, Zemir Popovac explores why children and adolescents use violence and how adults’ own reactions can shape the help they offer.",
+      "cta": "Listen"
+    }
+  },
+  {
     "id": "tro-tvil-og-terapi-gjengmiljo-2026",
     "isoDate": "2026-03-08",
     "year": 2026,
