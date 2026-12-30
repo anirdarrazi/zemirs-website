@@ -788,6 +788,36 @@
     }
   },
   {
+    "id": "brutalisering-av-seksualitet-2024",
+    "isoDate": "2024-08-01",
+    "year": 2024,
+    "category": "authored",
+    "featured": false,
+    "publication": "Tidsskrift for Norsk psykologforening",
+    "url": "https://www.psykologtidsskriftet.no/artikkel/2024as07ae-Brutalisering-av-seksualitet",
+    "mirror": {
+      "authors": [
+        "Zemir Popovac"
+      ],
+      "originalLang": "nb",
+      "permission": "author"
+    },
+    "nb": {
+      "dateDisplay": "AUG 2024",
+      "typeLabel": "Kronikk",
+      "title": "Brutalisering av seksualitet",
+      "summary": "Hva skjer når seksualitet løsrives fra behovet for nærhet? Om sårbarhet, aggresjon og forebygging av seksuell vold blant unge.",
+      "cta": "Les"
+    },
+    "en": {
+      "dateDisplay": "AUG 2024",
+      "typeLabel": "Op-ed",
+      "title": "The Brutalisation of Sexuality",
+      "summary": "What happens when sexuality is separated from the need for closeness? An exploration of vulnerability, aggression and the prevention of sexual violence among young people.",
+      "cta": "Read"
+    }
+  },
+  {
     "id": "psykisk-helse-sma-tyranner",
     "isoDate": "2024-07-01",
     "year": 2024,
