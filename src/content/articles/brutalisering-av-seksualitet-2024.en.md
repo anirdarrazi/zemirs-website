@@ -1,5 +1,3 @@
-Specialist clinical psychologist, Favne Psykologbistand
-
 Has sexual liberation gone so far that sexuality has been liberated from the need for relationships?
 
 One in four young people has experienced at least one incident of sexual violence, girls more often than boys. That figure has doubled since 2015. Most assaults occur during the lower secondary school years and are committed by peers (Frøyland et al., 2023). When we speak of sexual violence, we are speaking of sexuality and aggression, not sexuality and love. How has aggression come to play such a large part in young people’s sexuality, and what can we do about it?

@@ -1,5 +1,3 @@
-psykologspesialist, Favne Psykologbistand
-
 Har den seksuelle frigjøring gått så langt at seksualiteten er blitt frigjort fra relasjonsbehovet?
 
 Hver fjerde ungdom har vært utsatt for minst ett tilfelle av seksuell vold, jenter oftere enn gutter. Dette er en dobling siden 2015. De fleste overgrepene skjer i ungdomsskolealderen og er begått av jevnaldrende (Frøyland et al., 2023). Når vi snakker om seksuell vold, snakker vi ikke om seksualitet og kjærlighet, men om seksualitet og aggresjon. Hvordan har aggresjon fått så stor plass i de unges seksualitet, og hva kan vi gjøre med dette?
