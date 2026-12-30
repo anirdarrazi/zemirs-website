@@ -352,6 +352,29 @@
     }
   },
   {
+    "id": "barn-og-voldelig-atferd-2025",
+    "isoDate": "2025-12-19",
+    "year": 2025,
+    "category": "authored",
+    "featured": false,
+    "publication": "Rådet for psykisk helse",
+    "url": "https://psykiskhelse.no/psykiskoppvekst/utviklingsarenaer-og-overganger/foreldre-som-stottespillere-for-barn-og-ungdom-som-er-engstelige-4/",
+    "nb": {
+      "dateDisplay": "DES 2025",
+      "typeLabel": "Fagartikkel",
+      "title": "Barn og voldelig atferd",
+      "summary": "Seks grunner til at barn kan ty til vold, og hvordan voksne kan hjelpe dem å løse konflikter.",
+      "cta": "Les"
+    },
+    "en": {
+      "dateDisplay": "DEC 2025",
+      "typeLabel": "Article",
+      "title": "Children and Violent Behaviour",
+      "summary": "Six reasons why children may resort to violence and how adults can help them resolve conflicts.",
+      "cta": "Read in Norwegian"
+    }
+  },
+  {
     "id": "fodt-sann-eller-blitt-sann",
     "isoDate": "2025-12-16",
     "year": 2025,
@@ -788,6 +811,29 @@
     }
   },
   {
+    "id": "aftenposten-barn-som-utover-vold-2024",
+    "isoDate": "2024-10-30",
+    "year": 2024,
+    "category": "interview",
+    "featured": false,
+    "publication": "Aftenposten",
+    "url": "https://www.aftenposten.no/foreldreliv/i/W08zBG/barn-som-utoever-vold-dette-boer-du-vite-mener-zemir-popovac",
+    "nb": {
+      "dateDisplay": "OKT 2024",
+      "typeLabel": "Intervju",
+      "title": "Hva vet vi om barna som utøver vold? Psykologen advarer om flere fallgruver.",
+      "summary": "Zemir Popovac forklarer hvorfor voksne må forstå barnets egen opplevelse for å kunne hjelpe.",
+      "cta": "Les"
+    },
+    "en": {
+      "dateDisplay": "OCT 2024",
+      "typeLabel": "Interview",
+      "title": "What Do We Know About Children Who Use Violence? A Psychologist Warns of Common Pitfalls.",
+      "summary": "Zemir Popovac explains why adults need to understand the situation from the child’s perspective to be able to help.",
+      "cta": "Read in Norwegian"
+    }
+  },
+  {
     "id": "brutalisering-av-seksualitet-2024",
     "isoDate": "2024-08-01",
     "year": 2024,
@@ -875,6 +921,29 @@
       ],
       "originalLang": "nb",
       "permission": "author"
+    }
+  },
+  {
+    "id": "aftenposten-barns-folelser-2024",
+    "isoDate": "2024-05-09",
+    "year": 2024,
+    "category": "interview",
+    "featured": false,
+    "publication": "Aftenposten",
+    "url": "https://www.aftenposten.no/foreldreliv/i/rPAgbw/psykolog-mener-voksne-ofte-bommer-i-moete-med-barns-foelelser-de-blir-skjoere-og-tyranniserende",
+    "nb": {
+      "dateDisplay": "MAI 2024",
+      "typeLabel": "Intervju",
+      "title": "Psykolog mener voksne ofte bommer i møte med barns følelser: – De blir skjøre og tyranniserende",
+      "summary": "Zemir Popovac forklarer hva det vil si å bekrefte barns følelser, og hvor voksne ofte trår feil.",
+      "cta": "Les"
+    },
+    "en": {
+      "dateDisplay": "MAY 2024",
+      "typeLabel": "Interview",
+      "title": "Psychologist Says Adults Often Get It Wrong When Responding to Children’s Feelings: “They Become Fragile and Domineering”",
+      "summary": "Zemir Popovac explains what it means to validate children’s feelings and where adults often go wrong.",
+      "cta": "Read in Norwegian"
     }
   },
   {
