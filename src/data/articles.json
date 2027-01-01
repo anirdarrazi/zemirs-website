@@ -666,6 +666,52 @@
     }
   },
   {
+    "id": "tango-med-tenaringer-mentaliseringstiltak-2025",
+    "isoDate": "2025-06-12",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "Tango med tenåringer",
+    "url": "https://podme.com/no/episode/7983320/",
+    "nb": {
+      "dateDisplay": "JUN 2025",
+      "typeLabel": "Podkast",
+      "title": "#11: Barn som utøver vold – mentaliseringsfremmende tiltak",
+      "summary": "Hvordan kan voksne hjelpe barn til å forstå egne og andres reaksjoner i en konflikt?",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "JUN 2025",
+      "typeLabel": "Podcast",
+      "title": "#11: Children Who Use Violence — Supporting Mentalisation",
+      "summary": "How can adults help children understand their own reactions and those of others during a conflict?",
+      "cta": "Listen"
+    }
+  },
+  {
+    "id": "tango-med-tenaringer-konsekvenser-2025",
+    "isoDate": "2025-06-05",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "Tango med tenåringer",
+    "url": "https://podme.com/no/episode/7905734/",
+    "nb": {
+      "dateDisplay": "JUN 2025",
+      "typeLabel": "Podkast",
+      "title": "#10: Barn som utøver vold – konsekvenser",
+      "summary": "Hvor går grensen mellom konsekvens og straff, og er det barnets eller den voksnes behov som styrer?",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "JUN 2025",
+      "typeLabel": "Podcast",
+      "title": "#10: Children Who Use Violence — Consequences",
+      "summary": "Where is the line between a consequence and a punishment, and whose needs are we trying to meet?",
+      "cta": "Listen"
+    }
+  },
+  {
     "id": "menneskemotepodden-barn-som-utover-vold-2025",
     "isoDate": "2025-06-03",
     "year": 2025,
@@ -686,6 +732,213 @@
       "title": "Children Who Use Violence: Transforming Pain",
       "summary": "Conversation with Heine Steinkopf on drivers of violence, boundaries, and transforming rather than transporting pain.",
       "cta": "Read"
+    }
+  },
+  {
+    "id": "tango-med-tenaringer-grensesetting-2025",
+    "isoDate": "2025-05-29",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "Tango med tenåringer",
+    "url": "https://podme.com/no/episode/7840529/",
+    "nb": {
+      "dateDisplay": "MAI 2025",
+      "typeLabel": "Podkast",
+      "title": "#9: Barn som utøver vold – grensesetting og veiledning",
+      "summary": "Om å stille krav, oppmuntre og si nei på måter som styrker relasjonen til barnet.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "MAY 2025",
+      "typeLabel": "Podcast",
+      "title": "#9: Children Who Use Violence — Setting Limits and Offering Guidance",
+      "summary": "How to set expectations, offer encouragement and say no while strengthening the relationship with the child.",
+      "cta": "Listen"
+    }
+  },
+  {
+    "id": "tango-med-tenaringer-kultursensitivitet-2025",
+    "isoDate": "2025-05-28",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "Tango med tenåringer",
+    "url": "https://podme.com/no/episode/4610276/",
+    "nb": {
+      "dateDisplay": "MAI 2025",
+      "typeLabel": "Podkast",
+      "title": "#35: Kultursensitivitet, menneskemøter, tro, håp og kjærlighet",
+      "summary": "Hvordan kan nysgjerrighet på andres liv og bakgrunn endre måten vi møter dem på?",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "MAY 2025",
+      "typeLabel": "Podcast",
+      "title": "#35: Cultural Sensitivity, Human Encounters, Faith, Hope and Love",
+      "summary": "How can curiosity about people’s lives and backgrounds change the way we relate to them?",
+      "cta": "Listen"
+    }
+  },
+  {
+    "id": "tango-med-tenaringer-forebygging-2025",
+    "isoDate": "2025-05-22",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "Tango med tenåringer",
+    "url": "https://podme.com/no/episode/7772859/",
+    "nb": {
+      "dateDisplay": "MAI 2025",
+      "typeLabel": "Podkast",
+      "title": "#8: Barn som utøver vold – forebygging",
+      "summary": "Hvordan kan trygge voksne forebygge vold når barn kjenner på frykt, avmakt eller utenforskap?",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "MAY 2025",
+      "typeLabel": "Podcast",
+      "title": "#8: Children Who Use Violence — Prevention",
+      "summary": "How can trusted adults prevent violence when children feel frightened, powerless or left out?",
+      "cta": "Listen"
+    }
+  },
+  {
+    "id": "tango-med-tenaringer-ondskap-2025",
+    "isoDate": "2025-05-15",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "Tango med tenåringer",
+    "url": "https://podme.com/no/episode/7716623/",
+    "nb": {
+      "dateDisplay": "MAI 2025",
+      "typeLabel": "Podkast",
+      "title": "#7: Barn som utøver vold – Er noen født onde?",
+      "summary": "En samtale om ondskap, psykopati og sadisme, og om hvordan slike trekk kan utvikle seg.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "MAY 2025",
+      "typeLabel": "Podcast",
+      "title": "#7: Children Who Use Violence — Is Anyone Born Evil?",
+      "summary": "A conversation about evil, psychopathy and sadism, and how such traits can develop.",
+      "cta": "Listen"
+    }
+  },
+  {
+    "id": "tango-med-tenaringer-utenforskap-2025",
+    "isoDate": "2025-05-09",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "Tango med tenåringer",
+    "url": "https://podme.com/no/episode/7619621/",
+    "nb": {
+      "dateDisplay": "MAI 2025",
+      "typeLabel": "Podkast",
+      "title": "#6: Barn som utøver vold – utenforskap",
+      "summary": "Hva skjer når barn søker kontakt uten å få den følelsesmessige responsen de trenger?",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "MAY 2025",
+      "typeLabel": "Podcast",
+      "title": "#6: Children Who Use Violence — Exclusion",
+      "summary": "What happens when children reach out but do not get the emotional response they need?",
+      "cta": "Listen"
+    }
+  },
+  {
+    "id": "tango-med-tenaringer-narsissisme-2025",
+    "isoDate": "2025-05-01",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "Tango med tenåringer",
+    "url": "https://podme.com/no/episode/7552058/",
+    "nb": {
+      "dateDisplay": "MAI 2025",
+      "typeLabel": "Podkast",
+      "title": "#5: Barn som utøver vold – narsissisme",
+      "summary": "Om forskjellen mellom sunn selvrespekt og behovet for å beskytte et sårbart selvbilde.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "MAY 2025",
+      "typeLabel": "Podcast",
+      "title": "#5: Children Who Use Violence — Narcissism",
+      "summary": "On the difference between healthy self-respect and the need to protect a fragile self-image.",
+      "cta": "Listen"
+    }
+  },
+  {
+    "id": "tango-med-tenaringer-mentalisering-2025",
+    "isoDate": "2025-04-24",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "Tango med tenåringer",
+    "url": "https://podme.com/no/episode/7482546/",
+    "nb": {
+      "dateDisplay": "APR 2025",
+      "typeLabel": "Podkast",
+      "title": "#4: Barn som utøver vold – mentalisering",
+      "summary": "Hvordan kan misforståelser om andres hensikter føre til vold?",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "APR 2025",
+      "typeLabel": "Podcast",
+      "title": "#4: Children Who Use Violence — Mentalisation",
+      "summary": "How can misreading another person’s intentions lead to violence?",
+      "cta": "Listen"
+    }
+  },
+  {
+    "id": "tango-med-tenaringer-tilknytning-2025",
+    "isoDate": "2025-04-17",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "Tango med tenåringer",
+    "url": "https://podme.com/no/episode/7404862/",
+    "nb": {
+      "dateDisplay": "APR 2025",
+      "typeLabel": "Podkast",
+      "title": "#3: Barn som utøver vold – tilknytningserfaringer",
+      "summary": "Om hvordan tidlige erfaringer med omsorgssvikt kan prege barns forventninger til andre og bidra til aggresjon.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "APR 2025",
+      "typeLabel": "Podcast",
+      "title": "#3: Children Who Use Violence — Attachment Experiences",
+      "summary": "How early neglect can shape what children expect from others and contribute to aggression.",
+      "cta": "Listen"
+    }
+  },
+  {
+    "id": "tango-med-tenaringer-motgang-2025",
+    "isoDate": "2025-04-10",
+    "year": 2025,
+    "category": "interview",
+    "featured": false,
+    "publication": "Tango med tenåringer",
+    "url": "https://podme.com/no/episode/7322667/",
+    "nb": {
+      "dateDisplay": "APR 2025",
+      "typeLabel": "Podkast",
+      "title": "#2: Barn som utøver vold – å tåle følelser i motgang",
+      "summary": "Om hva som skjer når følelsene som vekkes i motgang, blir vanskelige å tåle.",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "APR 2025",
+      "typeLabel": "Podcast",
+      "title": "#2: Children Who Use Violence — Coping with Difficult Emotions",
+      "summary": "What happens when children struggle to cope with the feelings that setbacks bring up?",
+      "cta": "Listen"
     }
   },
   {
@@ -831,6 +1084,29 @@
       "title": "What Do We Know About Children Who Use Violence? A Psychologist Warns of Common Pitfalls.",
       "summary": "Zemir Popovac explains why adults need to understand the situation from the child’s perspective to be able to help.",
       "cta": "Read in Norwegian"
+    }
+  },
+  {
+    "id": "tango-med-tenaringer-frustrasjon-2024",
+    "isoDate": "2024-09-12",
+    "year": 2024,
+    "category": "interview",
+    "featured": false,
+    "publication": "Tango med tenåringer",
+    "url": "https://podme.com/no/episode/3608726/",
+    "nb": {
+      "dateDisplay": "SEP 2024",
+      "typeLabel": "Podkast",
+      "title": "#32: Hva er bra med frustrasjon?",
+      "summary": "Hvordan kan voksne hjelpe barn å vokse gjennom frustrasjon uten å bli overveldet?",
+      "cta": "Lytt"
+    },
+    "en": {
+      "dateDisplay": "SEP 2024",
+      "typeLabel": "Podcast",
+      "title": "#32: What Is Good About Frustration?",
+      "summary": "How can adults help children grow through frustration without becoming overwhelmed?",
+      "cta": "Listen"
     }
   },
   {
@@ -997,6 +1273,29 @@
       "title": "E1: Post-Migration Difficulties With Zemir Popovac",
       "summary": "Conversation on supporting newly arrived families, identity loss, resources, and the role of social networks.",
       "cta": "Listen"
+    }
+  },
+  {
+    "id": "idealenes-fall-2023",
+    "isoDate": "2023-12-09",
+    "year": 2023,
+    "category": "authored",
+    "featured": false,
+    "publication": "Klassekampen",
+    "url": "https://klassekampen.no/artikkel/2023-12-09/idealenes-fall",
+    "nb": {
+      "dateDisplay": "DES 2023",
+      "typeLabel": "Kronikk",
+      "title": "Idealenes fall",
+      "summary": "Zemir Popovac og Arne Johan Vetlesen spør hvordan det påvirker unge å se barn bli drept i Gaza mens politikerne forholder seg passive.",
+      "cta": "Les"
+    },
+    "en": {
+      "dateDisplay": "DEC 2023",
+      "typeLabel": "Op-ed",
+      "title": "The Fall of Ideals",
+      "summary": "Zemir Popovac and Arne Johan Vetlesen ask how young people are affected when they see children killed in Gaza while political leaders fail to act.",
+      "cta": "Read in Norwegian"
     }
   },
   {
